@@ -1,0 +1,29 @@
+name: labo-dns
+
+topology:
+  nodes:
+    racine:
+      kind: linux
+      image: alpine:latest
+    tld:
+      kind: linux
+      image: alpine:latest
+    entreprise:
+      kind: linux
+      image: alpine:latest
+    resolveur:
+      kind: linux
+      image: alpine:latest
+    client:
+      kind: linux
+      image: alpine:latest
+    attaquant:
+      kind: linux
+      image: alpine:latest
+
+  links:
+    - endpoints: ["racine:eth1", "resolveur:eth1"]
+    - endpoints: ["tld:eth1", "resolveur:eth2"]
+    - endpoints: ["entreprise:eth1", "resolveur:eth3"]
+    - endpoints: ["resolveur:eth4", "client:eth1"]
+    - endpoints: ["resolveur:eth5", "attaquant:eth1"]
