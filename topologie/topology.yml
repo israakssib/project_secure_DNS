@@ -2,28 +2,40 @@ name: labo-dns
 
 topology:
   nodes:
+    br-dns:
+      kind: bridge
+    br-lan:
+      kind: bridge
+
     racine:
       kind: linux
       image: alpine:latest
     tld:
       kind: linux
       image: alpine:latest
-    entreprise:
+    ns1:
       kind: linux
       image: alpine:latest
     resolveur:
       kind: linux
       image: alpine:latest
-    client:
+    attaquant:
       kind: linux
       image: alpine:latest
-    attaquant:
+    dnsdist:
+      kind: linux
+      image: alpine:latest
+    client:
       kind: linux
       image: alpine:latest
 
   links:
-    - endpoints: ["racine:eth1", "resolveur:eth1"]
-    - endpoints: ["tld:eth1", "resolveur:eth2"]
-    - endpoints: ["entreprise:eth1", "resolveur:eth3"]
-    - endpoints: ["resolveur:eth4", "client:eth1"]
-    - endpoints: ["resolveur:eth5", "attaquant:eth1"]
+    - endpoints: ["racine:eth1", "br-dns:racine"]
+    - endpoints: ["tld:eth1", "br-dns:tld"]
+    - endpoints: ["ns1:eth1", "br-dns:ns1"]
+    - endpoints: ["resolveur:eth1", "br-dns:resolveur-dns"]
+    - endpoints: ["attaquant:eth1", "br-dns:attaquant-dns"]
+    - endpoints: ["resolveur:eth2", "br-lan:resolveur-lan"]
+    - endpoints: ["attaquant:eth2", "br-lan:attaquant-lan"]
+    - endpoints: ["dnsdist:eth1", "br-lan:dnsdist"]
+    - endpoints: ["client:eth1", "br-lan:client"]
