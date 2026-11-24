@@ -1,0 +1,46 @@
+---
+br-dns:
+    username: 
+    password: 
+    platform: bridge
+    hostname: 
+br-lan:
+    username: 
+    password: 
+    platform: bridge
+    hostname: 
+attaquant:
+    username: 
+    password: 
+    platform: linux
+    hostname: 172.20.20.6
+client:
+    username: 
+    password: 
+    platform: linux
+    hostname: 172.20.20.8
+dnsdist:
+    username: 
+    password: 
+    platform: linux
+    hostname: 172.20.20.7
+ns1:
+    username: 
+    password: 
+    platform: linux
+    hostname: 172.20.20.2
+racine:
+    username: 
+    password: 
+    platform: linux
+    hostname: 172.20.20.3
+resolveur:
+    username: 
+    password: 
+    platform: linux
+    hostname: 172.20.20.4
+tld:
+    username: 
+    password: 
+    platform: linux
+    hostname: 172.20.20.5

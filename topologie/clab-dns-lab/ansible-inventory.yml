@@ -1,0 +1,29 @@
+all:
+  vars:
+    # The generated inventory is assumed to be used from the clab host.
+    # Hence no http proxy should be used. Therefore we make sure the http
+    # module does not attempt using any global http proxy.
+    ansible_httpapi_use_proxy: false
+  children:
+    bridge:
+      hosts:
+        clab-dns-lab-br-dns:
+          ansible_host: 
+        clab-dns-lab-br-lan:
+          ansible_host: 
+    linux:
+      hosts:
+        clab-dns-lab-attaquant:
+          ansible_host: 172.20.20.6
+        clab-dns-lab-client:
+          ansible_host: 172.20.20.8
+        clab-dns-lab-dnsdist:
+          ansible_host: 172.20.20.7
+        clab-dns-lab-ns1:
+          ansible_host: 172.20.20.2
+        clab-dns-lab-racine:
+          ansible_host: 172.20.20.3
+        clab-dns-lab-resolveur:
+          ansible_host: 172.20.20.4
+        clab-dns-lab-tld:
+          ansible_host: 172.20.20.5

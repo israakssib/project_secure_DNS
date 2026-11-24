@@ -1,0 +1,659 @@
+{
+  "name": "dns-lab",
+  "type": "clab",
+  "clab": {
+    "config": {
+      "prefix": "clab",
+      "mgmt": {
+        "network": "clab",
+        "bridge": "br-0ba9acb5619f",
+        "ipv4-subnet": "172.20.20.0/24",
+        "ipv4-gw": "172.20.20.1",
+        "ipv6-subnet": "3fff:172:20:20::/64",
+        "ipv6-gw": "3fff:172:20:20::1",
+        "external-access": true,
+        "ipam": {
+          "provider": "containerlab"
+        }
+      }
+    }
+  },
+  "ssh-pub-keys": [],
+  "nodes": {
+    "attaquant": {
+      "index": "0",
+      "shortname": "attaquant",
+      "longname": "clab-dns-lab-attaquant",
+      "fqdn": "attaquant.dns-lab.io",
+      "group": "",
+      "labdir": "/home/sirine/project_secure_DNS/topologie/clab-dns-lab/attaquant",
+      "kind": "linux",
+      "image": "dns-lab-bind:1",
+      "mgmt-net": "clab",
+      "mgmt-intf": "",
+      "mgmt-ipv4-address": "172.20.20.6",
+      "mgmt-ipv4-prefix-length": 24,
+      "mgmt-ipv6-address": "3fff:172:20:20::6",
+      "mgmt-ipv6-prefix-length": 64,
+      "mac-address": "",
+      "labels": {
+        "clab-mgmt-net-bridge": "br-0ba9acb5619f",
+        "clab-node-group": "",
+        "clab-node-kind": "linux",
+        "clab-node-lab-dir": "/home/sirine/project_secure_DNS/topologie/clab-dns-lab/attaquant",
+        "clab-node-longname": "clab-dns-lab-attaquant",
+        "clab-node-name": "attaquant",
+        "clab-node-type": "",
+        "clab-owner": "sirine",
+        "clab-topo-file": "/home/sirine/project_secure_DNS/topologie/dns-lab.clab.yml",
+        "containerlab": "dns-lab"
+      },
+      "port-bindings": [
+        {
+          "host-ip": "",
+          "host-port": 0,
+          "port": 443,
+          "protocol": "tcp"
+        },
+        {
+          "host-ip": "",
+          "host-port": 0,
+          "port": 53,
+          "protocol": "tcp"
+        },
+        {
+          "host-ip": "",
+          "host-port": 0,
+          "port": 53,
+          "protocol": "udp"
+        },
+        {
+          "host-ip": "",
+          "host-port": 0,
+          "port": 853,
+          "protocol": "tcp"
+        },
+        {
+          "host-ip": "",
+          "host-port": 0,
+          "port": 953,
+          "protocol": "tcp"
+        }
+      ]
+    },
+    "br-dns": {
+      "index": "1",
+      "shortname": "br-dns",
+      "longname": "clab-dns-lab-br-dns",
+      "fqdn": "br-dns.dns-lab.io",
+      "group": "",
+      "labdir": "/home/sirine/project_secure_DNS/topologie/clab-dns-lab/br-dns",
+      "kind": "bridge",
+      "image": "",
+      "mgmt-net": "clab",
+      "mgmt-intf": "",
+      "mgmt-ipv4-address": "",
+      "mgmt-ipv4-prefix-length": 0,
+      "mgmt-ipv6-address": "",
+      "mgmt-ipv6-prefix-length": 0,
+      "mac-address": "",
+      "labels": {
+        "clab-mgmt-net-bridge": "br-0ba9acb5619f",
+        "clab-node-group": "",
+        "clab-node-kind": "bridge",
+        "clab-node-lab-dir": "/home/sirine/project_secure_DNS/topologie/clab-dns-lab/br-dns",
+        "clab-node-longname": "clab-dns-lab-br-dns",
+        "clab-node-name": "br-dns",
+        "clab-node-type": "",
+        "clab-owner": "sirine",
+        "clab-topo-file": "/home/sirine/project_secure_DNS/topologie/dns-lab.clab.yml",
+        "containerlab": "dns-lab"
+      },
+      "port-bindings": [
+      ]
+    },
+    "br-lan": {
+      "index": "2",
+      "shortname": "br-lan",
+      "longname": "clab-dns-lab-br-lan",
+      "fqdn": "br-lan.dns-lab.io",
+      "group": "",
+      "labdir": "/home/sirine/project_secure_DNS/topologie/clab-dns-lab/br-lan",
+      "kind": "bridge",
+      "image": "",
+      "mgmt-net": "clab",
+      "mgmt-intf": "",
+      "mgmt-ipv4-address": "",
+      "mgmt-ipv4-prefix-length": 0,
+      "mgmt-ipv6-address": "",
+      "mgmt-ipv6-prefix-length": 0,
+      "mac-address": "",
+      "labels": {
+        "clab-mgmt-net-bridge": "br-0ba9acb5619f",
+        "clab-node-group": "",
+        "clab-node-kind": "bridge",
+        "clab-node-lab-dir": "/home/sirine/project_secure_DNS/topologie/clab-dns-lab/br-lan",
+        "clab-node-longname": "clab-dns-lab-br-lan",
+        "clab-node-name": "br-lan",
+        "clab-node-type": "",
+        "clab-owner": "sirine",
+        "clab-topo-file": "/home/sirine/project_secure_DNS/topologie/dns-lab.clab.yml",
+        "containerlab": "dns-lab"
+      },
+      "port-bindings": [
+      ]
+    },
+    "client": {
+      "index": "3",
+      "shortname": "client",
+      "longname": "clab-dns-lab-client",
+      "fqdn": "client.dns-lab.io",
+      "group": "",
+      "labdir": "/home/sirine/project_secure_DNS/topologie/clab-dns-lab/client",
+      "kind": "linux",
+      "image": "dns-lab-bind:1",
+      "mgmt-net": "clab",
+      "mgmt-intf": "",
+      "mgmt-ipv4-address": "172.20.20.8",
+      "mgmt-ipv4-prefix-length": 24,
+      "mgmt-ipv6-address": "3fff:172:20:20::8",
+      "mgmt-ipv6-prefix-length": 64,
+      "mac-address": "",
+      "labels": {
+        "clab-mgmt-net-bridge": "br-0ba9acb5619f",
+        "clab-node-group": "",
+        "clab-node-kind": "linux",
+        "clab-node-lab-dir": "/home/sirine/project_secure_DNS/topologie/clab-dns-lab/client",
+        "clab-node-longname": "clab-dns-lab-client",
+        "clab-node-name": "client",
+        "clab-node-type": "",
+        "clab-owner": "sirine",
+        "clab-topo-file": "/home/sirine/project_secure_DNS/topologie/dns-lab.clab.yml",
+        "containerlab": "dns-lab"
+      },
+      "port-bindings": [
+        {
+          "host-ip": "",
+          "host-port": 0,
+          "port": 443,
+          "protocol": "tcp"
+        },
+        {
+          "host-ip": "",
+          "host-port": 0,
+          "port": 53,
+          "protocol": "tcp"
+        },
+        {
+          "host-ip": "",
+          "host-port": 0,
+          "port": 53,
+          "protocol": "udp"
+        },
+        {
+          "host-ip": "",
+          "host-port": 0,
+          "port": 853,
+          "protocol": "tcp"
+        },
+        {
+          "host-ip": "",
+          "host-port": 0,
+          "port": 953,
+          "protocol": "tcp"
+        }
+      ]
+    },
+    "dnsdist": {
+      "index": "4",
+      "shortname": "dnsdist",
+      "longname": "clab-dns-lab-dnsdist",
+      "fqdn": "dnsdist.dns-lab.io",
+      "group": "",
+      "labdir": "/home/sirine/project_secure_DNS/topologie/clab-dns-lab/dnsdist",
+      "kind": "linux",
+      "image": "dns-lab-bind:1",
+      "mgmt-net": "clab",
+      "mgmt-intf": "",
+      "mgmt-ipv4-address": "172.20.20.7",
+      "mgmt-ipv4-prefix-length": 24,
+      "mgmt-ipv6-address": "3fff:172:20:20::7",
+      "mgmt-ipv6-prefix-length": 64,
+      "mac-address": "",
+      "labels": {
+        "clab-mgmt-net-bridge": "br-0ba9acb5619f",
+        "clab-node-group": "",
+        "clab-node-kind": "linux",
+        "clab-node-lab-dir": "/home/sirine/project_secure_DNS/topologie/clab-dns-lab/dnsdist",
+        "clab-node-longname": "clab-dns-lab-dnsdist",
+        "clab-node-name": "dnsdist",
+        "clab-node-type": "",
+        "clab-owner": "sirine",
+        "clab-topo-file": "/home/sirine/project_secure_DNS/topologie/dns-lab.clab.yml",
+        "containerlab": "dns-lab"
+      },
+      "port-bindings": [
+        {
+          "host-ip": "",
+          "host-port": 0,
+          "port": 443,
+          "protocol": "tcp"
+        },
+        {
+          "host-ip": "",
+          "host-port": 0,
+          "port": 53,
+          "protocol": "tcp"
+        },
+        {
+          "host-ip": "",
+          "host-port": 0,
+          "port": 53,
+          "protocol": "udp"
+        },
+        {
+          "host-ip": "",
+          "host-port": 0,
+          "port": 853,
+          "protocol": "tcp"
+        },
+        {
+          "host-ip": "",
+          "host-port": 0,
+          "port": 953,
+          "protocol": "tcp"
+        }
+      ]
+    },
+    "ns1": {
+      "index": "5",
+      "shortname": "ns1",
+      "longname": "clab-dns-lab-ns1",
+      "fqdn": "ns1.dns-lab.io",
+      "group": "",
+      "labdir": "/home/sirine/project_secure_DNS/topologie/clab-dns-lab/ns1",
+      "kind": "linux",
+      "image": "dns-lab-bind:1",
+      "mgmt-net": "clab",
+      "mgmt-intf": "",
+      "mgmt-ipv4-address": "172.20.20.2",
+      "mgmt-ipv4-prefix-length": 24,
+      "mgmt-ipv6-address": "3fff:172:20:20::2",
+      "mgmt-ipv6-prefix-length": 64,
+      "mac-address": "",
+      "labels": {
+        "clab-mgmt-net-bridge": "br-0ba9acb5619f",
+        "clab-node-group": "",
+        "clab-node-kind": "linux",
+        "clab-node-lab-dir": "/home/sirine/project_secure_DNS/topologie/clab-dns-lab/ns1",
+        "clab-node-longname": "clab-dns-lab-ns1",
+        "clab-node-name": "ns1",
+        "clab-node-type": "",
+        "clab-owner": "sirine",
+        "clab-topo-file": "/home/sirine/project_secure_DNS/topologie/dns-lab.clab.yml",
+        "containerlab": "dns-lab"
+      },
+      "port-bindings": [
+        {
+          "host-ip": "",
+          "host-port": 0,
+          "port": 443,
+          "protocol": "tcp"
+        },
+        {
+          "host-ip": "",
+          "host-port": 0,
+          "port": 53,
+          "protocol": "tcp"
+        },
+        {
+          "host-ip": "",
+          "host-port": 0,
+          "port": 53,
+          "protocol": "udp"
+        },
+        {
+          "host-ip": "",
+          "host-port": 0,
+          "port": 853,
+          "protocol": "tcp"
+        },
+        {
+          "host-ip": "",
+          "host-port": 0,
+          "port": 953,
+          "protocol": "tcp"
+        }
+      ]
+    },
+    "racine": {
+      "index": "6",
+      "shortname": "racine",
+      "longname": "clab-dns-lab-racine",
+      "fqdn": "racine.dns-lab.io",
+      "group": "",
+      "labdir": "/home/sirine/project_secure_DNS/topologie/clab-dns-lab/racine",
+      "kind": "linux",
+      "image": "dns-lab-bind:1",
+      "mgmt-net": "clab",
+      "mgmt-intf": "",
+      "mgmt-ipv4-address": "172.20.20.3",
+      "mgmt-ipv4-prefix-length": 24,
+      "mgmt-ipv6-address": "3fff:172:20:20::3",
+      "mgmt-ipv6-prefix-length": 64,
+      "mac-address": "",
+      "labels": {
+        "clab-mgmt-net-bridge": "br-0ba9acb5619f",
+        "clab-node-group": "",
+        "clab-node-kind": "linux",
+        "clab-node-lab-dir": "/home/sirine/project_secure_DNS/topologie/clab-dns-lab/racine",
+        "clab-node-longname": "clab-dns-lab-racine",
+        "clab-node-name": "racine",
+        "clab-node-type": "",
+        "clab-owner": "sirine",
+        "clab-topo-file": "/home/sirine/project_secure_DNS/topologie/dns-lab.clab.yml",
+        "containerlab": "dns-lab"
+      },
+      "port-bindings": [
+        {
+          "host-ip": "",
+          "host-port": 0,
+          "port": 853,
+          "protocol": "tcp"
+        },
+        {
+          "host-ip": "",
+          "host-port": 0,
+          "port": 953,
+          "protocol": "tcp"
+        },
+        {
+          "host-ip": "",
+          "host-port": 0,
+          "port": 443,
+          "protocol": "tcp"
+        },
+        {
+          "host-ip": "",
+          "host-port": 0,
+          "port": 53,
+          "protocol": "tcp"
+        },
+        {
+          "host-ip": "",
+          "host-port": 0,
+          "port": 53,
+          "protocol": "udp"
+        }
+      ]
+    },
+    "resolveur": {
+      "index": "7",
+      "shortname": "resolveur",
+      "longname": "clab-dns-lab-resolveur",
+      "fqdn": "resolveur.dns-lab.io",
+      "group": "",
+      "labdir": "/home/sirine/project_secure_DNS/topologie/clab-dns-lab/resolveur",
+      "kind": "linux",
+      "image": "dns-lab-bind:1",
+      "mgmt-net": "clab",
+      "mgmt-intf": "",
+      "mgmt-ipv4-address": "172.20.20.4",
+      "mgmt-ipv4-prefix-length": 24,
+      "mgmt-ipv6-address": "3fff:172:20:20::4",
+      "mgmt-ipv6-prefix-length": 64,
+      "mac-address": "",
+      "labels": {
+        "clab-mgmt-net-bridge": "br-0ba9acb5619f",
+        "clab-node-group": "",
+        "clab-node-kind": "linux",
+        "clab-node-lab-dir": "/home/sirine/project_secure_DNS/topologie/clab-dns-lab/resolveur",
+        "clab-node-longname": "clab-dns-lab-resolveur",
+        "clab-node-name": "resolveur",
+        "clab-node-type": "",
+        "clab-owner": "sirine",
+        "clab-topo-file": "/home/sirine/project_secure_DNS/topologie/dns-lab.clab.yml",
+        "containerlab": "dns-lab"
+      },
+      "port-bindings": [
+        {
+          "host-ip": "",
+          "host-port": 0,
+          "port": 53,
+          "protocol": "tcp"
+        },
+        {
+          "host-ip": "",
+          "host-port": 0,
+          "port": 53,
+          "protocol": "udp"
+        },
+        {
+          "host-ip": "",
+          "host-port": 0,
+          "port": 853,
+          "protocol": "tcp"
+        },
+        {
+          "host-ip": "",
+          "host-port": 0,
+          "port": 953,
+          "protocol": "tcp"
+        },
+        {
+          "host-ip": "",
+          "host-port": 0,
+          "port": 443,
+          "protocol": "tcp"
+        }
+      ]
+    },
+    "tld": {
+      "index": "8",
+      "shortname": "tld",
+      "longname": "clab-dns-lab-tld",
+      "fqdn": "tld.dns-lab.io",
+      "group": "",
+      "labdir": "/home/sirine/project_secure_DNS/topologie/clab-dns-lab/tld",
+      "kind": "linux",
+      "image": "dns-lab-bind:1",
+      "mgmt-net": "clab",
+      "mgmt-intf": "",
+      "mgmt-ipv4-address": "172.20.20.5",
+      "mgmt-ipv4-prefix-length": 24,
+      "mgmt-ipv6-address": "3fff:172:20:20::5",
+      "mgmt-ipv6-prefix-length": 64,
+      "mac-address": "",
+      "labels": {
+        "clab-mgmt-net-bridge": "br-0ba9acb5619f",
+        "clab-node-group": "",
+        "clab-node-kind": "linux",
+        "clab-node-lab-dir": "/home/sirine/project_secure_DNS/topologie/clab-dns-lab/tld",
+        "clab-node-longname": "clab-dns-lab-tld",
+        "clab-node-name": "tld",
+        "clab-node-type": "",
+        "clab-owner": "sirine",
+        "clab-topo-file": "/home/sirine/project_secure_DNS/topologie/dns-lab.clab.yml",
+        "containerlab": "dns-lab"
+      },
+      "port-bindings": [
+        {
+          "host-ip": "",
+          "host-port": 0,
+          "port": 53,
+          "protocol": "udp"
+        },
+        {
+          "host-ip": "",
+          "host-port": 0,
+          "port": 853,
+          "protocol": "tcp"
+        },
+        {
+          "host-ip": "",
+          "host-port": 0,
+          "port": 953,
+          "protocol": "tcp"
+        },
+        {
+          "host-ip": "",
+          "host-port": 0,
+          "port": 443,
+          "protocol": "tcp"
+        },
+        {
+          "host-ip": "",
+          "host-port": 0,
+          "port": 53,
+          "protocol": "tcp"
+        }
+      ]
+    }
+  },
+  "links": [
+    {
+      "endpoints": {
+        "a": {
+          "node": "racine",
+          "interface": "eth1",
+          "mac": "aa:c1:ab:3b:9d:58",
+          "peer": "z"
+        },
+        "z": {
+          "node": "br-dns",
+          "interface": "racine-dns",
+          "mac": "aa:c1:ab:ea:04:d5",
+          "peer": "a"
+        }
+      }
+    },
+    {
+      "endpoints": {
+        "a": {
+          "node": "tld",
+          "interface": "eth1",
+          "mac": "aa:c1:ab:82:2d:37",
+          "peer": "z"
+        },
+        "z": {
+          "node": "br-dns",
+          "interface": "tld-dns",
+          "mac": "aa:c1:ab:94:2d:51",
+          "peer": "a"
+        }
+      }
+    },
+    {
+      "endpoints": {
+        "a": {
+          "node": "ns1",
+          "interface": "eth1",
+          "mac": "aa:c1:ab:a8:a0:8d",
+          "peer": "z"
+        },
+        "z": {
+          "node": "br-dns",
+          "interface": "ns1-dns",
+          "mac": "aa:c1:ab:19:62:6b",
+          "peer": "a"
+        }
+      }
+    },
+    {
+      "endpoints": {
+        "a": {
+          "node": "resolveur",
+          "interface": "eth1",
+          "mac": "aa:c1:ab:1c:41:39",
+          "peer": "z"
+        },
+        "z": {
+          "node": "br-dns",
+          "interface": "resolveur-dns",
+          "mac": "aa:c1:ab:14:ae:4d",
+          "peer": "a"
+        }
+      }
+    },
+    {
+      "endpoints": {
+        "a": {
+          "node": "attaquant",
+          "interface": "eth1",
+          "mac": "aa:c1:ab:e7:06:36",
+          "peer": "z"
+        },
+        "z": {
+          "node": "br-dns",
+          "interface": "attaquant-dns",
+          "mac": "aa:c1:ab:07:86:e0",
+          "peer": "a"
+        }
+      }
+    },
+    {
+      "endpoints": {
+        "a": {
+          "node": "resolveur",
+          "interface": "eth2",
+          "mac": "aa:c1:ab:c5:f0:61",
+          "peer": "z"
+        },
+        "z": {
+          "node": "br-lan",
+          "interface": "resolveur-lan",
+          "mac": "aa:c1:ab:0a:02:6e",
+          "peer": "a"
+        }
+      }
+    },
+    {
+      "endpoints": {
+        "a": {
+          "node": "attaquant",
+          "interface": "eth2",
+          "mac": "aa:c1:ab:98:02:73",
+          "peer": "z"
+        },
+        "z": {
+          "node": "br-lan",
+          "interface": "attaquant-lan",
+          "mac": "aa:c1:ab:75:11:28",
+          "peer": "a"
+        }
+      }
+    },
+    {
+      "endpoints": {
+        "a": {
+          "node": "dnsdist",
+          "interface": "eth1",
+          "mac": "aa:c1:ab:b0:f6:42",
+          "peer": "z"
+        },
+        "z": {
+          "node": "br-lan",
+          "interface": "dnsdist-lan",
+          "mac": "aa:c1:ab:f2:fc:50",
+          "peer": "a"
+        }
+      }
+    },
+    {
+      "endpoints": {
+        "a": {
+          "node": "client",
+          "interface": "eth1",
+          "mac": "aa:c1:ab:c1:8c:5a",
+          "peer": "z"
+        },
+        "z": {
+          "node": "br-lan",
+          "interface": "client-lan",
+          "mac": "aa:c1:ab:16:fa:c2",
+          "peer": "a"
+        }
+      }
+    }
+  ]
+}
