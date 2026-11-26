@@ -3,7 +3,7 @@
 # A lancer apres chaque ./reset-lab.sh :  ./resolveur/setup.sh
 set -e
 
-C="clab-labo-dns-resolveur"
+C="clab-dns-lab-resolveur"
 DIR="$(cd "$(dirname "$0")" && pwd)"
 
 echo "=== 1. Installation d'Unbound et de dig ==="
@@ -11,6 +11,7 @@ docker exec "$C" apk add unbound bind-tools
 
 echo "=== 2. Copie de la configuration ==="
 docker cp "$DIR/unbound.conf" "$C":/etc/unbound/unbound.conf
+docker cp "$DIR/../configs/root.hints" "$C":/etc/unbound/root.hints
 docker exec "$C" sh -c "touch /var/log/unbound.log"
 
 echo "=== 3. Verification de la configuration ==="
