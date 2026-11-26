@@ -5,7 +5,9 @@
 # Ce script :
 #   1. Detruit l'ancien lab Containerlab s'il existe
 #   2. Recree les bridges reseau br-dns et br-lan (ils ne survivent pas a un reboot)
-#   3. Redeploie la topologie complete (les IP sont assignees automatiquement)
+#   3. Construit l'image BIND (dns-lab-bind:1)
+#   4. Redeploie la topologie complete (IP assignees par la topologie)
+#   5. Lance BIND sur racine, tld et ns1
 #
 # Usage : sudo ./reset-lab.sh
 
@@ -29,8 +31,14 @@ for BR in br-dns br-lan; do
 done
 
 echo ""
-echo "=== 3. Deploiement de la topologie ==="
+echo "=== 3. Construction de l'image BIND (dns-lab-bind:1) ==="
+docker build -t dns-lab-bind:1 docker/
+
+echo ""
+echo "=== 4. Deploiement de la topologie ==="
 sudo containerlab deploy -t "$TOPO"
+
+echo ""
 
 echo ""
 echo "=== Termine ! Lance ./healthcheck.sh pour verifier que tout fonctionne. ==="
