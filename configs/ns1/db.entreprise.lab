@@ -1,0 +1,19 @@
+
+$TTL 3600
+@       IN SOA  ns1.entreprise.lab. admin.entreprise.lab. (
+                1       ; serial
+                3600    ; refresh
+                900     ; retry
+                604800  ; expire
+                3600 )  ; minimum
+
+entreprise.lab.         IN NS   ns1.entreprise.lab.
+ns1.entreprise.lab.     IN A    10.53.0.31
+ns1.entreprise.lab.     IN AAAA fd00:53:0::31
+
+entreprise.lab.         IN MX   10 mail.entreprise.lab.
+mail.entreprise.lab.    IN A    10.53.0.25
+mail.entreprise.lab.    IN AAAA fd00:53:0::25
+
+www.entreprise.lab.     IN A    10.53.0.80
+www.entreprise.lab.     IN AAAA fd00:53:0::80

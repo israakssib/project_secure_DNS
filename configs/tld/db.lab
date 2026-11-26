@@ -1,0 +1,17 @@
+
+$TTL 3600
+@       IN SOA  ns.tld.lab. admin.tld.lab. (
+                1       ; serial
+                3600    ; refresh
+                900     ; retry
+                604800  ; expire
+                3600 )  ; minimum
+
+lab.                IN NS   ns.tld.lab.
+ns.tld.lab.         IN A    10.53.0.20
+ns.tld.lab.         IN AAAA fd00:53:0::20
+
+; délégation de entreprise.lab vers ns1
+entreprise.lab.     IN NS   ns1.entreprise.lab.
+ns1.entreprise.lab. IN A    10.53.0.31
+ns1.entreprise.lab. IN AAAA fd00:53:0::31
