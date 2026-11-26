@@ -1,4 +1,4 @@
-name: labo-dns
+name: dns-lab
 
 topology:
   nodes:

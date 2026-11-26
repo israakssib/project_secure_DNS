@@ -5,7 +5,7 @@
 # Usage : ./healthcheck.sh
 
 echo "=== 1. Verification des adresses IP (resolveur) ==="
-IP_V4=$(docker exec clab-labo-dns-resolveur ip addr show eth1 2>/dev/null | grep -oP 'inet \K[\d.]+')
+IP_V4=$(docker exec clab-dns-lab-resolveur ip addr show eth1 2>/dev/null | grep -oP 'inet \K[\d.]+')
 if [ "$IP_V4" == "10.53.0.53" ]; then
     echo "OK : resolveur a bien 10.53.0.53 sur eth1"
 else
@@ -14,7 +14,7 @@ fi
 
 echo ""
 echo "=== 2. Test de connectivite : client -> resolveur (doit reussir) ==="
-if docker exec clab-labo-dns-client ping -c 3 -W 2 10.53.1.53 &> /tmp/ping1.log; then
+if docker exec clab-dns-lab-client ping -c 3 -W 2 10.53.1.53 &> /tmp/ping1.log; then
     echo "OK : client peut joindre le resolveur (0% perte attendu)"
 else
     echo "ECHEC : client ne peut pas joindre le resolveur !"
@@ -23,7 +23,7 @@ grep "packet loss" /tmp/ping1.log
 
 echo ""
 echo "=== 3. Test d'isolation : client -> racine (doit echouer, 100% perte) ==="
-docker exec clab-labo-dns-client ping -c 3 -W 2 10.53.0.10 &> /tmp/ping2.log
+docker exec clab-dns-lab-client ping -c 3 -W 2 10.53.0.10 &> /tmp/ping2.log
 LOSS=$(grep -oP '\d+(?=% packet loss)' /tmp/ping2.log)
 if [ "$LOSS" == "100" ]; then
     echo "OK : isolation br-dns/br-lan respectee (100% perte, comme attendu)"
