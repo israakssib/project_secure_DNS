@@ -1,1 +1,8 @@
 clab-*/
+
+# Cles privees (DNSSEC, TLS) : ne jamais commiter
+*.private
+*.key
+*.pem
+*.p12
+keys/
