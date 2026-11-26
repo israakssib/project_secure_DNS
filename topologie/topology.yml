@@ -45,7 +45,7 @@ topology:
 
     resolveur:
       kind: linux
-      image: alpine:latest
+      image: alpine:3.20
       exec:
         - ip addr add 10.53.0.53/24 dev eth1
         - ip -6 addr add fd00:53:0::53/64 dev eth1
@@ -54,7 +54,7 @@ topology:
 
     attaquant:
       kind: linux
-      image: alpine:latest
+      image: alpine:3.20
       exec:
         - ip addr add 10.53.0.66/24 dev eth1
         - ip -6 addr add fd00:53:0::66/64 dev eth1
@@ -63,14 +63,14 @@ topology:
 
     dnsdist:
       kind: linux
-      image: alpine:latest
+      image: alpine:3.20
       exec:
         - ip addr add 10.53.1.2/24 dev eth1
         - ip -6 addr add fd00:53:1::2/64 dev eth1
 
     client:
       kind: linux
-      image: alpine:latest
+      image: alpine:3.20
       exec:
         - ip addr add 10.53.1.100/24 dev eth1
         - ip -6 addr add fd00:53:1::100/64 dev eth1

@@ -8,6 +8,7 @@ A chaque fois que tu cherches a travailler sur le lab (nouveau clone du repo, VM
 
 ```bash
 cd ~/labo-dns
+docker build -t dns-lab-bind:1 docker/
 ./reset-lab.sh
 ./healthcheck.sh
 ```
