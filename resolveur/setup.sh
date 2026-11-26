@@ -26,7 +26,7 @@ sleep 1
 echo "=== 5. Tests ==="
 docker exec "$C" netstat -lnup | grep ":53 "
 docker exec "$C" unbound-control status | grep -E "version|is running"
-R=$(docker exec "$C" dig @127.0.0.1 www.entreprise.lab +short)
+R=$(docker exec "$C" dig @127.0.0.1 www.entreprise.lab +short) || true
 echo "$R"
 [ "$R" = "10.53.0.80" ] || { echo "ERREUR : www.entreprise.lab ne renvoie pas 10.53.0.80"; exit 1; }
 
