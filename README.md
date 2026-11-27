@@ -9,6 +9,9 @@ A chaque fois que tu cherches a travailler sur le lab (nouveau clone du repo, VM
 ```bash
 cd ~/labo-dns
 docker build -t dns-lab-bind:1 docker/
+docker build -t dns-lab-resolver:1 docker/resolveur
+docker build -t dns-lab-attacker:1 docker/attaquant
+docker build -t dns-lab-dnsdist:1 docker/dnsdist
 ./reset-lab.sh
 ./healthcheck.sh
 ```
