@@ -22,13 +22,29 @@ fi
 grep "packet loss" /tmp/ping1.log
 
 echo ""
-echo "=== 3. Test d'isolation : client -> racine (doit echouer, 100% perte) ==="
+echo "=== 3. Test d'isolation reseau : client -> racine (doit echouer) ==="
 docker exec clab-dns-lab-client ping -c 3 -W 2 10.53.0.10 &> /tmp/ping2.log
 LOSS=$(grep -oP '\d+(?=% packet loss)' /tmp/ping2.log)
-if [ "$LOSS" == "100" ]; then
-    echo "OK : isolation br-dns/br-lan respectee (100% perte, comme attendu)"
+if [ "$LOSS" == "100" ] || grep -q "Network unreachable" /tmp/ping2.log; then
+    echo "OK : isolation br-dns/br-lan respectee (aucune route possible, comme attendu)"
 else
-    echo "ATTENTION : perte de $LOSS% au lieu de 100% — l'isolation pourrait etre cassee !"
+    echo "ATTENTION : le client a reussi a joindre 10.53.0.10 — l'isolation pourrait etre cassee !"
+fi
+
+echo ""
+echo "=== 4. Test d'isolation Internet : aucun conteneur ne doit avoir de route par defaut ==="
+FAIL=0
+for N in racine tld ns1 resolveur attaquant dnsdist client; do
+    ROUTE=$(docker exec clab-dns-lab-$N ip route show 2>/dev/null | grep "^default")
+    if [ -z "$ROUTE" ]; then
+        echo "OK : $N n'a pas de route vers Internet"
+    else
+        echo "ECHEC : $N a encore une route par defaut ($ROUTE)"
+        FAIL=1
+    fi
+done
+if [ "$FAIL" == "0" ]; then
+    echo "OK : isolation Internet confirmee sur tous les conteneurs"
 fi
 
 echo ""

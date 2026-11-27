@@ -18,6 +18,7 @@ topology:
         - ip addr add 10.53.0.10/24 dev eth1
         - ip -6 addr add fd00:53:0::10/64 dev eth1
         - named -c /etc/bind/named.conf
+        - ip route del default
 
     tld:
       kind: linux
@@ -30,6 +31,7 @@ topology:
         - ip addr add 10.53.0.20/24 dev eth1
         - ip -6 addr add fd00:53:0::20/64 dev eth1
         - named -c /etc/bind/named.conf
+        - ip route del default
 
     ns1:
       kind: linux
@@ -42,31 +44,35 @@ topology:
         - ip addr add 10.53.0.31/24 dev eth1
         - ip -6 addr add fd00:53:0::31/64 dev eth1
         - named -c /etc/bind/named.conf
+        - ip route del default
 
     resolveur:
       kind: linux
-      image: alpine:3.20
+      image: dns-lab-resolver:1
       exec:
         - ip addr add 10.53.0.53/24 dev eth1
         - ip -6 addr add fd00:53:0::53/64 dev eth1
         - ip addr add 10.53.1.53/24 dev eth2
         - ip -6 addr add fd00:53:1::53/64 dev eth2
+        - ip route del default
 
     attaquant:
       kind: linux
-      image: alpine:3.20
+      image: dns-lab-attacker:1
       exec:
         - ip addr add 10.53.0.66/24 dev eth1
         - ip -6 addr add fd00:53:0::66/64 dev eth1
         - ip addr add 10.53.1.66/24 dev eth2
         - ip -6 addr add fd00:53:1::66/64 dev eth2
+        - ip route del default
 
     dnsdist:
       kind: linux
-      image: alpine:3.20
+      image: dns-lab-dnsdist:1
       exec:
         - ip addr add 10.53.1.2/24 dev eth1
         - ip -6 addr add fd00:53:1::2/64 dev eth1
+        - ip route del default
 
     client:
       kind: linux
@@ -74,6 +80,7 @@ topology:
       exec:
         - ip addr add 10.53.1.100/24 dev eth1
         - ip -6 addr add fd00:53:1::100/64 dev eth1
+        - ip route del default
 
   links:
     - endpoints: ["racine:eth1", "br-dns:racine"]
