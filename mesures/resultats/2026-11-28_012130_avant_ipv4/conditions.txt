@@ -1,0 +1,7 @@
+date        : Sat Nov 28 01:21:30 AM UTC 2026
+phase       : avant   famille : IPv4   resolveur : 10.53.1.53
+commit      : ef62f41
+repetitions : 5   dnsperf : 30 s   resperf : rampe 30 s, max 300000 req/s
+VM          : 4 vCPU, 5.3Gi de RAM, noyau 7.0.0-44-generic
+docker      : Docker version 29.8.1, build 4a63305
+requetes    : www.entreprise.lab A www.entreprise.lab AAAA mail.entreprise.lab A mail.entreprise.lab AAAA entreprise.lab MX entreprise.lab DNSKEY gros.entreprise.lab TXT
