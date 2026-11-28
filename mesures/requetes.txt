@@ -4,3 +4,4 @@ mail.entreprise.lab A
 mail.entreprise.lab AAAA
 entreprise.lab MX
 entreprise.lab DNSKEY
+gros.entreprise.lab TXT
