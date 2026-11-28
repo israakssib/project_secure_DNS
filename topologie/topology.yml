@@ -30,9 +30,8 @@ topology:
       exec:
         - ip addr add 10.53.0.20/24 dev eth1
         - ip -6 addr add fd00:53:0::20/64 dev eth1
-        - named -c /etc/bind/named.conf
         - ip route del default
-
+        - named -c /etc/bind/named.conf
     ns1:
       kind: linux
       image: dns-lab-bind:1
@@ -43,12 +42,14 @@ topology:
       exec:
         - ip addr add 10.53.0.31/24 dev eth1
         - ip -6 addr add fd00:53:0::31/64 dev eth1
-        - named -c /etc/bind/named.conf
         - ip route del default
-
+        - named -c /etc/bind/named.conf
     resolveur:
       kind: linux
       image: dns-lab-resolver:1
+      binds:
+        - ../resolveur/unbound.conf:/etc/unbound/unbound.conf:ro
+        - ../configs/root.hints:/etc/unbound/root.hints:ro
       exec:
         - ip addr add 10.53.0.53/24 dev eth1
         - ip -6 addr add fd00:53:0::53/64 dev eth1
@@ -69,11 +70,16 @@ topology:
     dnsdist:
       kind: linux
       image: dns-lab-dnsdist:1
+      entrypoint: tail
+      cmd: -f /dev/null
+      binds:
+        - ../docker/dnsdist/dnsdist.conf:/etc/dnsdist/dnsdist.conf:ro
+        - ${DNS_PKI_DIR}:/etc/dnsdist/tls:ro
       exec:
         - ip addr add 10.53.1.2/24 dev eth1
         - ip -6 addr add fd00:53:1::2/64 dev eth1
         - ip route del default
-
+        - sh -c "dnsdist -C /etc/dnsdist/dnsdist.conf &"
     client:
       kind: linux
       image: alpine:3.23
