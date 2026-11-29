@@ -1,0 +1,22 @@
+DNS Resolution Performance Testing Tool
+Version 2.14.0
+
+[Status] Command line: resperf -s fd00:53:1::53 -d /tmp/requetes_resperf.txt -m 300000 -r 30 -c 2 -t 2 -D
+[Status] Sending
+[Status] Reached 65536 outstanding queries
+[Status] Waiting for more responses
+[Status] Testing complete
+
+Statistics:
+
+  Queries sent:         894995
+  Queries completed:    829602
+  Queries lost:         65393
+  Response codes:       NOERROR 829602 (100.00%)
+
+  Run time (s):         15.379052
+  Maximum throughput:   122500.000000 qps
+  Lost at that point:   0.00%
+
+  Connection attempts:  0 (0 successful, 0.00%)
+
