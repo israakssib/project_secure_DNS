@@ -1,0 +1,54 @@
+DNS Performance Testing Tool
+Version 2.14.0
+
+[Status] Command line: dnsperf -s fd00:53:1::2 -m doh -d /tmp/requetes.txt -l 30
+[Status] Sending queries (to [fd00:53:1::2]:443)
+[Status] Started at: Sun Nov 29 22:19:02 2026
+[Status] Stopping after 30.000000 seconds
+Warning: received a response with an unexpected (maybe timed out) id: 30840
+[Timeout] Query timed out: msg id 22555
+[Timeout] Query timed out: msg id 54665
+[Timeout] Query timed out: msg id 62071
+[Timeout] Query timed out: msg id 38690
+[Timeout] Query timed out: msg id 38697
+[Timeout] Query timed out: msg id 38703
+[Timeout] Query timed out: msg id 38907
+[Timeout] Query timed out: msg id 49553
+[Timeout] Query timed out: msg id 54503
+[Timeout] Query timed out: msg id 61492
+[Timeout] Query timed out: msg id 61424
+[Timeout] Query timed out: msg id 64854
+[Timeout] Query timed out: msg id 21309
+[Timeout] Query timed out: msg id 47054
+[Timeout] Query timed out: msg id 26353
+[Timeout] Query timed out: msg id 26133
+[Timeout] Query timed out: msg id 26144
+[Timeout] Query timed out: msg id 26319
+[Timeout] Query timed out: msg id 47933
+[Timeout] Query timed out: msg id 56951
+[Status] Testing complete (time limit)
+
+Statistics:
+
+  Queries sent:         934338
+  Queries completed:    934318 (100.00%)
+  Queries lost:         20 (0.00%)
+
+  Response codes:       NOERROR 934318 (100.00%)
+  Average packet size:  request 35, response 305
+  Run time (s):         30.001373
+  Queries per second:   31142.508045
+
+  Average Latency (s):  0.002853 (min 0.000070, max 0.191602)
+  Latency StdDev (s):   0.002701
+
+Connection Statistics:
+
+  Connection attempts:  1 (1 successful, 100.00%)
+
+  Average Latency (s):  0.008815 (min 0.008815, max 0.008815)
+
+DNS-over-HTTPS statistics:
+
+  HTTP/2 return codes:  200: 934319
+

@@ -1,0 +1,698 @@
+DNS Performance Testing Tool
+Version 2.14.0
+
+[Status] Command line: dnsperf -s 10.53.1.2 -m doh -d /tmp/requetes.txt -l 30
+[Status] Sending queries (to 10.53.1.2:443)
+[Status] Started at: Sun Nov 29 22:10:55 2026
+[Status] Stopping after 30.000000 seconds
+[Timeout] Query timed out: msg id 54718
+[Timeout] Query timed out: msg id 54725
+[Timeout] Query timed out: msg id 54732
+[Timeout] Query timed out: msg id 54739
+[Timeout] Query timed out: msg id 54746
+Warning: received a response with an unexpected (maybe timed out) id: 54739
+Warning: received a response with an unexpected (maybe timed out) id: 54725
+Warning: received a response with an unexpected (maybe timed out) id: 54732
+Warning: received a response with an unexpected (maybe timed out) id: 54718
+Warning: received a response with an unexpected (maybe timed out) id: 54746
+[Timeout] Query timed out: msg id 54264
+[Timeout] Query timed out: msg id 54299
+[Timeout] Query timed out: msg id 54306
+[Timeout] Query timed out: msg id 54321
+[Timeout] Query timed out: msg id 54334
+[Timeout] Query timed out: msg id 54367
+[Timeout] Query timed out: msg id 54376
+[Timeout] Query timed out: msg id 54391
+[Timeout] Query timed out: msg id 54404
+[Timeout] Query timed out: msg id 54375
+[Timeout] Query timed out: msg id 54446
+[Timeout] Query timed out: msg id 54461
+[Timeout] Query timed out: msg id 54474
+[Timeout] Query timed out: msg id 54509
+[Timeout] Query timed out: msg id 54516
+[Timeout] Query timed out: msg id 54531
+[Timeout] Query timed out: msg id 54545
+[Timeout] Query timed out: msg id 54584
+[Timeout] Query timed out: msg id 54593
+[Timeout] Query timed out: msg id 54609
+[Timeout] Query timed out: msg id 54625
+[Timeout] Query timed out: msg id 54666
+[Timeout] Query timed out: msg id 54674
+[Timeout] Query timed out: msg id 54691
+[Timeout] Query timed out: msg id 54707
+[Timeout] Query timed out: msg id 54748
+[Timeout] Query timed out: msg id 54755
+[Timeout] Query timed out: msg id 54771
+Warning: received a response with an unexpected (maybe timed out) id: 54264
+Warning: received a response with an unexpected (maybe timed out) id: 54299
+Warning: received a response with an unexpected (maybe timed out) id: 54306
+Warning: received a response with an unexpected (maybe timed out) id: 54321
+[Timeout] Query timed out: msg id 54779
+Warning: received a response with an unexpected (maybe timed out) id: 54334
+[Timeout] Query timed out: msg id 54812
+[Timeout] Query timed out: msg id 54819
+Warning: received a response with an unexpected (maybe timed out) id: 54367
+[Timeout] Query timed out: msg id 54834
+Warning: received a response with an unexpected (maybe timed out) id: 54376
+Warning: received a response with an unexpected (maybe timed out) id: 54391
+[Timeout] Query timed out: msg id 54848
+[Timeout] Query timed out: msg id 54856
+[Timeout] Query timed out: msg id 54863
+[Timeout] Query timed out: msg id 54877
+[Timeout] Query timed out: msg id 54918
+Warning: received a response with an unexpected (maybe timed out) id: 54404
+[Timeout] Query timed out: msg id 54947
+Warning: received a response with an unexpected (maybe timed out) id: 54375
+[Timeout] Query timed out: msg id 54967
+[Timeout] Query timed out: msg id 54974
+Warning: received a response with an unexpected (maybe timed out) id: 54446
+[Timeout] Query timed out: msg id 54988
+Warning: received a response with an unexpected (maybe timed out) id: 54474
+Warning: received a response with an unexpected (maybe timed out) id: 54461
+[Timeout] Query timed out: msg id 55010
+Warning: received a response with an unexpected (maybe timed out) id: 54509
+Warning: received a response with an unexpected (maybe timed out) id: 54516
+Warning: received a response with an unexpected (maybe timed out) id: 54531
+[Timeout] Query timed out: msg id 55044
+[Timeout] Query timed out: msg id 55051
+[Timeout] Query timed out: msg id 55058
+[Timeout] Query timed out: msg id 55080
+[Timeout] Query timed out: msg id 55114
+Warning: received a response with an unexpected (maybe timed out) id: 54545
+Warning: received a response with an unexpected (maybe timed out) id: 54584
+Warning: received a response with an unexpected (maybe timed out) id: 54593
+[Timeout] Query timed out: msg id 55143
+[Timeout] Query timed out: msg id 55157
+[Timeout] Query timed out: msg id 55163
+[Timeout] Query timed out: msg id 55170
+[Timeout] Query timed out: msg id 55227
+Warning: received a response with an unexpected (maybe timed out) id: 54609
+[Timeout] Query timed out: msg id 55233
+Warning: received a response with an unexpected (maybe timed out) id: 54625
+[Timeout] Query timed out: msg id 55247
+[Timeout] Query timed out: msg id 55254
+[Timeout] Query timed out: msg id 55261
+[Timeout] Query timed out: msg id 55268
+Warning: received a response with an unexpected (maybe timed out) id: 54666
+[Timeout] Query timed out: msg id 55276
+Warning: received a response with an unexpected (maybe timed out) id: 54674
+[Timeout] Query timed out: msg id 55283
+[Timeout] Query timed out: msg id 55290
+[Timeout] Query timed out: msg id 55297
+[Timeout] Query timed out: msg id 55303
+Warning: received a response with an unexpected (maybe timed out) id: 54691
+Warning: received a response with an unexpected (maybe timed out) id: 54707
+[Timeout] Query timed out: msg id 55310
+[Timeout] Query timed out: msg id 55317
+[Timeout] Query timed out: msg id 55324
+[Timeout] Query timed out: msg id 55331
+Warning: received a response with an unexpected (maybe timed out) id: 54748
+[Timeout] Query timed out: msg id 55338
+Warning: received a response with an unexpected (maybe timed out) id: 54755
+[Timeout] Query timed out: msg id 55346
+[Timeout] Query timed out: msg id 55353
+[Timeout] Query timed out: msg id 55360
+[Timeout] Query timed out: msg id 55367
+Warning: received a response with an unexpected (maybe timed out) id: 54771
+[Timeout] Query timed out: msg id 55373
+[Timeout] Query timed out: msg id 55380
+[Timeout] Query timed out: msg id 55387
+[Timeout] Query timed out: msg id 55401
+[Timeout] Query timed out: msg id 55416
+Warning: received a response with an unexpected (maybe timed out) id: 54779
+[Timeout] Query timed out: msg id 55437
+Warning: received a response with an unexpected (maybe timed out) id: 54819
+Warning: received a response with an unexpected (maybe timed out) id: 54812
+Warning: received a response with an unexpected (maybe timed out) id: 54834
+Warning: received a response with an unexpected (maybe timed out) id: 54848
+Warning: received a response with an unexpected (maybe timed out) id: 54856
+[Timeout] Query timed out: msg id 55507
+[Timeout] Query timed out: msg id 55577
+[Timeout] Query timed out: msg id 55647
+Warning: received a response with an unexpected (maybe timed out) id: 54863
+[Timeout] Query timed out: msg id 55717
+Warning: received a response with an unexpected (maybe timed out) id: 54877
+Warning: received a response with an unexpected (maybe timed out) id: 54918
+[Timeout] Query timed out: msg id 55787
+[Timeout] Query timed out: msg id 55857
+Warning: received a response with an unexpected (maybe timed out) id: 54947
+Warning: received a response with an unexpected (maybe timed out) id: 54967
+[Timeout] Query timed out: msg id 55927
+[Timeout] Query timed out: msg id 55997
+Warning: received a response with an unexpected (maybe timed out) id: 54974
+Warning: received a response with an unexpected (maybe timed out) id: 54988
+Warning: received a response with an unexpected (maybe timed out) id: 55010
+Warning: received a response with an unexpected (maybe timed out) id: 55044
+[Timeout] Query timed out: msg id 56067
+Warning: received a response with an unexpected (maybe timed out) id: 55051
+Warning: received a response with an unexpected (maybe timed out) id: 55058
+[Timeout] Query timed out: msg id 56137
+[Timeout] Query timed out: msg id 56207
+Warning: received a response with an unexpected (maybe timed out) id: 55114
+Warning: received a response with an unexpected (maybe timed out) id: 55080
+Warning: received a response with an unexpected (maybe timed out) id: 55143
+Warning: received a response with an unexpected (maybe timed out) id: 55157
+[Timeout] Query timed out: msg id 56277
+[Timeout] Query timed out: msg id 56347
+Warning: received a response with an unexpected (maybe timed out) id: 55163
+Warning: received a response with an unexpected (maybe timed out) id: 55170
+Warning: received a response with an unexpected (maybe timed out) id: 55227
+Warning: received a response with an unexpected (maybe timed out) id: 55247
+Warning: received a response with an unexpected (maybe timed out) id: 55233
+Warning: received a response with an unexpected (maybe timed out) id: 55254
+[Timeout] Query timed out: msg id 56417
+[Timeout] Query timed out: msg id 56487
+Warning: received a response with an unexpected (maybe timed out) id: 55261
+Warning: received a response with an unexpected (maybe timed out) id: 55268
+Warning: received a response with an unexpected (maybe timed out) id: 55283
+Warning: received a response with an unexpected (maybe timed out) id: 55276
+Warning: received a response with an unexpected (maybe timed out) id: 55290
+[Timeout] Query timed out: msg id 56557
+Warning: received a response with an unexpected (maybe timed out) id: 55303
+Warning: received a response with an unexpected (maybe timed out) id: 55310
+Warning: received a response with an unexpected (maybe timed out) id: 55317
+[Timeout] Query timed out: msg id 56627
+Warning: received a response with an unexpected (maybe timed out) id: 55297
+Warning: received a response with an unexpected (maybe timed out) id: 55324
+[Timeout] Query timed out: msg id 56697
+[Timeout] Query timed out: msg id 56767
+[Timeout] Query timed out: msg id 56837
+[Timeout] Query timed out: msg id 56907
+Warning: received a response with an unexpected (maybe timed out) id: 55331
+Warning: received a response with an unexpected (maybe timed out) id: 55338
+Warning: received a response with an unexpected (maybe timed out) id: 55346
+Warning: received a response with an unexpected (maybe timed out) id: 55353
+Warning: received a response with an unexpected (maybe timed out) id: 55360
+[Timeout] Query timed out: msg id 56977
+Warning: received a response with an unexpected (maybe timed out) id: 55367
+Warning: received a response with an unexpected (maybe timed out) id: 55373
+Warning: received a response with an unexpected (maybe timed out) id: 55380
+Warning: received a response with an unexpected (maybe timed out) id: 55387
+[Timeout] Query timed out: msg id 57047
+Warning: received a response with an unexpected (maybe timed out) id: 55401
+[Timeout] Query timed out: msg id 57117
+[Timeout] Query timed out: msg id 57187
+Warning: received a response with an unexpected (maybe timed out) id: 55437
+Warning: received a response with an unexpected (maybe timed out) id: 55507
+Warning: received a response with an unexpected (maybe timed out) id: 55577
+Warning: received a response with an unexpected (maybe timed out) id: 55416
+[Timeout] Query timed out: msg id 57257
+Warning: received a response with an unexpected (maybe timed out) id: 55647
+Warning: received a response with an unexpected (maybe timed out) id: 55717
+Warning: received a response with an unexpected (maybe timed out) id: 55787
+Warning: received a response with an unexpected (maybe timed out) id: 55857
+Warning: received a response with an unexpected (maybe timed out) id: 55927
+[Timeout] Query timed out: msg id 57327
+[Timeout] Query timed out: msg id 57397
+Warning: received a response with an unexpected (maybe timed out) id: 55997
+Warning: received a response with an unexpected (maybe timed out) id: 56067
+Warning: received a response with an unexpected (maybe timed out) id: 56137
+Warning: received a response with an unexpected (maybe timed out) id: 56207
+Warning: received a response with an unexpected (maybe timed out) id: 56277
+[Timeout] Query timed out: msg id 57467
+[Timeout] Query timed out: msg id 57537
+Warning: received a response with an unexpected (maybe timed out) id: 56347
+Warning: received a response with an unexpected (maybe timed out) id: 56417
+Warning: received a response with an unexpected (maybe timed out) id: 56487
+Warning: received a response with an unexpected (maybe timed out) id: 56557
+[Timeout] Query timed out: msg id 57607
+Warning: received a response with an unexpected (maybe timed out) id: 56627
+Warning: received a response with an unexpected (maybe timed out) id: 56697
+[Timeout] Query timed out: msg id 57677
+[Timeout] Query timed out: msg id 57747
+Warning: received a response with an unexpected (maybe timed out) id: 56767
+Warning: received a response with an unexpected (maybe timed out) id: 56837
+Warning: received a response with an unexpected (maybe timed out) id: 56907
+Warning: received a response with an unexpected (maybe timed out) id: 56977
+Warning: received a response with an unexpected (maybe timed out) id: 57047
+[Timeout] Query timed out: msg id 57817
+[Timeout] Query timed out: msg id 57887
+[Timeout] Query timed out: msg id 57957
+Warning: received a response with an unexpected (maybe timed out) id: 57117
+Warning: received a response with an unexpected (maybe timed out) id: 57187
+Warning: received a response with an unexpected (maybe timed out) id: 57257
+Warning: received a response with an unexpected (maybe timed out) id: 57327
+Warning: received a response with an unexpected (maybe timed out) id: 57397
+[Timeout] Query timed out: msg id 58027
+Warning: received a response with an unexpected (maybe timed out) id: 57467
+Warning: received a response with an unexpected (maybe timed out) id: 57537
+Warning: received a response with an unexpected (maybe timed out) id: 57607
+[Timeout] Query timed out: msg id 58097
+Warning: received a response with an unexpected (maybe timed out) id: 57677
+[Timeout] Query timed out: msg id 58167
+Warning: received a response with an unexpected (maybe timed out) id: 57747
+Warning: received a response with an unexpected (maybe timed out) id: 57817
+Warning: received a response with an unexpected (maybe timed out) id: 57887
+[Timeout] Query timed out: msg id 58237
+[Timeout] Query timed out: msg id 58260
+Warning: received a response with an unexpected (maybe timed out) id: 57957
+Warning: received a response with an unexpected (maybe timed out) id: 58027
+Warning: received a response with an unexpected (maybe timed out) id: 58097
+[Timeout] Query timed out: msg id 58377
+Warning: received a response with an unexpected (maybe timed out) id: 58167
+Warning: received a response with an unexpected (maybe timed out) id: 58237
+Warning: received a response with an unexpected (maybe timed out) id: 58260
+Warning: received a response with an unexpected (maybe timed out) id: 58377
+Warning: received a response with an unexpected (maybe timed out) id: 58447
+[Timeout] Query timed out: msg id 58447
+[Timeout] Query timed out: msg id 58517
+Warning: received a response with an unexpected (maybe timed out) id: 58517
+[Timeout] Query timed out: msg id 59447
+Warning: received a response with an unexpected (maybe timed out) id: 59447
+Warning: received a response with an unexpected (maybe timed out) id: 59503
+[Timeout] Query timed out: msg id 59503
+[Timeout] Query timed out: msg id 59510
+Warning: received a response with an unexpected (maybe timed out) id: 59510
+[Timeout] Query timed out: msg id 59700
+[Timeout] Query timed out: msg id 59734
+Warning: received a response with an unexpected (maybe timed out) id: 59700
+Warning: received a response with an unexpected (maybe timed out) id: 59734
+[Timeout] Query timed out: msg id 59777
+[Timeout] Query timed out: msg id 59783
+Warning: received a response with an unexpected (maybe timed out) id: 59777
+[Timeout] Query timed out: msg id 59790
+Warning: received a response with an unexpected (maybe timed out) id: 59790
+Warning: received a response with an unexpected (maybe timed out) id: 59783
+[Timeout] Query timed out: msg id 59765
+[Timeout] Query timed out: msg id 59818
+[Timeout] Query timed out: msg id 59826
+Warning: received a response with an unexpected (maybe timed out) id: 59818
+Warning: received a response with an unexpected (maybe timed out) id: 59826
+Warning: received a response with an unexpected (maybe timed out) id: 59765
+[Timeout] Query timed out: msg id 59847
+[Timeout] Query timed out: msg id 59853
+[Timeout] Query timed out: msg id 59860
+Warning: received a response with an unexpected (maybe timed out) id: 59853
+Warning: received a response with an unexpected (maybe timed out) id: 59847
+Warning: received a response with an unexpected (maybe timed out) id: 59860
+[Timeout] Query timed out: msg id 59881
+Warning: received a response with an unexpected (maybe timed out) id: 59888
+Warning: received a response with an unexpected (maybe timed out) id: 59896
+Warning: received a response with an unexpected (maybe timed out) id: 59881
+[Timeout] Query timed out: msg id 59888
+[Timeout] Query timed out: msg id 59896
+[Timeout] Query timed out: msg id 59923
+[Timeout] Query timed out: msg id 59930
+[Timeout] Query timed out: msg id 59937
+Warning: received a response with an unexpected (maybe timed out) id: 59930
+Warning: received a response with an unexpected (maybe timed out) id: 59937
+Warning: received a response with an unexpected (maybe timed out) id: 59923
+[Timeout] Query timed out: msg id 59958
+[Timeout] Query timed out: msg id 59966
+Warning: received a response with an unexpected (maybe timed out) id: 59958
+Warning: received a response with an unexpected (maybe timed out) id: 59966
+[Timeout] Query timed out: msg id 60028
+[Timeout] Query timed out: msg id 60063
+[Timeout] Query timed out: msg id 60070
+Warning: received a response with an unexpected (maybe timed out) id: 60028
+Warning: received a response with an unexpected (maybe timed out) id: 60070
+Warning: received a response with an unexpected (maybe timed out) id: 60063
+[Timeout] Query timed out: msg id 60084
+[Timeout] Query timed out: msg id 60098
+[Timeout] Query timed out: msg id 60133
+[Timeout] Query timed out: msg id 60140
+Warning: received a response with an unexpected (maybe timed out) id: 60084
+[Timeout] Query timed out: msg id 60154
+[Timeout] Query timed out: msg id 60168
+[Timeout] Query timed out: msg id 60203
+[Timeout] Query timed out: msg id 60210
+[Timeout] Query timed out: msg id 60224
+[Timeout] Query timed out: msg id 60238
+Warning: received a response with an unexpected (maybe timed out) id: 60098
+Warning: received a response with an unexpected (maybe timed out) id: 60133
+Warning: received a response with an unexpected (maybe timed out) id: 60140
+[Timeout] Query timed out: msg id 60273
+Warning: received a response with an unexpected (maybe timed out) id: 60154
+[Timeout] Query timed out: msg id 60280
+[Timeout] Query timed out: msg id 60294
+[Timeout] Query timed out: msg id 60308
+[Timeout] Query timed out: msg id 60343
+[Timeout] Query timed out: msg id 60350
+[Timeout] Query timed out: msg id 60364
+Warning: received a response with an unexpected (maybe timed out) id: 60168
+Warning: received a response with an unexpected (maybe timed out) id: 60203
+[Timeout] Query timed out: msg id 60378
+Warning: received a response with an unexpected (maybe timed out) id: 60224
+Warning: received a response with an unexpected (maybe timed out) id: 60210
+[Timeout] Query timed out: msg id 60413
+[Timeout] Query timed out: msg id 60420
+[Timeout] Query timed out: msg id 60434
+Warning: received a response with an unexpected (maybe timed out) id: 60238
+Warning: received a response with an unexpected (maybe timed out) id: 60273
+Warning: received a response with an unexpected (maybe timed out) id: 60280
+[Timeout] Query timed out: msg id 60448
+[Timeout] Query timed out: msg id 60483
+[Timeout] Query timed out: msg id 60490
+Warning: received a response with an unexpected (maybe timed out) id: 60308
+Warning: received a response with an unexpected (maybe timed out) id: 60294
+[Timeout] Query timed out: msg id 60504
+[Timeout] Query timed out: msg id 60518
+Warning: received a response with an unexpected (maybe timed out) id: 60343
+[Timeout] Query timed out: msg id 60553
+[Timeout] Query timed out: msg id 60560
+[Timeout] Query timed out: msg id 60574
+Warning: received a response with an unexpected (maybe timed out) id: 60350
+[Timeout] Query timed out: msg id 60588
+Warning: received a response with an unexpected (maybe timed out) id: 60364
+[Timeout] Query timed out: msg id 60623
+[Timeout] Query timed out: msg id 60630
+[Timeout] Query timed out: msg id 60644
+[Timeout] Query timed out: msg id 60658
+Warning: received a response with an unexpected (maybe timed out) id: 60378
+Warning: received a response with an unexpected (maybe timed out) id: 60413
+Warning: received a response with an unexpected (maybe timed out) id: 60420
+[Timeout] Query timed out: msg id 60693
+[Timeout] Query timed out: msg id 60700
+[Timeout] Query timed out: msg id 60714
+[Timeout] Query timed out: msg id 60728
+Warning: received a response with an unexpected (maybe timed out) id: 60434
+Warning: received a response with an unexpected (maybe timed out) id: 60448
+Warning: received a response with an unexpected (maybe timed out) id: 60483
+[Timeout] Query timed out: msg id 60763
+[Timeout] Query timed out: msg id 60770
+Warning: received a response with an unexpected (maybe timed out) id: 60490
+[Timeout] Query timed out: msg id 60784
+[Timeout] Query timed out: msg id 60798
+[Timeout] Query timed out: msg id 60833
+[Timeout] Query timed out: msg id 60840
+[Timeout] Query timed out: msg id 60854
+Warning: received a response with an unexpected (maybe timed out) id: 60504
+Warning: received a response with an unexpected (maybe timed out) id: 60518
+Warning: received a response with an unexpected (maybe timed out) id: 60553
+Warning: received a response with an unexpected (maybe timed out) id: 60560
+[Timeout] Query timed out: msg id 60861
+[Timeout] Query timed out: msg id 60868
+Warning: received a response with an unexpected (maybe timed out) id: 60574
+[Timeout] Query timed out: msg id 60897
+[Timeout] Query timed out: msg id 60938
+[Timeout] Query timed out: msg id 60967
+Warning: received a response with an unexpected (maybe timed out) id: 60588
+Warning: received a response with an unexpected (maybe timed out) id: 60623
+[Timeout] Query timed out: msg id 60973
+[Timeout] Query timed out: msg id 60994
+Warning: received a response with an unexpected (maybe timed out) id: 60630
+[Timeout] Query timed out: msg id 61008
+[Timeout] Query timed out: msg id 61016
+Warning: received a response with an unexpected (maybe timed out) id: 60644
+[Timeout] Query timed out: msg id 61023
+[Timeout] Query timed out: msg id 61037
+[Timeout] Query timed out: msg id 61057
+Warning: received a response with an unexpected (maybe timed out) id: 60658
+[Timeout] Query timed out: msg id 61064
+[Timeout] Query timed out: msg id 61078
+Warning: received a response with an unexpected (maybe timed out) id: 60693
+[Timeout] Query timed out: msg id 61107
+[Timeout] Query timed out: msg id 61120
+[Timeout] Query timed out: msg id 61177
+Warning: received a response with an unexpected (maybe timed out) id: 60700
+Warning: received a response with an unexpected (maybe timed out) id: 60714
+[Timeout] Query timed out: msg id 61190
+[Timeout] Query timed out: msg id 61211
+[Timeout] Query timed out: msg id 61233
+[Timeout] Query timed out: msg id 61247
+Warning: received a response with an unexpected (maybe timed out) id: 60728
+[Timeout] Query timed out: msg id 61253
+Warning: received a response with an unexpected (maybe timed out) id: 60763
+[Timeout] Query timed out: msg id 61260
+[Timeout] Query timed out: msg id 61288
+[Timeout] Query timed out: msg id 61310
+[Timeout] Query timed out: msg id 61358
+Warning: received a response with an unexpected (maybe timed out) id: 60770
+[Timeout] Query timed out: msg id 61380
+Warning: received a response with an unexpected (maybe timed out) id: 60784
+[Timeout] Query timed out: msg id 61387
+[Timeout] Query timed out: msg id 61393
+[Timeout] Query timed out: msg id 61400
+[Timeout] Query timed out: msg id 61407
+Warning: received a response with an unexpected (maybe timed out) id: 60798
+Warning: received a response with an unexpected (maybe timed out) id: 60833
+[Timeout] Query timed out: msg id 61414
+[Timeout] Query timed out: msg id 61421
+[Timeout] Query timed out: msg id 61428
+[Timeout] Query timed out: msg id 61436
+[Timeout] Query timed out: msg id 61443
+Warning: received a response with an unexpected (maybe timed out) id: 60840
+Warning: received a response with an unexpected (maybe timed out) id: 60854
+[Timeout] Query timed out: msg id 61450
+[Timeout] Query timed out: msg id 61457
+[Timeout] Query timed out: msg id 61463
+[Timeout] Query timed out: msg id 61470
+Warning: received a response with an unexpected (maybe timed out) id: 60861
+[Timeout] Query timed out: msg id 61477
+[Timeout] Query timed out: msg id 61484
+Warning: received a response with an unexpected (maybe timed out) id: 60868
+Warning: received a response with an unexpected (maybe timed out) id: 60897
+[Timeout] Query timed out: msg id 61498
+[Timeout] Query timed out: msg id 61506
+[Timeout] Query timed out: msg id 61513
+[Timeout] Query timed out: msg id 61520
+Warning: received a response with an unexpected (maybe timed out) id: 60938
+Warning: received a response with an unexpected (maybe timed out) id: 60967
+Warning: received a response with an unexpected (maybe timed out) id: 60973
+[Timeout] Query timed out: msg id 61527
+[Timeout] Query timed out: msg id 61547
+[Timeout] Query timed out: msg id 61561
+[Timeout] Query timed out: msg id 61597
+[Timeout] Query timed out: msg id 61631
+[Timeout] Query timed out: msg id 61667
+Warning: received a response with an unexpected (maybe timed out) id: 61008
+Warning: received a response with an unexpected (maybe timed out) id: 60994
+Warning: received a response with an unexpected (maybe timed out) id: 61016
+[Timeout] Query timed out: msg id 61694
+[Timeout] Query timed out: msg id 61737
+[Timeout] Query timed out: msg id 61807
+[Timeout] Query timed out: msg id 61877
+Warning: received a response with an unexpected (maybe timed out) id: 61023
+Warning: received a response with an unexpected (maybe timed out) id: 61037
+Warning: received a response with an unexpected (maybe timed out) id: 61057
+Warning: received a response with an unexpected (maybe timed out) id: 61064
+Warning: received a response with an unexpected (maybe timed out) id: 61078
+[Timeout] Query timed out: msg id 61904
+[Timeout] Query timed out: msg id 61947
+[Timeout] Query timed out: msg id 62017
+Warning: received a response with an unexpected (maybe timed out) id: 61107
+Warning: received a response with an unexpected (maybe timed out) id: 61120
+Warning: received a response with an unexpected (maybe timed out) id: 61190
+Warning: received a response with an unexpected (maybe timed out) id: 61211
+Warning: received a response with an unexpected (maybe timed out) id: 61177
+Warning: received a response with an unexpected (maybe timed out) id: 61247
+Warning: received a response with an unexpected (maybe timed out) id: 61233
+[Timeout] Query timed out: msg id 62087
+[Timeout] Query timed out: msg id 62100
+[Timeout] Query timed out: msg id 62157
+Warning: received a response with an unexpected (maybe timed out) id: 61253
+[Timeout] Query timed out: msg id 62227
+Warning: received a response with an unexpected (maybe timed out) id: 61260
+Warning: received a response with an unexpected (maybe timed out) id: 61288
+[Timeout] Query timed out: msg id 62297
+[Timeout] Query timed out: msg id 62346
+[Timeout] Query timed out: msg id 62368
+Warning: received a response with an unexpected (maybe timed out) id: 61358
+Warning: received a response with an unexpected (maybe timed out) id: 61310
+[Timeout] Query timed out: msg id 62437
+[Timeout] Query timed out: msg id 62507
+Warning: received a response with an unexpected (maybe timed out) id: 61387
+Warning: received a response with an unexpected (maybe timed out) id: 61380
+[Timeout] Query timed out: msg id 62573
+[Timeout] Query timed out: msg id 62644
+Warning: received a response with an unexpected (maybe timed out) id: 61393
+Warning: received a response with an unexpected (maybe timed out) id: 61400
+[Timeout] Query timed out: msg id 62717
+Warning: received a response with an unexpected (maybe timed out) id: 61414
+Warning: received a response with an unexpected (maybe timed out) id: 61407
+[Timeout] Query timed out: msg id 62784
+Warning: received a response with an unexpected (maybe timed out) id: 61428
+Warning: received a response with an unexpected (maybe timed out) id: 61421
+Warning: received a response with an unexpected (maybe timed out) id: 61436
+Warning: received a response with an unexpected (maybe timed out) id: 61443
+[Timeout] Query timed out: msg id 62857
+[Timeout] Query timed out: msg id 62927
+Warning: received a response with an unexpected (maybe timed out) id: 61450
+[Timeout] Query timed out: msg id 62997
+Warning: received a response with an unexpected (maybe timed out) id: 61457
+Warning: received a response with an unexpected (maybe timed out) id: 61463
+Warning: received a response with an unexpected (maybe timed out) id: 61470
+Warning: received a response with an unexpected (maybe timed out) id: 61477
+[Timeout] Query timed out: msg id 63067
+Warning: received a response with an unexpected (maybe timed out) id: 61484
+Warning: received a response with an unexpected (maybe timed out) id: 61498
+Warning: received a response with an unexpected (maybe timed out) id: 61506
+Warning: received a response with an unexpected (maybe timed out) id: 61513
+[Timeout] Query timed out: msg id 63137
+Warning: received a response with an unexpected (maybe timed out) id: 61520
+[Timeout] Query timed out: msg id 63207
+Warning: received a response with an unexpected (maybe timed out) id: 61527
+[Timeout] Query timed out: msg id 63277
+Warning: received a response with an unexpected (maybe timed out) id: 61561
+Warning: received a response with an unexpected (maybe timed out) id: 61547
+Warning: received a response with an unexpected (maybe timed out) id: 61631
+Warning: received a response with an unexpected (maybe timed out) id: 61597
+[Timeout] Query timed out: msg id 63347
+Warning: received a response with an unexpected (maybe timed out) id: 61667
+[Timeout] Query timed out: msg id 63417
+Warning: received a response with an unexpected (maybe timed out) id: 61737
+Warning: received a response with an unexpected (maybe timed out) id: 61694
+Warning: received a response with an unexpected (maybe timed out) id: 61807
+Warning: received a response with an unexpected (maybe timed out) id: 61877
+[Timeout] Query timed out: msg id 63487
+Warning: received a response with an unexpected (maybe timed out) id: 61904
+Warning: received a response with an unexpected (maybe timed out) id: 61947
+Warning: received a response with an unexpected (maybe timed out) id: 62017
+Warning: received a response with an unexpected (maybe timed out) id: 62087
+[Timeout] Query timed out: msg id 63510
+Warning: received a response with an unexpected (maybe timed out) id: 62100
+[Timeout] Query timed out: msg id 63627
+[Timeout] Query timed out: msg id 63697
+Warning: received a response with an unexpected (maybe timed out) id: 62157
+Warning: received a response with an unexpected (maybe timed out) id: 62227
+Warning: received a response with an unexpected (maybe timed out) id: 62297
+Warning: received a response with an unexpected (maybe timed out) id: 62346
+Warning: received a response with an unexpected (maybe timed out) id: 62368
+[Timeout] Query timed out: msg id 63767
+[Timeout] Query timed out: msg id 63837
+Warning: received a response with an unexpected (maybe timed out) id: 62437
+Warning: received a response with an unexpected (maybe timed out) id: 62507
+Warning: received a response with an unexpected (maybe timed out) id: 62573
+Warning: received a response with an unexpected (maybe timed out) id: 62644
+Warning: received a response with an unexpected (maybe timed out) id: 62717
+Warning: received a response with an unexpected (maybe timed out) id: 62784
+[Timeout] Query timed out: msg id 63907
+[Timeout] Query timed out: msg id 63930
+Warning: received a response with an unexpected (maybe timed out) id: 62857
+Warning: received a response with an unexpected (maybe timed out) id: 62927
+Warning: received a response with an unexpected (maybe timed out) id: 62997
+[Timeout] Query timed out: msg id 64047
+Warning: received a response with an unexpected (maybe timed out) id: 63067
+Warning: received a response with an unexpected (maybe timed out) id: 63137
+[Timeout] Query timed out: msg id 64117
+Warning: received a response with an unexpected (maybe timed out) id: 63207
+Warning: received a response with an unexpected (maybe timed out) id: 63277
+Warning: received a response with an unexpected (maybe timed out) id: 63347
+[Timeout] Query timed out: msg id 64187
+Warning: received a response with an unexpected (maybe timed out) id: 63417
+Warning: received a response with an unexpected (maybe timed out) id: 63487
+[Timeout] Query timed out: msg id 64257
+Warning: received a response with an unexpected (maybe timed out) id: 63510
+Warning: received a response with an unexpected (maybe timed out) id: 63627
+Warning: received a response with an unexpected (maybe timed out) id: 63697
+[Timeout] Query timed out: msg id 64327
+Warning: received a response with an unexpected (maybe timed out) id: 63767
+Warning: received a response with an unexpected (maybe timed out) id: 63837
+[Timeout] Query timed out: msg id 64397
+Warning: received a response with an unexpected (maybe timed out) id: 63907
+Warning: received a response with an unexpected (maybe timed out) id: 63930
+Warning: received a response with an unexpected (maybe timed out) id: 64047
+[Timeout] Query timed out: msg id 64467
+Warning: received a response with an unexpected (maybe timed out) id: 64117
+Warning: received a response with an unexpected (maybe timed out) id: 64187
+Warning: received a response with an unexpected (maybe timed out) id: 64257
+Warning: received a response with an unexpected (maybe timed out) id: 64327
+[Timeout] Query timed out: msg id 64537
+Warning: received a response with an unexpected (maybe timed out) id: 64397
+[Timeout] Query timed out: msg id 64607
+Warning: received a response with an unexpected (maybe timed out) id: 64467
+Warning: received a response with an unexpected (maybe timed out) id: 64537
+Warning: received a response with an unexpected (maybe timed out) id: 64607
+Warning: received a response with an unexpected (maybe timed out) id: 64677
+[Timeout] Query timed out: msg id 64677
+Warning: received a response with an unexpected (maybe timed out) id: 64900
+[Timeout] Query timed out: msg id 64900
+[Timeout] Query timed out: msg id 130
+[Timeout] Query timed out: msg id 157
+[Timeout] Query timed out: msg id 165
+[Timeout] Query timed out: msg id 182
+[Timeout] Query timed out: msg id 189
+[Timeout] Query timed out: msg id 203
+[Timeout] Query timed out: msg id 161
+[Timeout] Query timed out: msg id 125
+[Timeout] Query timed out: msg id 222
+[Timeout] Query timed out: msg id 229
+[Timeout] Query timed out: msg id 153
+[Timeout] Query timed out: msg id 252
+[Timeout] Query timed out: msg id 259
+[Timeout] Query timed out: msg id 266
+[Timeout] Query timed out: msg id 280
+[Timeout] Query timed out: msg id 284
+[Timeout] Query timed out: msg id 291
+[Timeout] Query timed out: msg id 306
+[Timeout] Query timed out: msg id 313
+[Timeout] Query timed out: msg id 336
+[Timeout] Query timed out: msg id 348
+[Timeout] Query timed out: msg id 376
+[Timeout] Query timed out: msg id 383
+[Timeout] Query timed out: msg id 420
+[Timeout] Query timed out: msg id 424
+[Timeout] Query timed out: msg id 439
+[Timeout] Query timed out: msg id 453
+[Timeout] Query timed out: msg id 488
+[Timeout] Query timed out: msg id 494
+[Timeout] Query timed out: msg id 509
+[Timeout] Query timed out: msg id 523
+[Timeout] Query timed out: msg id 475
+[Timeout] Query timed out: msg id 564
+[Timeout] Query timed out: msg id 579
+[Timeout] Query timed out: msg id 593
+[Timeout] Query timed out: msg id 602
+[Timeout] Query timed out: msg id 628
+[Timeout] Query timed out: msg id 634
+[Timeout] Query timed out: msg id 649
+[Timeout] Query timed out: msg id 663
+[Timeout] Query timed out: msg id 653
+[Timeout] Query timed out: msg id 704
+[Timeout] Query timed out: msg id 719
+[Timeout] Query timed out: msg id 733
+[Timeout] Query timed out: msg id 723
+[Timeout] Query timed out: msg id 774
+[Timeout] Query timed out: msg id 789
+[Timeout] Query timed out: msg id 803
+[Timeout] Query timed out: msg id 838
+[Timeout] Query timed out: msg id 844
+[Timeout] Query timed out: msg id 859
+[Timeout] Query timed out: msg id 873
+[Timeout] Query timed out: msg id 910
+[Timeout] Query timed out: msg id 914
+[Timeout] Query timed out: msg id 929
+[Timeout] Query timed out: msg id 943
+[Timeout] Query timed out: msg id 933
+[Timeout] Query timed out: msg id 984
+[Timeout] Query timed out: msg id 999
+[Timeout] Query timed out: msg id 1013
+[Timeout] Query timed out: msg id 1048
+[Timeout] Query timed out: msg id 1054
+[Timeout] Query timed out: msg id 1083
+[Timeout] Query timed out: msg id 1153
+[Timeout] Query timed out: msg id 1223
+[Timeout] Query timed out: msg id 1293
+[Timeout] Query timed out: msg id 1363
+[Timeout] Query timed out: msg id 1393
+[Timeout] Query timed out: msg id 1398
+[Timeout] Query timed out: msg id 1426
+[Timeout] Query timed out: msg id 1433
+[Timeout] Query timed out: msg id 1463
+[Timeout] Query timed out: msg id 1423
+[Status] Testing complete (time limit)
+
+Statistics:
+
+  Queries sent:         132475
+  Queries completed:    132106 (99.72%)
+  Queries lost:         369 (0.28%)
+
+  Response codes:       NOERROR 132106 (100.00%)
+  Average packet size:  request 35, response 301
+  Run time (s):         31.128237
+  Queries per second:   4243.928109
+
+  Average Latency (s):  0.007301 (min 0.000033, max 4.999435)
+  Latency StdDev (s):   0.152962
+
+Connection Statistics:
+
+  Connection attempts:  1 (1 successful, 100.00%)
+
+  Average Latency (s):  0.009143 (min 0.009143, max 0.009143)
+
+DNS-over-HTTPS statistics:
+
+  HTTP/2 return codes:  200: 132402
+
