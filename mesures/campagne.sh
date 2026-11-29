@@ -141,7 +141,8 @@ for RUN in $(seq 1 "$RUNS"); do
   FIN=$(awk '/Queries completed:/{print $3}' "$F")
   PER=$(awk '/Queries lost:/{print $3}' "$F")
   QPS=$(awk '/Queries per second:/{printf "%.0f", $4}' "$F")
-  LMS=$(awk '/Average Latency/{printf "%.3f", $4*1000}' "$F")
+  # En DoT/DoH, dnsperf affiche aussi la latence d'ouverture des connexions : ne garder que la premiere (requetes)
+  LMS=$(awk '/Average Latency/{printf "%.3f", $4*1000; exit}' "$F")
   echo "$HORO,$PHASE,$IPV,$RUN,$DUREE,$ENV,$FIN,$PER,$QPS,$LMS" >> "$CSV_DEB"
   echo "dnsperf : $QPS req/s, latence moyenne $LMS ms, perdues $PER"
 
