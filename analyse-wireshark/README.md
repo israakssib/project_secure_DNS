@@ -66,5 +66,27 @@ a l'etat initial (voir captures avant-migration/).
 La chaine de validation complete est donc visible : signatures et enregistrements de
 confiance recus et verifies par le resolveur (RRSIG/DS), resultant en un flag AD positif
 renvoye au client. Le rejeu de l'attaque A1 apres cette migration est documente dans
-`analyse-wireshark/captures/apres-migration/unbound_log_dnssec_lame.log` : la fausse
+`analyse-wireshark/captures/apres-migration-dnssec/unbound_log_dnssec_lame.log` : la fausse
 reponse de l'attaquant est categorisee "DNSSEC LAME" et rejetee par le resolveur.
+
+## Captures d'ecran Wireshark — apres migration DoT/DoH (TLS 1.3 via dnsdist)
+
+| Capture | Fichier source | Ce qu'elle montre |
+|---|---|---|
+| `preuves/apres_dotdoh_clair_lisible.png` | clair_via_dnsdist.pcap | Requete DNS en clair, pour comparaison : www.entreprise.lab parfaitement lisible avant chiffrement. |
+| `preuves/apres_dotdoh_sni_clientHello.png` | dot_handshake.pcap | Extension server_name du Client Hello TLS : le nom dnsdist.entreprise.lab reste visible en clair malgre le chiffrement DoT. |
+| `preuves/apres_dotdoh_aucun_dns_visible.png` | dot_handshake.pcap | Filtre `dns && ip.addr == 10.53.1.100` : aucun paquet DNS visible entre le client et dnsdist, confirmant que tout le trafic est chiffre sur ce segment. |
+
+Remarque : la connexion negociee utilise TLS 1.3 (visible dans le Server Hello,
+supported_versions). Avec TLS 1.3, le certificat du serveur est lui-meme chiffre des
+l'echange de cles (contrairement a TLS 1.2 ou il apparait en clair dans un message
+Certificate distinct) : il n'a donc pas ete possible de capturer le certificat en clair
+dans Wireshark, ce qui constitue en soi une preuve supplementaire du niveau de
+confidentialite apporte par cette migration.
+
+Le trafic DoH (port 443) presente le meme comportement de chiffrement (ClientHello/
+ServerHello observes, aucune requete DNS en clair), capture : doh_handshake.pcap.
+
+Le trafic en clair entre dnsdist et le resolveur (10.53.1.2 <-> 10.53.1.53) reste
+visible, ce qui est attendu : seul le segment client <-> dnsdist est chiffre dans
+cette architecture.
