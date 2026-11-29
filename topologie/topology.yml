@@ -45,19 +45,7 @@ topology:
         - ip -6 addr add fd00:53:0::31/64 dev eth1
         - named -c /etc/bind/named.conf
         - ip route del default
-
-    ns2:
-      kind: linux
-      image: dns-lab-bind:1
-      entrypoint: tail
-      cmd: -f /dev/null
-      binds:
-        - ../configs/ns2:/etc/bind
-      exec:
-        - ip addr add 10.53.0.32/24 dev eth1
-        - ip -6 addr add fd00:53:0::32/64 dev eth1
-        - named -c /etc/bind/named.conf
-        - ip route del default
+        
     resolveur:
       kind: linux
       image: dns-lab-resolver:1
@@ -98,7 +86,6 @@ topology:
     - endpoints: ["racine:eth1", "br-dns:racine"]
     - endpoints: ["tld:eth1", "br-dns:tld"]
     - endpoints: ["ns1:eth1", "br-dns:ns1"]
-    - endpoints: ["ns2:eth1", "br-dns:ns2"]
     - endpoints: ["resolveur:eth1", "br-dns:resolveur-dns"]
     - endpoints: ["attaquant:eth1", "br-dns:attaquant-dns"]
     - endpoints: ["resolveur:eth2", "br-lan:resolveur-lan"]
