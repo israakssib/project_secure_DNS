@@ -1,0 +1,134 @@
+; File written on Sun Nov 29 01:43:27 2026
+; dnssec_signzone version 9.18.39-0ubuntu0.24.04.9-Ubuntu
+entreprise.lab.		3600	IN SOA	ns1.entreprise.lab. admin.entreprise.lab. (
+					5          ; serial
+					3600       ; refresh (1 hour)
+					900        ; retry (15 minutes)
+					604800     ; expire (1 week)
+					3600       ; minimum (1 hour)
+					)
+			3600	RRSIG	SOA 13 2 3600 (
+					20261228234327 20261128234327 44785 entreprise.lab.
+					v7Yq/NUZRvNYbPWth/VAnlwibWsPjnk7JDrn
+					GQNknBbUKEtxnAZymfrM8wNmfDU25kQ/kHsW
+					SdqrLvBcnLG2aA== )
+			3600	NS	ns1.entreprise.lab.
+			3600	RRSIG	NS 13 2 3600 (
+					20261228234327 20261128234327 44785 entreprise.lab.
+					O6akgpkfB1zvthekCG+7OLdc8g/MB7qQcxq1
+					8/Dm1MFJywtZzMpe9R4g152TwqGNiTd+l5fx
+					5er3rjC9TbEwXA== )
+			3600	MX	10 mail.entreprise.lab.
+			3600	RRSIG	MX 13 2 3600 (
+					20261228234327 20261128234327 44785 entreprise.lab.
+					0QQUmqZ30isvQ7PW9U6aY12Is560EF+w+3LT
+					A787N9vSUcdJx7G0r7X5qhdQhlYCdCCAQ4c+
+					Bq9wThrlb3DCjQ== )
+			3600	DNSKEY	256 3 13 (
+					EuyRVPEGJ0b3SI/ajCXd90ZgNdx2eh9dbEP1
+					PjksCGCvEYpguNeNZB0Low2ddaja2RhgKnzz
+					YDC6yq6uvveDAw==
+					) ; ZSK; alg = ECDSAP256SHA256 ; key id = 44785
+			3600	DNSKEY	257 3 13 (
+					GnjpNWE9mx+BjBunOXRDvfeMij8USRJT+iUb
+					g5rXpclkRgD8/e6WWlpcmVp31pqhViHGtun3
+					3tVITzvTHX/vAA==
+					) ; KSK; alg = ECDSAP256SHA256 ; key id = 37684
+			3600	RRSIG	DNSKEY 13 2 3600 (
+					20261228234327 20261128234327 37684 entreprise.lab.
+					fR2xb4g4TjoU35GTgn2QclelAwFfa3dS1a1O
+					q0vzPTRD4ZNi+d4o7zEXVpSsfGQuCpY5KTny
+					Wnpzaf7mZL/5UQ== )
+			3600	RRSIG	DNSKEY 13 2 3600 (
+					20261228234327 20261128234327 44785 entreprise.lab.
+					NVZETmTWcIcOQgncH+PZUO8E0dmM5mDeeAc+
+					E5HYroxV4T+nUJvo8bY8sjUajZqZBbYxii7+
+					KY1Zzjnq1YQJSQ== )
+			0	NSEC3PARAM 1 0 0 -
+			0	RRSIG	NSEC3PARAM 13 2 0 (
+					20261228234327 20261128234327 44785 entreprise.lab.
+					ndJingIj8wNF3QsfA1kNv4I+nfLvaKFxtLbt
+					BzmH/fWlIbShoZIsEZdOG8G2lHJf77XybAX+
+					pZa8c2AVuESSpA== )
+gros.entreprise.lab.	3600	IN TXT	"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx" "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx" "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx" "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx" "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx" "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx" "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx" "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+			3600	RRSIG	TXT 13 3 3600 (
+					20261228234327 20261128234327 44785 entreprise.lab.
+					vbwbdDnVz84PGbRrvpOFUKJzRA0heUb0/f6m
+					eTLNjqH7N9riCOn6jbbCLg8jy2ffr8ee9SY4
+					YBRefIwfCu5wMA== )
+www.entreprise.lab.	3600	IN A	10.53.0.80
+			3600	RRSIG	A 13 3 3600 (
+					20261228234327 20261128234327 44785 entreprise.lab.
+					Qt8c0sBWoyZnxxDjYLAo7V1xm3EOFloswVe+
+					L5mhELp/nnXxLNeN4EGoZOg9TmNTaN9s3tIz
+					N7g4gFGeRLTTEw== )
+			3600	AAAA	fd00:53::80
+			3600	RRSIG	AAAA 13 3 3600 (
+					20261228234327 20261128234327 44785 entreprise.lab.
+					69nf3qx0QNJaT1o2UQjFJGKaDU2wabhqslac
+					te31oau7EzdpLuJRXsFbELg0YB6pg4j/ODuj
+					4dj9GMXLBLXg3Q== )
+RDSL4M4LCHQR05KJB32LNMA8ADM3RKI9.entreprise.lab. 3600 IN NSEC3 1 1 0 - (
+					S5EENHGVKC3Q0D7D4KHV4H26LQ9DFN0M
+					NS SOA MX RRSIG DNSKEY NSEC3PARAM )
+			3600	RRSIG	NSEC3 13 3 3600 (
+					20261228234327 20261128234327 44785 entreprise.lab.
+					nNSIP1dIUgfcK6fS4QhXv/iMmLbHmkx5z3Qk
+					i81olBWH7K0WDJduoiyucWtlp5JTdIWt3wZq
+					+g4AyEbNnObvxA== )
+E0FDCGUTIUFD0MMVTDVNLUOM78GV4F94.entreprise.lab. 3600 IN NSEC3 1 1 0 - (
+					RDSL4M4LCHQR05KJB32LNMA8ADM3RKI9
+					A AAAA RRSIG )
+			3600	RRSIG	NSEC3 13 3 3600 (
+					20261228234327 20261128234327 44785 entreprise.lab.
+					SpEMfHB8MmfUJ/yaEYgcZavSdhJAtT8XDQ4r
+					v9sk+p093bc8SF2Q/iTLNXwchhV1mon8g8i4
+					KGX65kYefjiaaQ== )
+mail.entreprise.lab.	3600	IN A	10.53.0.25
+			3600	RRSIG	A 13 3 3600 (
+					20261228234327 20261128234327 44785 entreprise.lab.
+					EZjgTUv3iQMubAr9cbAcOza6NrlmJdzCyXbX
+					G0Pt4YiVl8Po5ZRznFoks0f52qjxYEKMNKuT
+					CguXiSGqnD0xTg== )
+			3600	AAAA	fd00:53::25
+			3600	RRSIG	AAAA 13 3 3600 (
+					20261228234327 20261128234327 44785 entreprise.lab.
+					6H6qxZLNogk4Ai3FcJBdaxsjDqizESHVLbfg
+					UM9m8wcixvixfTVQRhD0sNrtdi319fWOVl6h
+					3kSKZlUc88u5VQ== )
+S5EENHGVKC3Q0D7D4KHV4H26LQ9DFN0M.entreprise.lab. 3600 IN NSEC3 1 1 0 - (
+					5JPJIMEGU4282AUP05818UBOHF9K3D70
+					A AAAA RRSIG )
+			3600	RRSIG	NSEC3 13 3 3600 (
+					20261228234327 20261128234327 44785 entreprise.lab.
+					lW16HsoIp+Pp1Njia3VvbwQlZTDwz15NVtEk
+					YwdxxLWA5FzpLjBQdwX8SDZKTck8rEmStyRr
+					KDi7LSGypUT2Cw== )
+8RPD10IMIQL61A7UGBLQ19NVE0FR3K8S.entreprise.lab. 3600 IN NSEC3 1 1 0 - (
+					E0FDCGUTIUFD0MMVTDVNLUOM78GV4F94
+					A AAAA RRSIG )
+			3600	RRSIG	NSEC3 13 3 3600 (
+					20261228234327 20261128234327 44785 entreprise.lab.
+					hNac3AZjRAcNkiOyEzYt5UpfzT8qS6He02mt
+					AaVUjG7zGhmHFoEp6AXIrGJS5FJhb79r27OL
+					jjqz+9wHzPyxtw== )
+5JPJIMEGU4282AUP05818UBOHF9K3D70.entreprise.lab. 3600 IN NSEC3 1 1 0 - (
+					8RPD10IMIQL61A7UGBLQ19NVE0FR3K8S
+					TXT RRSIG )
+			3600	RRSIG	NSEC3 13 3 3600 (
+					20261228234327 20261128234327 44785 entreprise.lab.
+					EJ6oMFWPzyF5ffAWeBmachRR29lNIiXybmmq
+					Wz0ikJ9Mnm2qmjH9SUqi8cbdI9IJ/vo1FWvR
+					uWmduoZQIhNOoA== )
+ns1.entreprise.lab.	3600	IN A	10.53.0.31
+			3600	RRSIG	A 13 3 3600 (
+					20261228234327 20261128234327 44785 entreprise.lab.
+					Epdp7FK7ED2ZUCy3BVsmSjrN7kZIpiwwDR0a
+					4dqofxuvDAot5ihhXPBhOj0PCwTj8s0qwj6s
+					HtmXAWy5i1UDxg== )
+			3600	AAAA	fd00:53::31
+			3600	RRSIG	AAAA 13 3 3600 (
+					20261228234327 20261128234327 44785 entreprise.lab.
+					edTSLNwZ9ceoH5qFCkxkv4V/tbgQNnawLfzD
+					dXoCIRMuZ/TSRTFg8fKzVPlEBVRK1Rz14QWz
+					xurjShbE0QuqXA== )
