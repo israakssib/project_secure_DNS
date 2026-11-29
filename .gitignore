@@ -2,3 +2,5 @@ clab-*/
 *.key
 *.pem
 topologie/topology.yml.bak
+*.private
+

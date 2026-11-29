@@ -1,5 +1,4 @@
 name: dns-lab
-
 topology:
   nodes:
     br-dns:
@@ -44,6 +43,7 @@ topology:
         - ip -6 addr add fd00:53:0::31/64 dev eth1
         - ip route del default
         - named -c /etc/bind/named.conf
+
     resolveur:
       kind: linux
       image: dns-lab-resolver:1
@@ -100,3 +100,4 @@ topology:
     - endpoints: ["attaquant:eth2", "br-lan:attaquant-lan"]
     - endpoints: ["dnsdist:eth1", "br-lan:dnsdist"]
     - endpoints: ["client:eth1", "br-lan:client"]
+

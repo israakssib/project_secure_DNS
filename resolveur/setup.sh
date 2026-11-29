@@ -4,11 +4,11 @@
 set -e
 
 C="clab-dns-lab-resolveur"
+DIR="$(cd "$(dirname "$0")" && pwd)"
 
-echo "=== 2. Configuration et root.hints déjà montés ==="
-echo "=== Initialisation de l'ancre de confiance DNSSEC ==="
-docker exec "$C" mkdir -p /var/lib/unbound
-docker exec "$C" unbound-anchor -a /var/lib/unbound/root.key
+echo "=== 2. Copie de l'ancre de confiance DNSSEC ==="
+docker cp "$DIR/root.key" "$C":/etc/unbound/root.key
+
 docker exec "$C" sh -c "touch /var/log/unbound.log"
 
 echo "=== 3. Verification de la configuration ==="

@@ -1,0 +1,218 @@
+;; ->>HEADER<<- opcode: QUERY; status: NOERROR; id: 50533
+;; Flags: qr rd ra ad; QUERY: 1; ANSWER: 1; AUTHORITY: 0; ADDITIONAL: 1
+
+;; EDNS PSEUDOSECTION:
+;; Version: 0; flags: ; UDP size: 1232 B; ext-rcode: NOERROR
+
+;; QUESTION SECTION:
+;; www.entreprise.lab. 		IN	A
+
+;; ANSWER SECTION:
+www.entreprise.lab. 	3600	IN	A	10.53.0.80
+
+;; Received 63 B
+;; Time 2026-11-29 00:55:51 UTC
+;; From fd00:53:1::53@53(UDP) in 2.5 ms
+;; ->>HEADER<<- opcode: QUERY; status: NOERROR; id: 21457
+;; Flags: qr rd ra ad; QUERY: 1; ANSWER: 1; AUTHORITY: 0; ADDITIONAL: 1
+
+;; EDNS PSEUDOSECTION:
+;; Version: 0; flags: ; UDP size: 1232 B; ext-rcode: NOERROR
+
+;; QUESTION SECTION:
+;; www.entreprise.lab. 		IN	A
+
+;; ANSWER SECTION:
+www.entreprise.lab. 	3600	IN	A	10.53.0.80
+
+;; Received 63 B
+;; Time 2026-11-29 00:55:51 UTC
+;; From fd00:53:1::53@53(UDP) in 0.2 ms
+;; ->>HEADER<<- opcode: QUERY; status: NOERROR; id: 40464
+;; Flags: qr rd ra ad; QUERY: 1; ANSWER: 1; AUTHORITY: 0; ADDITIONAL: 1
+
+;; EDNS PSEUDOSECTION:
+;; Version: 0; flags: ; UDP size: 1232 B; ext-rcode: NOERROR
+
+;; QUESTION SECTION:
+;; www.entreprise.lab. 		IN	AAAA
+
+;; ANSWER SECTION:
+www.entreprise.lab. 	3600	IN	AAAA	fd00:53::80
+
+;; Received 75 B
+;; Time 2026-11-29 00:55:51 UTC
+;; From fd00:53:1::53@53(UDP) in 2.5 ms
+;; ->>HEADER<<- opcode: QUERY; status: NOERROR; id: 4934
+;; Flags: qr rd ra ad; QUERY: 1; ANSWER: 1; AUTHORITY: 0; ADDITIONAL: 1
+
+;; EDNS PSEUDOSECTION:
+;; Version: 0; flags: ; UDP size: 1232 B; ext-rcode: NOERROR
+
+;; QUESTION SECTION:
+;; www.entreprise.lab. 		IN	AAAA
+
+;; ANSWER SECTION:
+www.entreprise.lab. 	3600	IN	AAAA	fd00:53::80
+
+;; Received 75 B
+;; Time 2026-11-29 00:55:51 UTC
+;; From fd00:53:1::53@53(UDP) in 0.1 ms
+;; ->>HEADER<<- opcode: QUERY; status: NOERROR; id: 31877
+;; Flags: qr rd ra ad; QUERY: 1; ANSWER: 1; AUTHORITY: 0; ADDITIONAL: 1
+
+;; EDNS PSEUDOSECTION:
+;; Version: 0; flags: ; UDP size: 1232 B; ext-rcode: NOERROR
+
+;; QUESTION SECTION:
+;; mail.entreprise.lab.		IN	A
+
+;; ANSWER SECTION:
+mail.entreprise.lab.	3600	IN	A	10.53.0.25
+
+;; Received 64 B
+;; Time 2026-11-29 00:55:51 UTC
+;; From fd00:53:1::53@53(UDP) in 2.4 ms
+;; ->>HEADER<<- opcode: QUERY; status: NOERROR; id: 64995
+;; Flags: qr rd ra ad; QUERY: 1; ANSWER: 1; AUTHORITY: 0; ADDITIONAL: 1
+
+;; EDNS PSEUDOSECTION:
+;; Version: 0; flags: ; UDP size: 1232 B; ext-rcode: NOERROR
+
+;; QUESTION SECTION:
+;; mail.entreprise.lab.		IN	A
+
+;; ANSWER SECTION:
+mail.entreprise.lab.	3600	IN	A	10.53.0.25
+
+;; Received 64 B
+;; Time 2026-11-29 00:55:51 UTC
+;; From fd00:53:1::53@53(UDP) in 0.1 ms
+;; ->>HEADER<<- opcode: QUERY; status: NOERROR; id: 54037
+;; Flags: qr rd ra ad; QUERY: 1; ANSWER: 1; AUTHORITY: 0; ADDITIONAL: 1
+
+;; EDNS PSEUDOSECTION:
+;; Version: 0; flags: ; UDP size: 1232 B; ext-rcode: NOERROR
+
+;; QUESTION SECTION:
+;; mail.entreprise.lab.		IN	AAAA
+
+;; ANSWER SECTION:
+mail.entreprise.lab.	3600	IN	AAAA	fd00:53::25
+
+;; Received 76 B
+;; Time 2026-11-29 00:55:51 UTC
+;; From fd00:53:1::53@53(UDP) in 2.5 ms
+;; ->>HEADER<<- opcode: QUERY; status: NOERROR; id: 28640
+;; Flags: qr rd ra ad; QUERY: 1; ANSWER: 1; AUTHORITY: 0; ADDITIONAL: 1
+
+;; EDNS PSEUDOSECTION:
+;; Version: 0; flags: ; UDP size: 1232 B; ext-rcode: NOERROR
+
+;; QUESTION SECTION:
+;; mail.entreprise.lab.		IN	AAAA
+
+;; ANSWER SECTION:
+mail.entreprise.lab.	3600	IN	AAAA	fd00:53::25
+
+;; Received 76 B
+;; Time 2026-11-29 00:55:51 UTC
+;; From fd00:53:1::53@53(UDP) in 0.2 ms
+;; ->>HEADER<<- opcode: QUERY; status: NOERROR; id: 38635
+;; Flags: qr rd ra ad; QUERY: 1; ANSWER: 1; AUTHORITY: 0; ADDITIONAL: 1
+
+;; EDNS PSEUDOSECTION:
+;; Version: 0; flags: ; UDP size: 1232 B; ext-rcode: NOERROR
+
+;; QUESTION SECTION:
+;; entreprise.lab.     		IN	MX
+
+;; ANSWER SECTION:
+entreprise.lab.     	3600	IN	MX	10 mail.entreprise.lab.
+
+;; Received 64 B
+;; Time 2026-11-29 00:55:51 UTC
+;; From fd00:53:1::53@53(UDP) in 2.5 ms
+;; ->>HEADER<<- opcode: QUERY; status: NOERROR; id: 45483
+;; Flags: qr rd ra ad; QUERY: 1; ANSWER: 1; AUTHORITY: 0; ADDITIONAL: 1
+
+;; EDNS PSEUDOSECTION:
+;; Version: 0; flags: ; UDP size: 1232 B; ext-rcode: NOERROR
+
+;; QUESTION SECTION:
+;; entreprise.lab.     		IN	MX
+
+;; ANSWER SECTION:
+entreprise.lab.     	3600	IN	MX	10 mail.entreprise.lab.
+
+;; Received 64 B
+;; Time 2026-11-29 00:55:51 UTC
+;; From fd00:53:1::53@53(UDP) in 0.2 ms
+;; ->>HEADER<<- opcode: QUERY; status: NOERROR; id: 8956
+;; Flags: qr rd ra ad; QUERY: 1; ANSWER: 2; AUTHORITY: 0; ADDITIONAL: 1
+
+;; EDNS PSEUDOSECTION:
+;; Version: 0; flags: ; UDP size: 1232 B; ext-rcode: NOERROR
+
+;; QUESTION SECTION:
+;; entreprise.lab.     		IN	DNSKEY
+
+;; ANSWER SECTION:
+entreprise.lab.     	3600	IN	DNSKEY	257 3 13 GnjpNWE9mx+BjBunOXRDvfeMij8USRJT+iUbg5rXpclkRgD8/e6WWlpcmVp31pqhViHGtun33tVITzvTHX/vAA==
+entreprise.lab.     	3600	IN	DNSKEY	256 3 13 EuyRVPEGJ0b3SI/ajCXd90ZgNdx2eh9dbEP1PjksCGCvEYpguNeNZB0Low2ddaja2RhgKnzzYDC6yq6uvveDAw==
+
+;; Received 203 B
+;; Time 2026-11-29 00:55:52 UTC
+;; From fd00:53:1::53@53(UDP) in 2.2 ms
+;; ->>HEADER<<- opcode: QUERY; status: NOERROR; id: 570
+;; Flags: qr rd ra ad; QUERY: 1; ANSWER: 2; AUTHORITY: 0; ADDITIONAL: 1
+
+;; EDNS PSEUDOSECTION:
+;; Version: 0; flags: ; UDP size: 1232 B; ext-rcode: NOERROR
+
+;; QUESTION SECTION:
+;; entreprise.lab.     		IN	DNSKEY
+
+;; ANSWER SECTION:
+entreprise.lab.     	3600	IN	DNSKEY	257 3 13 GnjpNWE9mx+BjBunOXRDvfeMij8USRJT+iUbg5rXpclkRgD8/e6WWlpcmVp31pqhViHGtun33tVITzvTHX/vAA==
+entreprise.lab.     	3600	IN	DNSKEY	256 3 13 EuyRVPEGJ0b3SI/ajCXd90ZgNdx2eh9dbEP1PjksCGCvEYpguNeNZB0Low2ddaja2RhgKnzzYDC6yq6uvveDAw==
+
+;; Received 203 B
+;; Time 2026-11-29 00:55:52 UTC
+;; From fd00:53:1::53@53(UDP) in 0.2 ms
+;; WARNING: truncated reply from fd00:53:1::53@53(UDP), retrying over TCP
+
+
+;; ->>HEADER<<- opcode: QUERY; status: NOERROR; id: 44627
+;; Flags: qr rd ra ad; QUERY: 1; ANSWER: 1; AUTHORITY: 0; ADDITIONAL: 1
+
+;; EDNS PSEUDOSECTION:
+;; Version: 0; flags: ; UDP size: 1232 B; ext-rcode: NOERROR
+
+;; QUESTION SECTION:
+;; gros.entreprise.lab.		IN	TXT
+
+;; ANSWER SECTION:
+gros.entreprise.lab.	3600	IN	TXT	"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx" "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx" "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx" "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx" "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx" "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx" "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx" "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+
+;; Received 1668 B
+;; Time 2026-11-29 00:55:52 UTC
+;; From fd00:53:1::53@53(TCP) in 0.3 ms
+;; WARNING: truncated reply from fd00:53:1::53@53(UDP), retrying over TCP
+
+
+;; ->>HEADER<<- opcode: QUERY; status: NOERROR; id: 29384
+;; Flags: qr rd ra ad; QUERY: 1; ANSWER: 1; AUTHORITY: 0; ADDITIONAL: 1
+
+;; EDNS PSEUDOSECTION:
+;; Version: 0; flags: ; UDP size: 1232 B; ext-rcode: NOERROR
+
+;; QUESTION SECTION:
+;; gros.entreprise.lab.		IN	TXT
+
+;; ANSWER SECTION:
+gros.entreprise.lab.	3600	IN	TXT	"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx" "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx" "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx" "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx" "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx" "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx" "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx" "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+
+;; Received 1668 B
+;; Time 2026-11-29 00:55:52 UTC
+;; From fd00:53:1::53@53(TCP) in 0.2 ms

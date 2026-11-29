@@ -4,8 +4,9 @@
 # Ingenieur Attaques et Performance (2/2) - rapport de conception, tableau 5.1
 #
 # Usage (depuis la racine du depot, lab demarre) :
-#     ./mesures/campagne.sh <avant|apres> <4|6> [repetitions]
+#     ./mesures/campagne.sh <avant|apres_dnssec> <4|6> [repetitions]
 #     exemple : ./mesures/campagne.sh avant 4 5
+#     DO=1 ./mesures/campagne.sh apres_dnssec 4 5   (bit DO : reponses avec signatures)
 #
 # Pour chaque repetition, le script mesure :
 #   1. la latence cache froid / cache chaud (kdig), la taille des reponses,
@@ -23,14 +24,20 @@
 set -u
 
 PHASE="${1:-}"; IPV="${2:-}"; RUNS="${3:-5}"
-USAGE="Usage : $0 <avant|apres> <4|6> [repetitions]"
-case "$PHASE" in avant|apres) ;; *) echo "$USAGE"; exit 1 ;; esac
+USAGE="Usage : [DO=1] $0 <avant|apres_dnssec> <4|6> [repetitions]"
+case "$PHASE" in avant|apres_dnssec) ;; *) echo "$USAGE"; exit 1 ;; esac
 case "$IPV" in 4) SRV="10.53.1.53" ;; 6) SRV="fd00:53:1::53" ;; *) echo "$USAGE"; exit 1 ;; esac
 
 # Reglages (modifiables, ex. : DUREE=60 ./mesures/campagne.sh avant 4)
 DUREE="${DUREE:-30}"      # duree d'un run dnsperf (s)
 RAMPE="${RAMPE:-30}"      # duree de la rampe resperf (s)
 QMAX="${QMAX:-300000}"    # debit maximal tente par resperf (requetes/s)
+DO="${DO:-0}"             # 1 = bit DO (DNSSEC OK) : le resolveur renvoie aussi les signatures
+if [ "$DO" = "1" ]; then
+  KOPT="+dnssec"; POPT="-D"; PHASE="${PHASE}_do"   # ex. : phase "apres_dnssec_do" dans les CSV
+else
+  KOPT=""; POPT=""
+fi
 
 # Commandes vers les conteneurs (a ne changer que pour tester hors du lab)
 CLIENT="${CLIENT-docker exec clab-dns-lab-client}"
@@ -51,6 +58,7 @@ mkdir -p "$OUT"
   echo "phase       : $PHASE   famille : IPv$IPV   resolveur : $SRV"
   echo "commit      : $(git rev-parse --short HEAD 2>/dev/null)"
   echo "repetitions : $RUNS   dnsperf : ${DUREE} s   resperf : rampe ${RAMPE} s, max ${QMAX} req/s"
+  echo "bit DO      : $([ "$DO" = "1" ] && echo oui || echo non)"
   echo "VM          : $(nproc) vCPU, $(free -h | awk '/Mem:/{print $2}') de RAM, noyau $(uname -r)"
   echo "docker      : $(docker --version 2>/dev/null)"
   echo "requetes    : $(paste -sd ' ' "$REQ")"
@@ -95,7 +103,7 @@ for RUN in $(seq 1 "$RUNS"); do
     [ -z "$NOM" ] && continue
     $UCTL reload </dev/null >/dev/null                   # vide le cache
     for CACHE in froid chaud; do
-      SORTIE=$($CLIENT kdig @"$SRV" "$NOM" "$TYPE" </dev/null 2>&1)
+      SORTIE=$($CLIENT kdig @"$SRV" "$NOM" "$TYPE" $KOPT </dev/null 2>&1)
       echo "$SORTIE" >> "$OUT/kdig_run${RUN}.txt"
       LAT=$(echo "$SORTIE"    | sed -n 's/.*) in \([0-9.]*\) ms.*/\1/p'   | tail -n 1)
       TAILLE=$(echo "$SORTIE" | sed -n 's/^;; Received \([0-9]*\) B.*/\1/p' | tail -n 1)
@@ -108,7 +116,7 @@ for RUN in $(seq 1 "$RUNS"); do
 
   # 2. Debit et latence sous charge (dnsperf, cache chaud)
   F="$OUT/dnsperf_run${RUN}.txt"
-  $CLIENT dnsperf -s "$SRV" -d "$DIR_CLIENT/requetes.txt" -l "$DUREE" </dev/null > "$F" 2>&1
+  $CLIENT dnsperf -s "$SRV" -d "$DIR_CLIENT/requetes.txt" -l "$DUREE" $POPT </dev/null > "$F" 2>&1
   ENV=$(awk '/Queries sent:/{print $3}' "$F")
   FIN=$(awk '/Queries completed:/{print $3}' "$F")
   PER=$(awk '/Queries lost:/{print $3}' "$F")
@@ -119,7 +127,7 @@ for RUN in $(seq 1 "$RUNS"); do
 
   # 3. Debit maximal (resperf)
   F="$OUT/resperf_run${RUN}.txt"
-  $CLIENT resperf -s "$SRV" -d "$DIR_CLIENT/requetes_resperf.txt" -m "$QMAX" -r "$RAMPE" -c 2 -t 2 \
+  $CLIENT resperf -s "$SRV" -d "$DIR_CLIENT/requetes_resperf.txt" -m "$QMAX" -r "$RAMPE" -c 2 -t 2 $POPT \
       </dev/null > "$F" 2>&1
   MAX=$(awk '/Maximum throughput:/{printf "%.0f", $3}' "$F")
   PERTE=$(awk '/Lost at that point:/{print $5}' "$F")
