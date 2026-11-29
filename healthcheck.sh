@@ -25,7 +25,7 @@ echo ""
 echo "=== 3. Test d'isolation reseau : client -> racine (doit echouer) ==="
 docker exec clab-dns-lab-client ping -c 3 -W 2 10.53.0.10 &> /tmp/ping2.log
 LOSS=$(grep -oP '\d+(?=% packet loss)' /tmp/ping2.log)
-if [ "$LOSS" == "100" ] || grep -q "Network unreachable" /tmp/ping2.log; then
+if [ "$LOSS" == "100" ] || grep -qiE "network (is )?unreachable" /tmp/ping2.log; then
     echo "OK : isolation br-dns/br-lan respectee (aucune route possible, comme attendu)"
 else
     echo "ATTENTION : le client a reussi a joindre 10.53.0.10 — l'isolation pourrait etre cassee !"
