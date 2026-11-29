@@ -54,3 +54,17 @@ une reponse correctement signee (`query response was ANSWER`), validee avec succ
 
 Ceci demontre que la migration DNSSEC bloque effectivement l'attaque A1, contrairement
 a l'etat initial (voir captures avant-migration/).
+
+## Captures d'ecran Wireshark — apres migration DNSSEC
+
+| Capture | Fichier source | Ce qu'elle montre |
+|---|---|---|
+| `preuves/apres_dnssec_flag_ad.png` | resolution_dnssec_lan.pcap | Flag AD (Authenticated Data) active sur la reponse resolveur -> client, preuve de validation DNSSEC reussie. |
+| `preuves/apres_dnssec_rrsig.png` | resolution_dnssec_dns.pcap | Enregistrement RRSIG recu par le resolveur (signature de la zone racine). |
+| `preuves/apres_dnssec_dnskey_ds.png` | resolution_dnssec_dns.pcap | Enregistrement DS dans la delegation TLD -> ns1.entreprise.lab, chainon de la chaine de confiance DNSSEC. |
+
+La chaine de validation complete est donc visible : signatures et enregistrements de
+confiance recus et verifies par le resolveur (RRSIG/DS), resultant en un flag AD positif
+renvoye au client. Le rejeu de l'attaque A1 apres cette migration est documente dans
+`analyse-wireshark/captures/apres-migration/unbound_log_dnssec_lame.log` : la fausse
+reponse de l'attaquant est categorisee "DNSSEC LAME" et rejetee par le resolveur.
