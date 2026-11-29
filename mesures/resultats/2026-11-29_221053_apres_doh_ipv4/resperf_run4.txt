@@ -1,0 +1,26 @@
+DNS Resolution Performance Testing Tool
+Version 2.14.0
+
+[Status] Command line: resperf -s 10.53.1.2 -M doh -d /tmp/requetes_resperf.txt -m 300000 -r 30 -c 2 -t 2
+[Status] Sending
+[Status] Fell behind by -1 queries, ending test at 7592 qps
+[Status] Waiting for more responses
+[Status] Testing complete
+
+Statistics:
+
+  Queries sent:         2883
+  Queries completed:    2883
+  Queries lost:         0
+  Response codes:       NOERROR 2883 (100.00%)
+
+  Run time (s):         0.761032
+  Maximum throughput:   1718.000000 qps
+  Lost at that point:   0.00%
+
+  Connection attempts:  1 (1 successful, 100.00%)
+
+DNS-over-HTTPS statistics:
+
+  HTTP/2 return codes:  200: 2883
+

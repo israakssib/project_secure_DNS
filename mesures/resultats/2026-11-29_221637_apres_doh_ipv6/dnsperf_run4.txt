@@ -1,0 +1,207 @@
+DNS Performance Testing Tool
+Version 2.14.0
+
+[Status] Command line: dnsperf -s fd00:53:1::2 -m doh -d /tmp/requetes.txt -l 30
+[Status] Sending queries (to [fd00:53:1::2]:443)
+[Status] Started at: Sun Nov 29 22:18:25 2026
+[Status] Stopping after 30.000000 seconds
+Warning: received a response with an unexpected (maybe timed out) id: 30840
+[Timeout] Query timed out: msg id 2351
+[Timeout] Query timed out: msg id 2358
+[Timeout] Query timed out: msg id 2365
+[Timeout] Query timed out: msg id 2372
+[Timeout] Query timed out: msg id 2379
+[Timeout] Query timed out: msg id 2386
+[Timeout] Query timed out: msg id 2393
+[Timeout] Query timed out: msg id 2400
+[Timeout] Query timed out: msg id 10513
+[Timeout] Query timed out: msg id 21227
+[Timeout] Query timed out: msg id 21153
+[Timeout] Query timed out: msg id 21310
+[Timeout] Query timed out: msg id 21471
+[Timeout] Query timed out: msg id 21398
+[Timeout] Query timed out: msg id 21559
+[Timeout] Query timed out: msg id 21572
+[Timeout] Query timed out: msg id 21581
+[Timeout] Query timed out: msg id 21507
+[Timeout] Query timed out: msg id 21593
+[Timeout] Query timed out: msg id 27984
+[Timeout] Query timed out: msg id 39438
+[Timeout] Query timed out: msg id 39446
+[Timeout] Query timed out: msg id 39453
+[Timeout] Query timed out: msg id 39461
+[Timeout] Query timed out: msg id 39469
+[Timeout] Query timed out: msg id 39478
+[Timeout] Query timed out: msg id 39325
+[Timeout] Query timed out: msg id 39422
+[Timeout] Query timed out: msg id 39498
+[Timeout] Query timed out: msg id 39509
+[Timeout] Query timed out: msg id 22776
+[Timeout] Query timed out: msg id 22768
+[Timeout] Query timed out: msg id 22788
+[Timeout] Query timed out: msg id 22721
+[Timeout] Query timed out: msg id 22809
+Warning: received a response with an unexpected (maybe timed out) id: 2358
+[Timeout] Query timed out: msg id 22598
+Warning: received a response with an unexpected (maybe timed out) id: 2351
+Warning: received a response with an unexpected (maybe timed out) id: 2365
+Warning: received a response with an unexpected (maybe timed out) id: 2372
+Warning: received a response with an unexpected (maybe timed out) id: 2379
+Warning: received a response with an unexpected (maybe timed out) id: 2386
+Warning: received a response with an unexpected (maybe timed out) id: 2400
+Warning: received a response with an unexpected (maybe timed out) id: 2393
+Warning: received a response with an unexpected (maybe timed out) id: 21227
+Warning: received a response with an unexpected (maybe timed out) id: 21153
+Warning: received a response with an unexpected (maybe timed out) id: 21471
+Warning: received a response with an unexpected (maybe timed out) id: 21398
+Warning: received a response with an unexpected (maybe timed out) id: 21310
+Warning: received a response with an unexpected (maybe timed out) id: 21559
+Warning: received a response with an unexpected (maybe timed out) id: 21572
+Warning: received a response with an unexpected (maybe timed out) id: 21581
+Warning: received a response with an unexpected (maybe timed out) id: 21507
+Warning: received a response with an unexpected (maybe timed out) id: 21593
+Warning: received a response with an unexpected (maybe timed out) id: 39453
+Warning: received a response with an unexpected (maybe timed out) id: 39446
+Warning: received a response with an unexpected (maybe timed out) id: 27984
+Warning: received a response with an unexpected (maybe timed out) id: 39461
+Warning: received a response with an unexpected (maybe timed out) id: 39438
+Warning: received a response with an unexpected (maybe timed out) id: 39469
+Warning: received a response with an unexpected (maybe timed out) id: 39498
+Warning: received a response with an unexpected (maybe timed out) id: 39325
+Warning: received a response with an unexpected (maybe timed out) id: 39478
+Warning: received a response with an unexpected (maybe timed out) id: 39422
+Warning: received a response with an unexpected (maybe timed out) id: 39509
+Warning: received a response with an unexpected (maybe timed out) id: 22768
+Warning: received a response with an unexpected (maybe timed out) id: 22776
+Warning: received a response with an unexpected (maybe timed out) id: 22809
+Warning: received a response with an unexpected (maybe timed out) id: 22788
+Warning: received a response with an unexpected (maybe timed out) id: 22721
+Warning: received a response with an unexpected (maybe timed out) id: 22598
+[Timeout] Query timed out: msg id 34220
+[Timeout] Query timed out: msg id 34410
+[Timeout] Query timed out: msg id 34416
+[Timeout] Query timed out: msg id 34424
+[Timeout] Query timed out: msg id 34430
+[Timeout] Query timed out: msg id 34437
+[Timeout] Query timed out: msg id 34439
+[Timeout] Query timed out: msg id 34526
+Warning: received a response with an unexpected (maybe timed out) id: 34220
+Warning: received a response with an unexpected (maybe timed out) id: 34410
+Warning: received a response with an unexpected (maybe timed out) id: 34416
+Warning: received a response with an unexpected (maybe timed out) id: 34430
+Warning: received a response with an unexpected (maybe timed out) id: 34424
+Warning: received a response with an unexpected (maybe timed out) id: 34526
+Warning: received a response with an unexpected (maybe timed out) id: 34439
+Warning: received a response with an unexpected (maybe timed out) id: 34437
+[Timeout] Query timed out: msg id 38442
+Warning: received a response with an unexpected (maybe timed out) id: 38442
+[Timeout] Query timed out: msg id 38689
+Warning: received a response with an unexpected (maybe timed out) id: 38689
+[Timeout] Query timed out: msg id 38551
+[Timeout] Query timed out: msg id 38653
+Warning: received a response with an unexpected (maybe timed out) id: 38653
+[Timeout] Query timed out: msg id 38759
+[Timeout] Query timed out: msg id 38716
+[Timeout] Query timed out: msg id 38847
+[Timeout] Query timed out: msg id 38911
+[Timeout] Query timed out: msg id 38924
+[Timeout] Query timed out: msg id 38903
+[Timeout] Query timed out: msg id 39019
+[Timeout] Query timed out: msg id 38851
+[Timeout] Query timed out: msg id 38974
+[Timeout] Query timed out: msg id 38885
+[Timeout] Query timed out: msg id 38751
+[Timeout] Query timed out: msg id 38786
+[Timeout] Query timed out: msg id 39090
+[Timeout] Query timed out: msg id 38863
+[Timeout] Query timed out: msg id 38927
+[Timeout] Query timed out: msg id 39008
+[Timeout] Query timed out: msg id 39130
+[Timeout] Query timed out: msg id 39011
+[Timeout] Query timed out: msg id 39096
+[Timeout] Query timed out: msg id 39017
+[Timeout] Query timed out: msg id 39057
+[Timeout] Query timed out: msg id 39169
+[Timeout] Query timed out: msg id 39114
+[Timeout] Query timed out: msg id 39105
+[Timeout] Query timed out: msg id 39193
+[Timeout] Query timed out: msg id 39120
+[Timeout] Query timed out: msg id 38898
+[Timeout] Query timed out: msg id 39104
+[Timeout] Query timed out: msg id 39175
+[Timeout] Query timed out: msg id 39148
+[Timeout] Query timed out: msg id 39270
+[Timeout] Query timed out: msg id 39239
+[Timeout] Query timed out: msg id 39179
+[Timeout] Query timed out: msg id 39215
+[Timeout] Query timed out: msg id 39313
+[Timeout] Query timed out: msg id 39192
+[Timeout] Query timed out: msg id 39212
+[Timeout] Query timed out: msg id 39407
+[Timeout] Query timed out: msg id 39449
+[Timeout] Query timed out: msg id 39276
+[Timeout] Query timed out: msg id 39164
+[Timeout] Query timed out: msg id 39487
+[Timeout] Query timed out: msg id 39561
+[Timeout] Query timed out: msg id 39423
+[Timeout] Query timed out: msg id 39604
+[Timeout] Query timed out: msg id 39616
+[Timeout] Query timed out: msg id 39391
+[Timeout] Query timed out: msg id 39610
+[Timeout] Query timed out: msg id 39628
+[Timeout] Query timed out: msg id 39728
+[Timeout] Query timed out: msg id 39566
+[Timeout] Query timed out: msg id 39709
+[Timeout] Query timed out: msg id 39666
+[Timeout] Query timed out: msg id 39647
+[Timeout] Query timed out: msg id 39834
+[Timeout] Query timed out: msg id 39673
+[Timeout] Query timed out: msg id 39718
+[Timeout] Query timed out: msg id 39733
+[Timeout] Query timed out: msg id 39746
+[Timeout] Query timed out: msg id 39828
+[Timeout] Query timed out: msg id 39922
+[Timeout] Query timed out: msg id 39893
+[Timeout] Query timed out: msg id 39815
+[Timeout] Query timed out: msg id 39777
+[Timeout] Query timed out: msg id 39843
+[Timeout] Query timed out: msg id 39885
+[Timeout] Query timed out: msg id 40117
+[Timeout] Query timed out: msg id 40148
+[Timeout] Query timed out: msg id 40040
+[Timeout] Query timed out: msg id 40187
+[Timeout] Query timed out: msg id 40101
+[Timeout] Query timed out: msg id 40107
+[Timeout] Query timed out: msg id 40065
+[Timeout] Query timed out: msg id 40094
+[Timeout] Query timed out: msg id 40177
+[Timeout] Query timed out: msg id 40209
+[Timeout] Query timed out: msg id 40243
+[Timeout] Query timed out: msg id 40088
+[Timeout] Query timed out: msg id 40205
+[Status] Testing complete (time limit)
+
+Statistics:
+
+  Queries sent:         826616
+  Queries completed:    826489 (99.98%)
+  Queries lost:         127 (0.02%)
+
+  Response codes:       NOERROR 826489 (100.00%)
+  Average packet size:  request 35, response 304
+  Run time (s):         30.889717
+  Queries per second:   26756.120815
+
+  Average Latency (s):  0.002527 (min 0.000054, max 4.999076)
+  Latency StdDev (s):   0.037324
+
+Connection Statistics:
+
+  Connection attempts:  1 (1 successful, 100.00%)
+
+  Average Latency (s):  0.003581 (min 0.003581, max 0.003581)
+
+DNS-over-HTTPS statistics:
+
+  HTTP/2 return codes:  200: 826536
+

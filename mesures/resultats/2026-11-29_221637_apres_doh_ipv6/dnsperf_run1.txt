@@ -1,0 +1,68 @@
+DNS Performance Testing Tool
+Version 2.14.0
+
+[Status] Command line: dnsperf -s fd00:53:1::2 -m doh -d /tmp/requetes.txt -l 30
+[Status] Sending queries (to [fd00:53:1::2]:443)
+[Status] Started at: Sun Nov 29 22:16:39 2026
+[Status] Stopping after 30.000000 seconds
+[Timeout] Query timed out: msg id 13717
+[Timeout] Query timed out: msg id 13723
+[Timeout] Query timed out: msg id 13730
+[Timeout] Query timed out: msg id 13738
+[Timeout] Query timed out: msg id 13656
+[Timeout] Query timed out: msg id 13663
+[Timeout] Query timed out: msg id 13759
+[Timeout] Query timed out: msg id 13766
+[Timeout] Query timed out: msg id 13773
+[Timeout] Query timed out: msg id 19933
+[Timeout] Query timed out: msg id 20353
+[Timeout] Query timed out: msg id 20633
+[Timeout] Query timed out: msg id 16752
+[Timeout] Query timed out: msg id 16846
+[Timeout] Query timed out: msg id 16930
+[Timeout] Query timed out: msg id 1412
+[Timeout] Query timed out: msg id 55319
+[Timeout] Query timed out: msg id 237
+[Timeout] Query timed out: msg id 370
+[Timeout] Query timed out: msg id 377
+[Timeout] Query timed out: msg id 54846
+[Timeout] Query timed out: msg id 19338
+[Timeout] Query timed out: msg id 12919
+[Timeout] Query timed out: msg id 3888
+[Timeout] Query timed out: msg id 3964
+Warning: received a response with an unexpected (maybe timed out) id: 13717
+Warning: received a response with an unexpected (maybe timed out) id: 13723
+Warning: received a response with an unexpected (maybe timed out) id: 13730
+[Timeout] Query timed out: msg id 4056
+Warning: received a response with an unexpected (maybe timed out) id: 13738
+Warning: received a response with an unexpected (maybe timed out) id: 13656
+[Timeout] Query timed out: msg id 49171
+[Timeout] Query timed out: msg id 48943
+[Timeout] Query timed out: msg id 49020
+[Timeout] Query timed out: msg id 49117
+[Status] Testing complete (time limit)
+
+Statistics:
+
+  Queries sent:         1024229
+  Queries completed:    1024199 (100.00%)
+  Queries lost:         30 (0.00%)
+
+  Response codes:       NOERROR 1024199 (100.00%)
+  Average packet size:  request 35, response 305
+  Run time (s):         30.303181
+  Queries per second:   33798.398921
+
+  Average Latency (s):  0.002375 (min 0.000090, max 0.141714)
+  Latency StdDev (s):   0.002411
+
+Connection Statistics:
+
+  Connection attempts:  1 (1 successful, 100.00%)
+
+  Average Latency (s):  0.010222 (min 0.010222, max 0.010222)
+
+DNS-over-HTTPS statistics:
+
+  HTTP/2 return codes:  200: 1024204
+

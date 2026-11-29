@@ -1,0 +1,118 @@
+DNS Performance Testing Tool
+Version 2.14.0
+
+[Status] Command line: dnsperf -s 10.53.1.2 -m doh -d /tmp/requetes.txt -l 30
+[Status] Sending queries (to 10.53.1.2:443)
+[Status] Started at: Sun Nov 29 22:12:07 2026
+[Status] Stopping after 30.000000 seconds
+[Timeout] Query timed out: msg id 97
+[Timeout] Query timed out: msg id 111
+[Timeout] Query timed out: msg id 125
+[Timeout] Query timed out: msg id 139
+[Timeout] Query timed out: msg id 167
+[Timeout] Query timed out: msg id 181
+[Timeout] Query timed out: msg id 195
+[Timeout] Query timed out: msg id 209
+[Timeout] Query timed out: msg id 237
+[Timeout] Query timed out: msg id 251
+[Timeout] Query timed out: msg id 265
+[Timeout] Query timed out: msg id 279
+[Timeout] Query timed out: msg id 307
+[Timeout] Query timed out: msg id 321
+[Timeout] Query timed out: msg id 335
+[Timeout] Query timed out: msg id 349
+[Timeout] Query timed out: msg id 377
+[Timeout] Query timed out: msg id 391
+[Timeout] Query timed out: msg id 405
+[Timeout] Query timed out: msg id 419
+[Timeout] Query timed out: msg id 447
+[Timeout] Query timed out: msg id 461
+[Timeout] Query timed out: msg id 475
+[Timeout] Query timed out: msg id 489
+[Timeout] Query timed out: msg id 517
+[Timeout] Query timed out: msg id 531
+[Timeout] Query timed out: msg id 545
+[Timeout] Query timed out: msg id 559
+[Timeout] Query timed out: msg id 587
+[Timeout] Query timed out: msg id 601
+[Timeout] Query timed out: msg id 615
+[Timeout] Query timed out: msg id 629
+[Timeout] Query timed out: msg id 657
+[Timeout] Query timed out: msg id 671
+[Timeout] Query timed out: msg id 685
+[Timeout] Query timed out: msg id 699
+[Timeout] Query timed out: msg id 727
+[Timeout] Query timed out: msg id 741
+[Timeout] Query timed out: msg id 755
+[Timeout] Query timed out: msg id 769
+[Timeout] Query timed out: msg id 797
+[Timeout] Query timed out: msg id 811
+[Timeout] Query timed out: msg id 825
+[Timeout] Query timed out: msg id 839
+[Timeout] Query timed out: msg id 867
+[Timeout] Query timed out: msg id 44492
+[Timeout] Query timed out: msg id 24366
+[Timeout] Query timed out: msg id 45289
+[Timeout] Query timed out: msg id 45299
+[Timeout] Query timed out: msg id 45307
+[Timeout] Query timed out: msg id 45314
+[Timeout] Query timed out: msg id 45274
+[Timeout] Query timed out: msg id 53723
+[Timeout] Query timed out: msg id 53757
+[Timeout] Query timed out: msg id 53632
+[Timeout] Query timed out: msg id 53771
+[Timeout] Query timed out: msg id 54119
+[Timeout] Query timed out: msg id 49770
+[Timeout] Query timed out: msg id 49826
+[Timeout] Query timed out: msg id 49873
+[Timeout] Query timed out: msg id 49884
+[Timeout] Query timed out: msg id 49891
+[Timeout] Query timed out: msg id 49897
+[Timeout] Query timed out: msg id 49905
+[Timeout] Query timed out: msg id 49912
+[Timeout] Query timed out: msg id 49918
+[Timeout] Query timed out: msg id 49885
+[Timeout] Query timed out: msg id 49840
+[Timeout] Query timed out: msg id 49845
+[Timeout] Query timed out: msg id 49906
+[Timeout] Query timed out: msg id 49960
+[Timeout] Query timed out: msg id 49919
+[Timeout] Query timed out: msg id 49927
+[Timeout] Query timed out: msg id 49936
+[Timeout] Query timed out: msg id 49979
+[Timeout] Query timed out: msg id 49988
+[Timeout] Query timed out: msg id 49949
+[Timeout] Query timed out: msg id 49910
+[Timeout] Query timed out: msg id 49915
+[Timeout] Query timed out: msg id 50022
+[Timeout] Query timed out: msg id 50031
+[Timeout] Query timed out: msg id 50060
+[Timeout] Query timed out: msg id 50065
+[Timeout] Query timed out: msg id 50137
+[Timeout] Query timed out: msg id 50229
+[Status] Testing complete (time limit)
+
+Statistics:
+
+  Queries sent:         860936
+  Queries completed:    860851 (99.99%)
+  Queries lost:         85 (0.01%)
+
+  Response codes:       NOERROR 860851 (100.00%)
+  Average packet size:  request 35, response 305
+  Run time (s):         30.000231
+  Queries per second:   28694.812383
+
+  Average Latency (s):  0.001154 (min 0.000063, max 0.167500)
+  Latency StdDev (s):   0.002436
+
+Connection Statistics:
+
+  Connection attempts:  1 (1 successful, 100.00%)
+
+  Average Latency (s):  0.009209 (min 0.009209, max 0.009209)
+
+DNS-over-HTTPS statistics:
+
+  HTTP/2 return codes:  200: 860851
+

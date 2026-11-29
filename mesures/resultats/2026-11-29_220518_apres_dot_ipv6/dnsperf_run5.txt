@@ -1,0 +1,29 @@
+DNS Performance Testing Tool
+Version 2.14.0
+
+[Status] Command line: dnsperf -s fd00:53:1::2 -m dot -d /tmp/requetes.txt -l 30
+[Status] Sending queries (to [fd00:53:1::2]:853)
+[Status] Started at: Sun Nov 29 22:07:55 2026
+[Status] Stopping after 30.000000 seconds
+[Status] Testing complete (time limit)
+
+Statistics:
+
+  Queries sent:         540975
+  Queries completed:    540975 (100.00%)
+  Queries lost:         0 (0.00%)
+
+  Response codes:       NOERROR 540975 (100.00%)
+  Average packet size:  request 35, response 305
+  Run time (s):         30.004975
+  Queries per second:   18029.510106
+
+  Average Latency (s):  0.005533 (min 0.001209, max 0.042833)
+  Latency StdDev (s):   0.001538
+
+Connection Statistics:
+
+  Connection attempts:  1 (1 successful, 100.00%)
+
+  Average Latency (s):  0.010425 (min 0.010425, max 0.010425)
+
