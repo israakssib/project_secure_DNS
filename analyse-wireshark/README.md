@@ -22,3 +22,20 @@ preuves/attaque_A1_vraie_reponse_ttl3600.png.
   a échoué : l'attaquant n'a pas eu le temps de se mettre à l'écoute avant que la requête
   du client ne soit émise, montrant que la réussite de la course dépend du timing
   (fenêtre de 250ms introduite par prepare.sh) et n'est pas garantie à 100%.
+
+## Captures en clair (avant migration)
+
+Convention de nommage : `<scenario>_<segment_reseau>.pcap`, ou `<segment_reseau>` est
+`dns` (bridge br-dns, cote serveurs faisant autorite) ou `lan` (bridge br-lan, cote client/resolveur).
+Format pcap classique (capture via tcpdump sur l'interface du bridge hote).
+
+| Fichier | Contenu |
+|---|---|
+| `resolution_normale_lan.pcap` | Requete client -> resolveur en cache chaud, reponse directe depuis le cache. |
+| `resolution_cache_totalement_froid_dns.pcap` | Cache resolveur entierement vide (`unbound-control flush_zone .`) : montre la chaine racine (10.53.0.10) -> tld -> ns1 (10.53.0.31), cote br-dns. |
+| `resolution_cache_totalement_froid_lan.pcap` | Meme resolution a cache froid, vue cote br-lan (requete initiale du client). |
+| `attaque_brdns.pcap` / `attaque_brlan.pcap` | Premiere tentative de l'attaque A1, echouee (timing insuffisant pour l'attaquant). |
+| `attaque_brdns_v2.pcap` / `attaque_brlan_v2.pcap` | Tentative reussie de l'attaque A1 : course DNS gagnee par la fausse reponse (dns.id 0x94a6), voir tableau ci-dessus. |
+
+Toutes les captures ci-dessus sont en clair (pas de DNSSEC ni DoT/DoH), preuve que le trafic
+est entierement lisible/interceptable avant migration.
