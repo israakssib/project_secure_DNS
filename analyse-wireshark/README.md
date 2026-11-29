@@ -39,3 +39,18 @@ Format pcap classique (capture via tcpdump sur l'interface du bridge hote).
 
 Toutes les captures ci-dessus sont en clair (pas de DNSSEC ni DoT/DoH), preuve que le trafic
 est entierement lisible/interceptable avant migration.
+
+## Attaque A1 rejouée après migration DNSSEC — echec confirme
+
+Apres activation de la validation DNSSEC sur le resolveur, l'attaque A1 a ete rejouee avec
+`poison.py` lance manuellement (preuve que l'attaquant forge bien des reponses, logs
+`[+] Fausse reponse envoyee` presents). Resultat : le client conserve l'adresse legitime
+(10.53.0.80, flag `ad` present dans la reponse dig).
+
+Log Unbound (`unbound_log_dnssec_lame.log`) : la fausse reponse est categorisee
+`DNSSEC LAME` (reponse pretendant faire autorite sur une zone signee sans RRSIG valide),
+rejetee immediatement, et le resolveur reessaie aupres du meme serveur jusqu'a obtenir
+une reponse correctement signee (`query response was ANSWER`), validee avec succes.
+
+Ceci demontre que la migration DNSSEC bloque effectivement l'attaque A1, contrairement
+a l'etat initial (voir captures avant-migration/).

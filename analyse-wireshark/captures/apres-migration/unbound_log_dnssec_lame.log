@@ -1,0 +1,533 @@
+[1795973710] unbound[76:0] notice: init module 0: validator
+[1795973710] unbound[76:0] notice: init module 1: iterator
+[1795973710] unbound[76:0] info: start of service (unbound 1.25.2).
+[1795973711] unbound[76:0] info: generate keytag query _ta-f2dc. NULL IN
+[1795973797] unbound[76:0] info: generate keytag query _ta-f2dc. NULL IN
+[1795974745] unbound[76:0] info: service stopped (unbound 1.25.2).
+[1795974745] unbound[76:0] info: server stats for thread 0: 23 queries, 7 answers from cache, 16 recursions, 0 prefetch, 0 rejected by ip ratelimiting
+[1795974745] unbound[76:0] info: server stats for thread 0: requestlist max 0 avg 0 exceeded 0 jostled 0
+[1795974745] unbound[76:0] info: average recursion processing time 0.308170 sec
+[1795974745] unbound[76:0] info: histogram of recursion processing times
+[1795974745] unbound[76:0] info: [25%]=0.170394 median[50%]=0.222822 [75%]=0.349525
+[1795974745] unbound[76:0] info: lower(secs) upper(secs) recursions
+[1795974745] unbound[76:0] info:    0.065536    0.131072 1
+[1795974745] unbound[76:0] info:    0.131072    0.262144 10
+[1795974745] unbound[76:0] info:    0.262144    0.524288 3
+[1795974745] unbound[76:0] info:    0.524288    1.000000 2
+[1795974746] unbound[189:0] debug: Reading root hints from /etc/unbound/root.hints
+[1795974746] unbound[189:0] info: DelegationPoint<.>: 1 names (0 missing), 2 addrs (0 result, 2 avail) parentNS
+[1795974746] unbound[189:0] notice: init module 0: validator
+[1795974746] unbound[189:0] info: adding trusted key . DNSKEY IN
+[1795974746] unbound[189:0] notice: init module 1: iterator
+[1795974746] unbound[189:0] debug: target fetch policy for level 0 is 3
+[1795974746] unbound[189:0] debug: target fetch policy for level 1 is 2
+[1795974746] unbound[189:0] debug: target fetch policy for level 2 is 1
+[1795974746] unbound[189:0] debug: target fetch policy for level 3 is 0
+[1795974746] unbound[189:0] debug: target fetch policy for level 4 is 0
+[1795974746] unbound[189:0] debug: cache memory msg=66104 rrset=66104 infra=7952 val=66384 subnet=0
+[1795974746] unbound[189:0] info: start of service (unbound 1.25.2).
+[1795974747] unbound[189:0] debug: new control connection from 127.0.0.1 port 39982
+[1795974747] unbound[189:0] info: control cmd:  status
+[1795974747] unbound[189:0] debug: validator[module 0] operate: extstate:module_state_initial event:module_event_new
+[1795974747] unbound[189:0] info: validator operate: query www.entreprise.lab. A IN
+[1795974747] unbound[189:0] debug: iterator[module 1] operate: extstate:module_state_initial event:module_event_pass
+[1795974747] unbound[189:0] info: resolving www.entreprise.lab. A IN
+[1795974747] unbound[189:0] info: priming . IN NS
+[1795974747] unbound[189:0] debug: iterator[module 1] operate: extstate:module_state_initial event:module_event_pass
+[1795974747] unbound[189:0] info: iterator operate: query . NS IN
+[1795974747] unbound[189:0] info: processQueryTargets: . NS IN
+[1795974747] unbound[189:0] info: sending query: . NS IN
+[1795974747] unbound[189:0] debug: sending to target: <.> fd00:53::10#53
+[1795974747] unbound[189:0] debug: cache memory msg=66104 rrset=66104 infra=8224 val=66384 subnet=0
+[1795974747] unbound[189:0] debug: iterator[module 1] operate: extstate:module_wait_reply event:module_event_reply
+[1795974747] unbound[189:0] info: iterator operate: query . NS IN
+[1795974747] unbound[189:0] info: response for . NS IN
+[1795974747] unbound[189:0] info: reply from <.> fd00:53::10#53
+[1795974747] unbound[189:0] info: query response was ANSWER
+[1795974747] unbound[189:0] debug: validator[module 0] operate: extstate:module_state_initial event:module_event_moddone
+[1795974747] unbound[189:0] info: validator operate: query . NS IN
+[1795974747] unbound[189:0] info: priming successful for . NS IN
+[1795974747] unbound[189:0] debug: iterator[module 1] operate: extstate:module_wait_subquery event:module_event_pass
+[1795974747] unbound[189:0] info: iterator operate: query www.entreprise.lab. A IN
+[1795974747] unbound[189:0] info: resolving (init part 2):  www.entreprise.lab. A IN
+[1795974747] unbound[189:0] info: resolving (init part 3):  www.entreprise.lab. A IN
+[1795974747] unbound[189:0] info: processQueryTargets: www.entreprise.lab. A IN
+[1795974747] unbound[189:0] debug: removing 2 labels
+[1795974747] unbound[189:0] info: new target a.root. AAAA IN
+[1795974747] unbound[189:0] info: new target a.root. A IN
+[1795974747] unbound[189:0] debug: iterator[module 1] operate: extstate:module_state_initial event:module_event_pass
+[1795974747] unbound[189:0] info: iterator operate: query a.root. AAAA IN
+[1795974747] unbound[189:0] info: resolving a.root. AAAA IN
+[1795974747] unbound[189:0] debug: Cache has root NS but no addresses. Fallback to the safety belt.
+[1795974747] unbound[189:0] info: resolving (init part 2):  a.root. AAAA IN
+[1795974747] unbound[189:0] info: resolving (init part 3):  a.root. AAAA IN
+[1795974747] unbound[189:0] info: processQueryTargets: a.root. AAAA IN
+[1795974747] unbound[189:0] debug: removing 1 labels
+[1795974747] unbound[189:0] info: sending query: root. A IN
+[1795974747] unbound[189:0] debug: sending to target: <.> 10.53.0.10#53
+[1795974747] unbound[189:0] debug: iterator[module 1] operate: extstate:module_state_initial event:module_event_pass
+[1795974747] unbound[189:0] info: iterator operate: query a.root. A IN
+[1795974747] unbound[189:0] info: resolving a.root. A IN
+[1795974747] unbound[189:0] debug: Cache has root NS but no addresses. Fallback to the safety belt.
+[1795974747] unbound[189:0] info: resolving (init part 2):  a.root. A IN
+[1795974747] unbound[189:0] info: resolving (init part 3):  a.root. A IN
+[1795974747] unbound[189:0] info: processQueryTargets: a.root. A IN
+[1795974747] unbound[189:0] debug: removing 1 labels
+[1795974747] unbound[189:0] info: sending query: root. A IN
+[1795974747] unbound[189:0] debug: sending to target: <.> fd00:53::10#53
+[1795974747] unbound[189:0] debug: cache memory msg=66361 rrset=66448 infra=8521 val=66384 subnet=0
+[1795974747] unbound[189:0] debug: iterator[module 1] operate: extstate:module_wait_reply event:module_event_reply
+[1795974747] unbound[189:0] info: iterator operate: query a.root. AAAA IN
+[1795974747] unbound[189:0] info: response for a.root. AAAA IN
+[1795974747] unbound[189:0] info: reply from <.> 10.53.0.10#53
+[1795974747] unbound[189:0] info: query response was nodata ANSWER
+[1795974747] unbound[189:0] info: processQueryTargets: a.root. AAAA IN
+[1795974747] unbound[189:0] info: sending query: a.root. A IN
+[1795974747] unbound[189:0] debug: sending to target: <.> fd00:53::10#53
+[1795974747] unbound[189:0] debug: cache memory msg=66361 rrset=67219 infra=8818 val=66384 subnet=0
+[1795974747] unbound[189:0] debug: iterator[module 1] operate: extstate:module_wait_reply event:module_event_reply
+[1795974747] unbound[189:0] info: iterator operate: query a.root. A IN
+[1795974747] unbound[189:0] info: response for a.root. A IN
+[1795974747] unbound[189:0] info: reply from <.> fd00:53::10#53
+[1795974747] unbound[189:0] info: query response was nodata ANSWER
+[1795974747] unbound[189:0] info: processQueryTargets: a.root. A IN
+[1795974747] unbound[189:0] info: sending query: a.root. A IN
+[1795974747] unbound[189:0] debug: sending to target: <.> 10.53.0.10#53
+[1795974747] unbound[189:0] debug: cache memory msg=66647 rrset=67219 infra=8818 val=66384 subnet=0
+[1795974747] unbound[189:0] debug: iterator[module 1] operate: extstate:module_wait_reply event:module_event_reply
+[1795974747] unbound[189:0] info: iterator operate: query a.root. AAAA IN
+[1795974747] unbound[189:0] info: normalize: removing promiscuous RRset: . NS IN
+[1795974747] unbound[189:0] info: normalize: removing irrelevant RRset: a.root. AAAA IN
+[1795974747] unbound[189:0] info: response for a.root. AAAA IN
+[1795974747] unbound[189:0] info: reply from <.> fd00:53::10#53
+[1795974747] unbound[189:0] info: query response was ANSWER
+[1795974747] unbound[189:0] info: processQueryTargets: a.root. AAAA IN
+[1795974747] unbound[189:0] info: sending query: a.root. AAAA IN
+[1795974747] unbound[189:0] debug: sending to target: <.> 10.53.0.10#53
+[1795974747] unbound[189:0] debug: cache memory msg=66647 rrset=67566 infra=8818 val=66384 subnet=0
+[1795974748] unbound[189:0] debug: iterator[module 1] operate: extstate:module_wait_reply event:module_event_reply
+[1795974748] unbound[189:0] info: iterator operate: query a.root. A IN
+[1795974748] unbound[189:0] info: normalize: removing promiscuous RRset: . NS IN
+[1795974748] unbound[189:0] info: normalize: removing irrelevant RRset: a.root. AAAA IN
+[1795974748] unbound[189:0] info: response for a.root. A IN
+[1795974748] unbound[189:0] info: reply from <.> 10.53.0.10#53
+[1795974748] unbound[189:0] info: query response was ANSWER
+[1795974748] unbound[189:0] info: finishing processing for a.root. A IN
+[1795974748] unbound[189:0] debug: validator[module 0] operate: extstate:module_state_initial event:module_event_moddone
+[1795974748] unbound[189:0] info: validator operate: query a.root. A IN
+[1795974748] unbound[189:0] debug: iterator[module 1] operate: extstate:module_wait_subquery event:module_event_pass
+[1795974748] unbound[189:0] info: iterator operate: query www.entreprise.lab. A IN
+[1795974748] unbound[189:0] info: processQueryTargets: www.entreprise.lab. A IN
+[1795974748] unbound[189:0] debug: removing 2 labels
+[1795974748] unbound[189:0] info: sending query: lab. A IN
+[1795974748] unbound[189:0] debug: sending to target: <.> 10.53.0.10#53
+[1795974748] unbound[189:0] debug: cache memory msg=66911 rrset=67566 infra=8818 val=66384 subnet=0
+[1795974748] unbound[189:0] debug: iterator[module 1] operate: extstate:module_wait_reply event:module_event_reply
+[1795974748] unbound[189:0] info: iterator operate: query a.root. AAAA IN
+[1795974748] unbound[189:0] info: normalize: removing promiscuous RRset: . NS IN
+[1795974748] unbound[189:0] info: normalize: removing irrelevant RRset: a.root. A IN
+[1795974748] unbound[189:0] info: response for a.root. AAAA IN
+[1795974748] unbound[189:0] info: reply from <.> 10.53.0.10#53
+[1795974748] unbound[189:0] info: query response was ANSWER
+[1795974748] unbound[189:0] info: finishing processing for a.root. AAAA IN
+[1795974748] unbound[189:0] debug: validator[module 0] operate: extstate:module_state_initial event:module_event_moddone
+[1795974748] unbound[189:0] info: validator operate: query a.root. AAAA IN
+[1795974748] unbound[189:0] debug: iterator[module 1] operate: extstate:module_wait_reply event:module_event_pass
+[1795974748] unbound[189:0] info: iterator operate: query www.entreprise.lab. A IN
+[1795974748] unbound[189:0] info: processQueryTargets: www.entreprise.lab. A IN
+[1795974748] unbound[189:0] debug: cache memory msg=67175 rrset=67925 infra=8818 val=66384 subnet=0
+[1795974748] unbound[189:0] debug: iterator[module 1] operate: extstate:module_wait_reply event:module_event_reply
+[1795974748] unbound[189:0] info: iterator operate: query www.entreprise.lab. A IN
+[1795974748] unbound[189:0] info: response for www.entreprise.lab. A IN
+[1795974748] unbound[189:0] info: reply from <.> 10.53.0.10#53
+[1795974748] unbound[189:0] info: query response was REFERRAL
+[1795974748] unbound[189:0] info: processQueryTargets: www.entreprise.lab. A IN
+[1795974748] unbound[189:0] debug: removing 1 labels
+[1795974748] unbound[189:0] info: sending query: entreprise.lab. A IN
+[1795974748] unbound[189:0] debug: sending to target: <lab.> 10.53.0.20#53
+[1795974748] unbound[189:0] debug: cache memory msg=67175 rrset=69040 infra=8818 val=66384 subnet=0
+[1795974748] unbound[189:0] debug: iterator[module 1] operate: extstate:module_wait_reply event:module_event_reply
+[1795974748] unbound[189:0] info: iterator operate: query www.entreprise.lab. A IN
+[1795974748] unbound[189:0] info: response for www.entreprise.lab. A IN
+[1795974748] unbound[189:0] info: reply from <lab.> 10.53.0.20#53
+[1795974748] unbound[189:0] info: query response was REFERRAL
+[1795974748] unbound[189:0] info: processQueryTargets: www.entreprise.lab. A IN
+[1795974748] unbound[189:0] info: sending query: www.entreprise.lab. A IN
+[1795974748] unbound[189:0] debug: sending to target: <entreprise.lab.> fd00:53::31#53
+[1795974748] unbound[189:0] debug: cache memory msg=67175 rrset=70205 infra=9119 val=66384 subnet=0
+[1795974748] unbound[189:0] debug: iterator[module 1] operate: extstate:module_wait_reply event:module_event_reply
+[1795974748] unbound[189:0] info: iterator operate: query www.entreprise.lab. A IN
+[1795974748] unbound[189:0] info: normalize: removing promiscuous RRset: entreprise.lab. NS IN
+[1795974748] unbound[189:0] info: normalize: removing irrelevant RRset: ns1.entreprise.lab. AAAA IN
+[1795974748] unbound[189:0] info: normalize: removing irrelevant RRset: ns1.entreprise.lab. A IN
+[1795974748] unbound[189:0] info: response for www.entreprise.lab. A IN
+[1795974748] unbound[189:0] info: reply from <entreprise.lab.> fd00:53::31#53
+[1795974748] unbound[189:0] info: query response was ANSWER
+[1795974748] unbound[189:0] info: finishing processing for www.entreprise.lab. A IN
+[1795974748] unbound[189:0] debug: validator[module 0] operate: extstate:module_wait_module event:module_event_moddone
+[1795974748] unbound[189:0] info: validator operate: query www.entreprise.lab. A IN
+[1795974748] unbound[189:0] info: prime trust anchor
+[1795974748] unbound[189:0] info: generate keytag query _ta-f2dc. NULL IN
+[1795974748] unbound[189:0] debug: validator[module 0] operate: extstate:module_state_initial event:module_event_pass
+[1795974748] unbound[189:0] info: validator operate: query . DNSKEY IN
+[1795974748] unbound[189:0] debug: iterator[module 1] operate: extstate:module_state_initial event:module_event_pass
+[1795974748] unbound[189:0] info: resolving . DNSKEY IN
+[1795974748] unbound[189:0] info: resolving (init part 2):  . DNSKEY IN
+[1795974748] unbound[189:0] info: resolving (init part 3):  . DNSKEY IN
+[1795974748] unbound[189:0] info: processQueryTargets: . DNSKEY IN
+[1795974748] unbound[189:0] info: sending query: . DNSKEY IN
+[1795974748] unbound[189:0] debug: sending to target: <.> fd00:53::10#53
+[1795974748] unbound[189:0] debug: validator[module 0] operate: extstate:module_state_initial event:module_event_pass
+[1795974748] unbound[189:0] info: validator operate: query _ta-f2dc. NULL IN
+[1795974748] unbound[189:0] debug: iterator[module 1] operate: extstate:module_state_initial event:module_event_pass
+[1795974748] unbound[189:0] info: resolving _ta-f2dc. NULL IN
+[1795974748] unbound[189:0] info: resolving (init part 2):  _ta-f2dc. NULL IN
+[1795974748] unbound[189:0] info: resolving (init part 3):  _ta-f2dc. NULL IN
+[1795974748] unbound[189:0] info: processQueryTargets: _ta-f2dc. NULL IN
+[1795974748] unbound[189:0] info: sending query: _ta-f2dc. A IN
+[1795974748] unbound[189:0] debug: sending to target: <.> fd00:53::10#53
+[1795974748] unbound[189:0] debug: cache memory msg=67451 rrset=70579 infra=9431 val=66384 subnet=0
+[1795974748] unbound[189:0] debug: iterator[module 1] operate: extstate:module_wait_reply event:module_event_reply
+[1795974748] unbound[189:0] info: iterator operate: query . DNSKEY IN
+[1795974748] unbound[189:0] info: response for . DNSKEY IN
+[1795974748] unbound[189:0] info: reply from <.> fd00:53::10#53
+[1795974748] unbound[189:0] info: query response was ANSWER
+[1795974748] unbound[189:0] info: finishing processing for . DNSKEY IN
+[1795974748] unbound[189:0] debug: validator[module 0] operate: extstate:module_wait_module event:module_event_moddone
+[1795974748] unbound[189:0] info: validator operate: query . DNSKEY IN
+[1795974748] unbound[189:0] info: validate keys with anchor(DS): sec_status_secure
+[1795974748] unbound[189:0] info: Successfully primed trust anchor . DNSKEY IN
+[1795974748] unbound[189:0] debug: validator[module 0] operate: extstate:module_wait_subquery event:module_event_pass
+[1795974748] unbound[189:0] info: validator operate: query www.entreprise.lab. A IN
+[1795974748] unbound[189:0] info: validated DS lab. DS IN
+[1795974748] unbound[189:0] debug: validator[module 0] operate: extstate:module_state_initial event:module_event_pass
+[1795974748] unbound[189:0] info: validator operate: query lab. DNSKEY IN
+[1795974748] unbound[189:0] debug: iterator[module 1] operate: extstate:module_state_initial event:module_event_pass
+[1795974748] unbound[189:0] info: resolving lab. DNSKEY IN
+[1795974748] unbound[189:0] info: resolving (init part 2):  lab. DNSKEY IN
+[1795974748] unbound[189:0] info: resolving (init part 3):  lab. DNSKEY IN
+[1795974748] unbound[189:0] info: processQueryTargets: lab. DNSKEY IN
+[1795974748] unbound[189:0] info: sending query: lab. DNSKEY IN
+[1795974748] unbound[189:0] debug: sending to target: <lab.> 10.53.0.20#53
+[1795974748] unbound[189:0] debug: cache memory msg=67708 rrset=71186 infra=9431 val=67031 subnet=0
+[1795974748] unbound[189:0] debug: iterator[module 1] operate: extstate:module_wait_reply event:module_event_reply
+[1795974748] unbound[189:0] info: iterator operate: query _ta-f2dc. NULL IN
+[1795974748] unbound[189:0] info: response for _ta-f2dc. NULL IN
+[1795974748] unbound[189:0] info: reply from <.> fd00:53::10#53
+[1795974748] unbound[189:0] info: query response was NXDOMAIN ANSWER
+[1795974748] unbound[189:0] info: finishing processing for _ta-f2dc. NULL IN
+[1795974748] unbound[189:0] debug: validator[module 0] operate: extstate:module_wait_module event:module_event_moddone
+[1795974748] unbound[189:0] info: validator operate: query _ta-f2dc. NULL IN
+[1795974748] unbound[189:0] debug: cache memory msg=67708 rrset=71993 infra=9431 val=67031 subnet=0
+[1795974748] unbound[189:0] debug: iterator[module 1] operate: extstate:module_wait_reply event:module_event_reply
+[1795974748] unbound[189:0] info: iterator operate: query lab. DNSKEY IN
+[1795974748] unbound[189:0] info: response for lab. DNSKEY IN
+[1795974748] unbound[189:0] info: reply from <lab.> 10.53.0.20#53
+[1795974748] unbound[189:0] info: query response was ANSWER
+[1795974748] unbound[189:0] info: finishing processing for lab. DNSKEY IN
+[1795974748] unbound[189:0] debug: validator[module 0] operate: extstate:module_wait_module event:module_event_moddone
+[1795974748] unbound[189:0] info: validator operate: query lab. DNSKEY IN
+[1795974748] unbound[189:0] info: validated DNSKEY lab. DNSKEY IN
+[1795974748] unbound[189:0] debug: validator[module 0] operate: extstate:module_wait_subquery event:module_event_pass
+[1795974748] unbound[189:0] info: validator operate: query www.entreprise.lab. A IN
+[1795974748] unbound[189:0] info: validated DS entreprise.lab. DS IN
+[1795974748] unbound[189:0] debug: validator[module 0] operate: extstate:module_state_initial event:module_event_pass
+[1795974748] unbound[189:0] info: validator operate: query entreprise.lab. DNSKEY IN
+[1795974748] unbound[189:0] debug: iterator[module 1] operate: extstate:module_state_initial event:module_event_pass
+[1795974748] unbound[189:0] info: resolving entreprise.lab. DNSKEY IN
+[1795974748] unbound[189:0] info: resolving (init part 2):  entreprise.lab. DNSKEY IN
+[1795974748] unbound[189:0] info: resolving (init part 3):  entreprise.lab. DNSKEY IN
+[1795974748] unbound[189:0] info: processQueryTargets: entreprise.lab. DNSKEY IN
+[1795974748] unbound[189:0] info: sending query: entreprise.lab. DNSKEY IN
+[1795974748] unbound[189:0] debug: sending to target: <entreprise.lab.> fd00:53::31#53
+[1795974748] unbound[189:0] debug: cache memory msg=67969 rrset=72612 infra=9431 val=67690 subnet=0
+[1795974748] unbound[189:0] debug: iterator[module 1] operate: extstate:module_wait_reply event:module_event_reply
+[1795974748] unbound[189:0] info: iterator operate: query entreprise.lab. DNSKEY IN
+[1795974748] unbound[189:0] info: response for entreprise.lab. DNSKEY IN
+[1795974748] unbound[189:0] info: reply from <entreprise.lab.> fd00:53::31#53
+[1795974748] unbound[189:0] info: query response was ANSWER
+[1795974748] unbound[189:0] info: finishing processing for entreprise.lab. DNSKEY IN
+[1795974748] unbound[189:0] debug: validator[module 0] operate: extstate:module_wait_module event:module_event_moddone
+[1795974748] unbound[189:0] info: validator operate: query entreprise.lab. DNSKEY IN
+[1795974748] unbound[189:0] info: validated DNSKEY entreprise.lab. DNSKEY IN
+[1795974748] unbound[189:0] debug: validator[module 0] operate: extstate:module_wait_subquery event:module_event_pass
+[1795974748] unbound[189:0] info: validator operate: query www.entreprise.lab. A IN
+[1795974748] unbound[189:0] info: validate(positive): sec_status_secure
+[1795974748] unbound[189:0] info: validation success www.entreprise.lab. A IN
+[1795974748] unbound[189:0] debug: cache memory msg=68241 rrset=73264 infra=9431 val=68382 subnet=0
+[1795974829] unbound[189:0] debug: new control connection from 127.0.0.1 port 58872
+[1795974829] unbound[189:0] info: control cmd:  flush www.entreprise.lab
+[1795974829] unbound[189:0] debug: validator[module 0] operate: extstate:module_state_initial event:module_event_new
+[1795974829] unbound[189:0] info: validator operate: query www.entreprise.lab. A IN
+[1795974829] unbound[189:0] debug: iterator[module 1] operate: extstate:module_state_initial event:module_event_pass
+[1795974829] unbound[189:0] info: resolving www.entreprise.lab. A IN
+[1795974829] unbound[189:0] info: resolving (init part 2):  www.entreprise.lab. A IN
+[1795974829] unbound[189:0] info: resolving (init part 3):  www.entreprise.lab. A IN
+[1795974829] unbound[189:0] info: processQueryTargets: www.entreprise.lab. A IN
+[1795974829] unbound[189:0] info: sending query: www.entreprise.lab. A IN
+[1795974829] unbound[189:0] debug: sending to target: <entreprise.lab.> fd00:53::31#53
+[1795974829] unbound[189:0] debug: cache memory msg=67965 rrset=72890 infra=9703 val=68382 subnet=0
+[1795974829] unbound[189:0] debug: iterator[module 1] operate: extstate:module_wait_reply event:module_event_reply
+[1795974829] unbound[189:0] info: iterator operate: query www.entreprise.lab. A IN
+[1795974829] unbound[189:0] info: response for www.entreprise.lab. A IN
+[1795974829] unbound[189:0] info: reply from <entreprise.lab.> fd00:53::31#53
+[1795974829] unbound[189:0] info: query response was categorized as DNSSEC LAME
+[1795974829] unbound[189:0] info: processQueryTargets: www.entreprise.lab. A IN
+[1795974829] unbound[189:0] info: sending query: www.entreprise.lab. A IN
+[1795974829] unbound[189:0] debug: sending to target: <entreprise.lab.> 10.53.0.31#53
+[1795974829] unbound[189:0] debug: cache memory msg=67965 rrset=72890 infra=9703 val=68382 subnet=0
+[1795974829] unbound[189:0] debug: iterator[module 1] operate: extstate:module_wait_reply event:module_event_reply
+[1795974829] unbound[189:0] info: iterator operate: query www.entreprise.lab. A IN
+[1795974829] unbound[189:0] info: response for www.entreprise.lab. A IN
+[1795974829] unbound[189:0] info: reply from <entreprise.lab.> 10.53.0.31#53
+[1795974829] unbound[189:0] info: query response was categorized as DNSSEC LAME
+[1795974829] unbound[189:0] info: processQueryTargets: www.entreprise.lab. A IN
+[1795974829] unbound[189:0] info: sending query: www.entreprise.lab. A IN
+[1795974829] unbound[189:0] debug: sending to target: <entreprise.lab.> 10.53.0.31#53
+[1795974829] unbound[189:0] debug: cache memory msg=67965 rrset=72890 infra=10015 val=68382 subnet=0
+[1795974829] unbound[189:0] debug: iterator[module 1] operate: extstate:module_wait_reply event:module_event_reply
+[1795974829] unbound[189:0] info: iterator operate: query www.entreprise.lab. A IN
+[1795974829] unbound[189:0] info: response for www.entreprise.lab. A IN
+[1795974829] unbound[189:0] info: reply from <entreprise.lab.> 10.53.0.31#53
+[1795974829] unbound[189:0] info: query response was ANSWER
+[1795974829] unbound[189:0] info: finishing processing for www.entreprise.lab. A IN
+[1795974829] unbound[189:0] debug: validator[module 0] operate: extstate:module_wait_module event:module_event_moddone
+[1795974829] unbound[189:0] info: validator operate: query www.entreprise.lab. A IN
+[1795974829] unbound[189:0] debug: validator[module 0] operate: extstate:module_state_initial event:module_event_pass
+[1795974829] unbound[189:0] info: validator operate: query www.entreprise.lab. DS IN
+[1795974829] unbound[189:0] debug: iterator[module 1] operate: extstate:module_state_initial event:module_event_pass
+[1795974829] unbound[189:0] info: resolving www.entreprise.lab. DS IN
+[1795974829] unbound[189:0] info: resolving (init part 2):  www.entreprise.lab. DS IN
+[1795974829] unbound[189:0] info: resolving (init part 3):  www.entreprise.lab. DS IN
+[1795974829] unbound[189:0] info: processQueryTargets: www.entreprise.lab. DS IN
+[1795974829] unbound[189:0] info: sending query: www.entreprise.lab. DS IN
+[1795974829] unbound[189:0] debug: sending to target: <entreprise.lab.> 10.53.0.31#53
+[1795974829] unbound[189:0] debug: cache memory msg=68241 rrset=73140 infra=10015 val=68382 subnet=0
+[1795974830] unbound[189:0] debug: iterator[module 1] operate: extstate:module_wait_reply event:module_event_reply
+[1795974830] unbound[189:0] info: iterator operate: query www.entreprise.lab. DS IN
+[1795974830] unbound[189:0] info: response for www.entreprise.lab. DS IN
+[1795974830] unbound[189:0] info: reply from <entreprise.lab.> 10.53.0.31#53
+[1795974830] unbound[189:0] info: query response was nodata ANSWER
+[1795974830] unbound[189:0] info: finishing processing for www.entreprise.lab. DS IN
+[1795974830] unbound[189:0] debug: validator[module 0] operate: extstate:module_wait_module event:module_event_moddone
+[1795974830] unbound[189:0] info: validator operate: query www.entreprise.lab. DS IN
+[1795974830] unbound[189:0] info: NSEC3s for the referral proved no delegation
+[1795974830] unbound[189:0] debug: validator[module 0] operate: extstate:module_wait_subquery event:module_event_pass
+[1795974830] unbound[189:0] info: validator operate: query www.entreprise.lab. A IN
+[1795974830] unbound[189:0] debug: iterator[module 1] operate: extstate:module_finished event:module_event_pass
+[1795974830] unbound[189:0] info: resolving www.entreprise.lab. A IN
+[1795974830] unbound[189:0] info: resolving (init part 2):  www.entreprise.lab. A IN
+[1795974830] unbound[189:0] info: resolving (init part 3):  www.entreprise.lab. A IN
+[1795974830] unbound[189:0] info: processQueryTargets: www.entreprise.lab. A IN
+[1795974830] unbound[189:0] info: sending query: www.entreprise.lab. A IN
+[1795974830] unbound[189:0] debug: sending to target: <entreprise.lab.> fd00:53::31#53
+[1795974830] unbound[189:0] debug: cache memory msg=68541 rrset=74001 infra=10015 val=68382 subnet=0
+[1795974830] unbound[189:0] debug: iterator[module 1] operate: extstate:module_wait_reply event:module_event_reply
+[1795974830] unbound[189:0] info: iterator operate: query www.entreprise.lab. A IN
+[1795974830] unbound[189:0] info: response for www.entreprise.lab. A IN
+[1795974830] unbound[189:0] info: reply from <entreprise.lab.> fd00:53::31#53
+[1795974830] unbound[189:0] info: query response was categorized as DNSSEC LAME
+[1795974830] unbound[189:0] info: processQueryTargets: www.entreprise.lab. A IN
+[1795974830] unbound[189:0] info: sending query: www.entreprise.lab. A IN
+[1795974830] unbound[189:0] debug: sending to target: <entreprise.lab.> fd00:53::31#53
+[1795974830] unbound[189:0] debug: cache memory msg=68541 rrset=74001 infra=10015 val=68382 subnet=0
+[1795974830] unbound[189:0] debug: iterator[module 1] operate: extstate:module_wait_reply event:module_event_reply
+[1795974830] unbound[189:0] info: iterator operate: query www.entreprise.lab. A IN
+[1795974830] unbound[189:0] info: response for www.entreprise.lab. A IN
+[1795974830] unbound[189:0] info: reply from <entreprise.lab.> fd00:53::31#53
+[1795974830] unbound[189:0] info: query response was ANSWER
+[1795974830] unbound[189:0] info: finishing processing for www.entreprise.lab. A IN
+[1795974830] unbound[189:0] debug: validator[module 0] operate: extstate:module_restart_next event:module_event_moddone
+[1795974830] unbound[189:0] info: validator operate: query www.entreprise.lab. A IN
+[1795974830] unbound[189:0] info: validator operate: chased to . TYPE0 CLASS0
+[1795974830] unbound[189:0] debug: validator[module 0] operate: extstate:module_state_initial event:module_event_pass
+[1795974830] unbound[189:0] info: validator operate: query www.entreprise.lab. DS IN
+[1795974830] unbound[189:0] debug: iterator[module 1] operate: extstate:module_state_initial event:module_event_pass
+[1795974830] unbound[189:0] info: resolving www.entreprise.lab. DS IN
+[1795974830] unbound[189:0] info: finishing processing for www.entreprise.lab. DS IN
+[1795974830] unbound[189:0] debug: validator[module 0] operate: extstate:module_wait_module event:module_event_moddone
+[1795974830] unbound[189:0] info: validator operate: query www.entreprise.lab. DS IN
+[1795974830] unbound[189:0] info: NSEC3s for the referral proved no delegation
+[1795974830] unbound[189:0] debug: validator[module 0] operate: extstate:module_wait_subquery event:module_event_pass
+[1795974830] unbound[189:0] info: validator operate: query www.entreprise.lab. A IN
+[1795974830] unbound[189:0] debug: iterator[module 1] operate: extstate:module_finished event:module_event_pass
+[1795974830] unbound[189:0] info: resolving www.entreprise.lab. A IN
+[1795974830] unbound[189:0] info: resolving (init part 2):  www.entreprise.lab. A IN
+[1795974830] unbound[189:0] info: resolving (init part 3):  www.entreprise.lab. A IN
+[1795974830] unbound[189:0] info: processQueryTargets: www.entreprise.lab. A IN
+[1795974830] unbound[189:0] info: sending query: www.entreprise.lab. A IN
+[1795974830] unbound[189:0] debug: sending to target: <entreprise.lab.> 10.53.0.31#53
+[1795974830] unbound[189:0] debug: cache memory msg=68541 rrset=74001 infra=10015 val=68382 subnet=0
+[1795974830] unbound[189:0] debug: iterator[module 1] operate: extstate:module_wait_reply event:module_event_reply
+[1795974830] unbound[189:0] info: iterator operate: query www.entreprise.lab. A IN
+[1795974830] unbound[189:0] info: response for www.entreprise.lab. A IN
+[1795974830] unbound[189:0] info: reply from <entreprise.lab.> 10.53.0.31#53
+[1795974830] unbound[189:0] info: query response was categorized as DNSSEC LAME
+[1795974830] unbound[189:0] info: processQueryTargets: www.entreprise.lab. A IN
+[1795974830] unbound[189:0] info: sending query: www.entreprise.lab. A IN
+[1795974830] unbound[189:0] debug: sending to target: <entreprise.lab.> fd00:53::31#53
+[1795974830] unbound[189:0] debug: cache memory msg=68541 rrset=74001 infra=10015 val=68382 subnet=0
+[1795974830] unbound[189:0] debug: iterator[module 1] operate: extstate:module_wait_reply event:module_event_reply
+[1795974830] unbound[189:0] info: iterator operate: query www.entreprise.lab. A IN
+[1795974830] unbound[189:0] info: response for www.entreprise.lab. A IN
+[1795974830] unbound[189:0] info: reply from <entreprise.lab.> fd00:53::31#53
+[1795974830] unbound[189:0] info: query response was categorized as DNSSEC LAME
+[1795974830] unbound[189:0] info: processQueryTargets: www.entreprise.lab. A IN
+[1795974830] unbound[189:0] info: sending query: www.entreprise.lab. A IN
+[1795974830] unbound[189:0] debug: sending to target: <entreprise.lab.> fd00:53::31#53
+[1795974830] unbound[189:0] debug: cache memory msg=68541 rrset=74001 infra=10015 val=68382 subnet=0
+[1795974830] unbound[189:0] debug: iterator[module 1] operate: extstate:module_wait_reply event:module_event_reply
+[1795974830] unbound[189:0] info: iterator operate: query www.entreprise.lab. A IN
+[1795974830] unbound[189:0] info: response for www.entreprise.lab. A IN
+[1795974830] unbound[189:0] info: reply from <entreprise.lab.> fd00:53::31#53
+[1795974830] unbound[189:0] info: query response was ANSWER
+[1795974830] unbound[189:0] info: finishing processing for www.entreprise.lab. A IN
+[1795974830] unbound[189:0] debug: validator[module 0] operate: extstate:module_restart_next event:module_event_moddone
+[1795974830] unbound[189:0] info: validator operate: query www.entreprise.lab. A IN
+[1795974830] unbound[189:0] info: validator operate: chased to . TYPE0 CLASS0
+[1795974830] unbound[189:0] debug: validator[module 0] operate: extstate:module_state_initial event:module_event_pass
+[1795974830] unbound[189:0] info: validator operate: query www.entreprise.lab. DS IN
+[1795974830] unbound[189:0] debug: iterator[module 1] operate: extstate:module_state_initial event:module_event_pass
+[1795974830] unbound[189:0] info: resolving www.entreprise.lab. DS IN
+[1795974830] unbound[189:0] info: finishing processing for www.entreprise.lab. DS IN
+[1795974830] unbound[189:0] debug: validator[module 0] operate: extstate:module_wait_module event:module_event_moddone
+[1795974830] unbound[189:0] info: validator operate: query www.entreprise.lab. DS IN
+[1795974830] unbound[189:0] info: NSEC3s for the referral proved no delegation
+[1795974830] unbound[189:0] debug: validator[module 0] operate: extstate:module_wait_subquery event:module_event_pass
+[1795974830] unbound[189:0] info: validator operate: query www.entreprise.lab. A IN
+[1795974830] unbound[189:0] debug: iterator[module 1] operate: extstate:module_finished event:module_event_pass
+[1795974830] unbound[189:0] info: resolving www.entreprise.lab. A IN
+[1795974830] unbound[189:0] info: resolving (init part 2):  www.entreprise.lab. A IN
+[1795974830] unbound[189:0] info: resolving (init part 3):  www.entreprise.lab. A IN
+[1795974830] unbound[189:0] info: processQueryTargets: www.entreprise.lab. A IN
+[1795974830] unbound[189:0] info: sending query: www.entreprise.lab. A IN
+[1795974830] unbound[189:0] debug: sending to target: <entreprise.lab.> 10.53.0.31#53
+[1795974830] unbound[189:0] debug: cache memory msg=68541 rrset=74001 infra=10015 val=68382 subnet=0
+[1795974830] unbound[189:0] debug: iterator[module 1] operate: extstate:module_wait_reply event:module_event_reply
+[1795974830] unbound[189:0] info: iterator operate: query www.entreprise.lab. A IN
+[1795974830] unbound[189:0] info: response for www.entreprise.lab. A IN
+[1795974830] unbound[189:0] info: reply from <entreprise.lab.> 10.53.0.31#53
+[1795974830] unbound[189:0] info: query response was categorized as DNSSEC LAME
+[1795974830] unbound[189:0] info: processQueryTargets: www.entreprise.lab. A IN
+[1795974830] unbound[189:0] info: sending query: www.entreprise.lab. A IN
+[1795974830] unbound[189:0] debug: sending to target: <entreprise.lab.> fd00:53::31#53
+[1795974830] unbound[189:0] debug: cache memory msg=68541 rrset=74001 infra=10015 val=68382 subnet=0
+[1795974830] unbound[189:0] debug: iterator[module 1] operate: extstate:module_wait_reply event:module_event_reply
+[1795974830] unbound[189:0] info: iterator operate: query www.entreprise.lab. A IN
+[1795974830] unbound[189:0] info: response for www.entreprise.lab. A IN
+[1795974830] unbound[189:0] info: reply from <entreprise.lab.> fd00:53::31#53
+[1795974830] unbound[189:0] info: query response was categorized as DNSSEC LAME
+[1795974830] unbound[189:0] info: processQueryTargets: www.entreprise.lab. A IN
+[1795974830] unbound[189:0] info: sending query: www.entreprise.lab. A IN
+[1795974830] unbound[189:0] debug: sending to target: <entreprise.lab.> 10.53.0.31#53
+[1795974830] unbound[189:0] debug: cache memory msg=68541 rrset=74001 infra=10015 val=68382 subnet=0
+[1795974830] unbound[189:0] debug: iterator[module 1] operate: extstate:module_wait_reply event:module_event_reply
+[1795974830] unbound[189:0] info: iterator operate: query www.entreprise.lab. A IN
+[1795974830] unbound[189:0] info: response for www.entreprise.lab. A IN
+[1795974830] unbound[189:0] info: reply from <entreprise.lab.> 10.53.0.31#53
+[1795974830] unbound[189:0] info: query response was ANSWER
+[1795974830] unbound[189:0] info: finishing processing for www.entreprise.lab. A IN
+[1795974830] unbound[189:0] debug: validator[module 0] operate: extstate:module_restart_next event:module_event_moddone
+[1795974830] unbound[189:0] info: validator operate: query www.entreprise.lab. A IN
+[1795974830] unbound[189:0] info: validator operate: chased to . TYPE0 CLASS0
+[1795974830] unbound[189:0] debug: validator[module 0] operate: extstate:module_state_initial event:module_event_pass
+[1795974830] unbound[189:0] info: validator operate: query www.entreprise.lab. DS IN
+[1795974830] unbound[189:0] debug: iterator[module 1] operate: extstate:module_state_initial event:module_event_pass
+[1795974830] unbound[189:0] info: resolving www.entreprise.lab. DS IN
+[1795974830] unbound[189:0] info: finishing processing for www.entreprise.lab. DS IN
+[1795974830] unbound[189:0] debug: validator[module 0] operate: extstate:module_wait_module event:module_event_moddone
+[1795974830] unbound[189:0] info: validator operate: query www.entreprise.lab. DS IN
+[1795974830] unbound[189:0] info: NSEC3s for the referral proved no delegation
+[1795974830] unbound[189:0] debug: validator[module 0] operate: extstate:module_wait_subquery event:module_event_pass
+[1795974830] unbound[189:0] info: validator operate: query www.entreprise.lab. A IN
+[1795974830] unbound[189:0] debug: iterator[module 1] operate: extstate:module_finished event:module_event_pass
+[1795974830] unbound[189:0] info: resolving www.entreprise.lab. A IN
+[1795974830] unbound[189:0] info: resolving (init part 2):  www.entreprise.lab. A IN
+[1795974830] unbound[189:0] info: resolving (init part 3):  www.entreprise.lab. A IN
+[1795974830] unbound[189:0] info: processQueryTargets: www.entreprise.lab. A IN
+[1795974830] unbound[189:0] info: sending query: www.entreprise.lab. A IN
+[1795974830] unbound[189:0] debug: sending to target: <entreprise.lab.> 10.53.0.31#53
+[1795974830] unbound[189:0] debug: cache memory msg=68541 rrset=74001 infra=10015 val=68382 subnet=0
+[1795974830] unbound[189:0] debug: iterator[module 1] operate: extstate:module_wait_reply event:module_event_reply
+[1795974830] unbound[189:0] info: iterator operate: query www.entreprise.lab. A IN
+[1795974830] unbound[189:0] info: response for www.entreprise.lab. A IN
+[1795974830] unbound[189:0] info: reply from <entreprise.lab.> 10.53.0.31#53
+[1795974830] unbound[189:0] info: query response was categorized as DNSSEC LAME
+[1795974830] unbound[189:0] info: processQueryTargets: www.entreprise.lab. A IN
+[1795974830] unbound[189:0] info: sending query: www.entreprise.lab. A IN
+[1795974830] unbound[189:0] debug: sending to target: <entreprise.lab.> fd00:53::31#53
+[1795974830] unbound[189:0] debug: cache memory msg=68541 rrset=74001 infra=10015 val=68382 subnet=0
+[1795974830] unbound[189:0] debug: iterator[module 1] operate: extstate:module_wait_reply event:module_event_reply
+[1795974830] unbound[189:0] info: iterator operate: query www.entreprise.lab. A IN
+[1795974830] unbound[189:0] info: response for www.entreprise.lab. A IN
+[1795974830] unbound[189:0] info: reply from <entreprise.lab.> fd00:53::31#53
+[1795974830] unbound[189:0] info: query response was categorized as DNSSEC LAME
+[1795974830] unbound[189:0] info: processQueryTargets: www.entreprise.lab. A IN
+[1795974830] unbound[189:0] info: sending query: www.entreprise.lab. A IN
+[1795974830] unbound[189:0] debug: sending to target: <entreprise.lab.> fd00:53::31#53
+[1795974830] unbound[189:0] debug: cache memory msg=68541 rrset=74001 infra=10015 val=68382 subnet=0
+[1795974830] unbound[189:0] debug: iterator[module 1] operate: extstate:module_wait_reply event:module_event_reply
+[1795974830] unbound[189:0] info: iterator operate: query www.entreprise.lab. A IN
+[1795974830] unbound[189:0] info: response for www.entreprise.lab. A IN
+[1795974830] unbound[189:0] info: reply from <entreprise.lab.> fd00:53::31#53
+[1795974830] unbound[189:0] info: query response was ANSWER
+[1795974830] unbound[189:0] info: finishing processing for www.entreprise.lab. A IN
+[1795974830] unbound[189:0] debug: validator[module 0] operate: extstate:module_restart_next event:module_event_moddone
+[1795974830] unbound[189:0] info: validator operate: query www.entreprise.lab. A IN
+[1795974830] unbound[189:0] info: validator operate: chased to . TYPE0 CLASS0
+[1795974830] unbound[189:0] debug: validator[module 0] operate: extstate:module_state_initial event:module_event_pass
+[1795974830] unbound[189:0] info: validator operate: query www.entreprise.lab. DS IN
+[1795974830] unbound[189:0] debug: iterator[module 1] operate: extstate:module_state_initial event:module_event_pass
+[1795974830] unbound[189:0] info: resolving www.entreprise.lab. DS IN
+[1795974830] unbound[189:0] info: finishing processing for www.entreprise.lab. DS IN
+[1795974830] unbound[189:0] debug: validator[module 0] operate: extstate:module_wait_module event:module_event_moddone
+[1795974830] unbound[189:0] info: validator operate: query www.entreprise.lab. DS IN
+[1795974830] unbound[189:0] info: NSEC3s for the referral proved no delegation
+[1795974830] unbound[189:0] debug: validator[module 0] operate: extstate:module_wait_subquery event:module_event_pass
+[1795974830] unbound[189:0] info: validator operate: query www.entreprise.lab. A IN
+[1795974830] unbound[189:0] debug: iterator[module 1] operate: extstate:module_finished event:module_event_pass
+[1795974830] unbound[189:0] info: resolving www.entreprise.lab. A IN
+[1795974830] unbound[189:0] info: resolving (init part 2):  www.entreprise.lab. A IN
+[1795974830] unbound[189:0] info: resolving (init part 3):  www.entreprise.lab. A IN
+[1795974830] unbound[189:0] info: processQueryTargets: www.entreprise.lab. A IN
+[1795974830] unbound[189:0] info: sending query: www.entreprise.lab. A IN
+[1795974830] unbound[189:0] debug: sending to target: <entreprise.lab.> 10.53.0.31#53
+[1795974830] unbound[189:0] debug: cache memory msg=68541 rrset=74001 infra=10015 val=68382 subnet=0
+[1795974830] unbound[189:0] debug: iterator[module 1] operate: extstate:module_wait_reply event:module_event_reply
+[1795974830] unbound[189:0] info: iterator operate: query www.entreprise.lab. A IN
+[1795974830] unbound[189:0] info: response for www.entreprise.lab. A IN
+[1795974830] unbound[189:0] info: reply from <entreprise.lab.> 10.53.0.31#53
+[1795974830] unbound[189:0] info: query response was categorized as DNSSEC LAME
+[1795974830] unbound[189:0] info: processQueryTargets: www.entreprise.lab. A IN
+[1795974830] unbound[189:0] info: sending query: www.entreprise.lab. A IN
+[1795974830] unbound[189:0] debug: sending to target: <entreprise.lab.> fd00:53::31#53
+[1795974830] unbound[189:0] debug: cache memory msg=68541 rrset=74001 infra=10015 val=68382 subnet=0
+[1795974830] unbound[189:0] debug: iterator[module 1] operate: extstate:module_wait_reply event:module_event_reply
+[1795974830] unbound[189:0] info: iterator operate: query www.entreprise.lab. A IN
+[1795974830] unbound[189:0] info: response for www.entreprise.lab. A IN
+[1795974830] unbound[189:0] info: reply from <entreprise.lab.> fd00:53::31#53
+[1795974830] unbound[189:0] info: query response was categorized as DNSSEC LAME
+[1795974830] unbound[189:0] info: processQueryTargets: www.entreprise.lab. A IN
+[1795974830] unbound[189:0] info: sending query: www.entreprise.lab. A IN
+[1795974830] unbound[189:0] debug: sending to target: <entreprise.lab.> fd00:53::31#53
+[1795974830] unbound[189:0] debug: cache memory msg=68541 rrset=74001 infra=10015 val=68382 subnet=0
+[1795974830] unbound[189:0] debug: iterator[module 1] operate: extstate:module_wait_reply event:module_event_reply
+[1795974830] unbound[189:0] info: iterator operate: query www.entreprise.lab. A IN
+[1795974830] unbound[189:0] info: response for www.entreprise.lab. A IN
+[1795974830] unbound[189:0] info: reply from <entreprise.lab.> fd00:53::31#53
+[1795974830] unbound[189:0] info: query response was ANSWER
+[1795974830] unbound[189:0] info: finishing processing for www.entreprise.lab. A IN
+[1795974830] unbound[189:0] debug: validator[module 0] operate: extstate:module_restart_next event:module_event_moddone
+[1795974830] unbound[189:0] info: validator operate: query www.entreprise.lab. A IN
+[1795974830] unbound[189:0] info: validator operate: chased to . TYPE0 CLASS0
+[1795974830] unbound[189:0] debug: validator[module 0] operate: extstate:module_state_initial event:module_event_pass
+[1795974830] unbound[189:0] info: validator operate: query www.entreprise.lab. DS IN
+[1795974830] unbound[189:0] debug: iterator[module 1] operate: extstate:module_state_initial event:module_event_pass
+[1795974830] unbound[189:0] info: resolving www.entreprise.lab. DS IN
+[1795974830] unbound[189:0] info: finishing processing for www.entreprise.lab. DS IN
+[1795974830] unbound[189:0] debug: validator[module 0] operate: extstate:module_wait_module event:module_event_moddone
+[1795974830] unbound[189:0] info: validator operate: query www.entreprise.lab. DS IN
+[1795974830] unbound[189:0] info: NSEC3s for the referral proved no delegation
+[1795974830] unbound[189:0] debug: validator[module 0] operate: extstate:module_wait_subquery event:module_event_pass
+[1795974830] unbound[189:0] info: validator operate: query www.entreprise.lab. A IN
+[1795974830] unbound[189:0] debug: cache memory msg=68541 rrset=74001 infra=10015 val=68382 subnet=0
