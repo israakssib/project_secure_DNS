@@ -1,3 +1,4 @@
 clab-*/
 *.key
 *.pem
+*.private
