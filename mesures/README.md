@@ -46,6 +46,17 @@ DO=1 ./mesures/campagne.sh apres_dnssec 6 5
 
 Sans le bit DO, le résolveur valide mais ne renvoie pas les signatures au client : les étapes 5 et « avant » sont donc directement comparables (coût de la validation), et l'étape 6 montre le coût en taille.
 
+7. Après DoT/DoH (E3), le client passe par dnsdist (10.53.1.2 / fd00:53:1::2) et vérifie son certificat avec la CA interne (`/tmp/ca.crt`). Vérifier d'abord que dnsdist écoute (`docker exec clab-dns-lab-dnsdist ss -lnt` doit montrer les ports 853 et 443), puis :
+
+```bash
+./mesures/campagne.sh apres_dot 4 5
+./mesures/campagne.sh apres_dot 6 5
+./mesures/campagne.sh apres_doh 4 5
+./mesures/campagne.sh apres_doh 6 5
+```
+
+kdig ouvre une nouvelle connexion par requête : en DoT/DoH, sa latence inclut l'ouverture TCP et la négociation TLS 1.3. dnsperf et resperf gardent leurs connexions ouvertes pendant toute la charge.
+
 Chaque campagne écrit ses conditions (commit, vCPU, RAM, noyau, réglages) dans `resultats/<horodatage>_<phase>_ipv<4|6>/conditions.txt`.
 
 ## Réglages
@@ -53,7 +64,3 @@ Chaque campagne écrit ses conditions (commit, vCPU, RAM, noyau, réglages) dans
 Valeurs par défaut : dnsperf 30 s, rampe resperf 30 s, débit maximal tenté 300 000 requêtes/s.
 Pour les changer, par exemple : `DUREE=60 QMAX=400000 ./mesures/campagne.sh avant 4 5`.
 Si le script affiche « débit max = QMAX », relancer avec un `QMAX` plus grand.
-
-## À compléter
-
-- DoT / DoH (étape E3) : mesures à travers dnsdist (10.53.1.2, ports 853 et 443), phases `apres_dot` et `apres_doh`.
