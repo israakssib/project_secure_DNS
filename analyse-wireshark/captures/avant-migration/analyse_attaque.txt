@@ -1,0 +1,10 @@
+    1   0.000000  fd00:53::53 → fd00:53::31  DNS 109 Standard query 0xe3db A www.entreprise.lab OPT
+    2   0.250595  fd00:53::31 → fd00:53::53  DNS 187 Standard query response 0xe3db A www.entreprise.lab A 10.53.0.80 NS ns1.entreprise.lab AAAA fd00:53::31 A 10.53.0.31 OPT
+    3   0.258408   10.53.0.53 → 10.53.0.31   DNS 89 Standard query 0x1512 AAAA www.entreprise.lab OPT
+    4   0.509354   10.53.0.31 → 10.53.0.53   DNS 179 Standard query response 0x1512 AAAA www.entreprise.lab AAAA fd00:53::80 NS ns1.entreprise.lab A 10.53.0.31 AAAA fd00:53::31 OPT
+    5   2.860023   10.53.0.53 → 10.53.0.31   DNS 89 Standard query 0x94a6 A www.entreprise.lab OPT
+    8   2.923510   10.53.0.31 → 10.53.0.53   DNS 112 Standard query response 0x94a6 A www.entreprise.lab A 10.53.1.66
+    9   2.939329   10.53.0.53 → 10.53.0.31   DNS 89 Standard query 0x3b8b AAAA www.entreprise.lab OPT
+   10   3.110745   10.53.0.31 → 10.53.0.53   DNS 167 Standard query response 0x94a6 A www.entreprise.lab A 10.53.0.80 NS ns1.entreprise.lab A 10.53.0.31 AAAA fd00:53::31 OPT
+   11   3.110997   10.53.0.53 → 10.53.0.31   ICMP 195 Destination unreachable (Port unreachable)
+   12   3.189951   10.53.0.31 → 10.53.0.53   DNS 179 Standard query response 0x3b8b AAAA www.entreprise.lab AAAA fd00:53::80 NS ns1.entreprise.lab A 10.53.0.31 AAAA fd00:53::31 OPT
