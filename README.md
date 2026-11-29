@@ -106,4 +106,8 @@ export DNS_PKI_DIR="$HOME/dns-pki"
 
 Le certificat de la CA est monté dans le conteneur client à l'emplacement `/tmp/ca.crt`. Il permet au client de vérifier le certificat présenté par DNSDist.
 
+Sans `DNS_PKI_DIR`, les deux scripts utilisent `~/dns-pki`. Le certificat de DNSDist couvre `dns.entreprise.lab`, `dnsdist.entreprise.lab`, 10.53.1.2 et fd00:53:1::2. Après une mise à jour du dépôt, relancer `./scripts/generate-pki.sh` : il re-signe le certificat si ses noms ont changé, sans toucher à la CA.
+
+À l'état E3, Unbound n'accepte plus que DNSDist : une requête envoyée directement à 10.53.1.53 depuis le client reçoit REFUSED. Passer par DoT ou DoH.
+
 **Sécurité :** les clés privées (`ca.key` et `dnsdist.key`) restent en dehors du dépôt Git et ne doivent jamais être versionnées.
