@@ -20,7 +20,7 @@ Ingénieur Attaques et Performance (2/2). Indicateurs du rapport de conception, 
 
 ## Protocole
 
-1. Lab démarré depuis le même commit pour toutes les mesures « avant » (tag `avant-migration`).
+1. Lab démarré depuis le même commit pour toutes les mesures « avant » (commit de référence `ef62f41`, noté dans `conditions.txt`).
 2. `client` utilise l'image `dns-lab-client:1`, et `./resolveur/setup.sh` a été lancé.
 3. NAT de la VM débranché pendant toute la campagne. Aucune autre charge sur la VM.
 4. Pour chaque famille (IPv4 puis IPv6), 5 répétitions :
@@ -30,7 +30,21 @@ Ingénieur Attaques et Performance (2/2). Indicateurs du rapport de conception, 
 ./mesures/campagne.sh avant 6 5
 ```
 
-5. Après la migration, mêmes commandes avec `apres`, sans changer `requetes.txt` ni les réglages.
+5. Après DNSSEC (zones signées **et** validation active dans Unbound), mêmes commandes avec `apres_dnssec`, sans changer `requetes.txt` ni les réglages :
+
+```bash
+./mesures/campagne.sh apres_dnssec 4 5
+./mesures/campagne.sh apres_dnssec 6 5
+```
+
+6. Puis la même chose avec le bit DO, pour mesurer la taille des réponses signées et le repli TCP qu'elles provoquent (phase `apres_dnssec_do` dans les CSV) :
+
+```bash
+DO=1 ./mesures/campagne.sh apres_dnssec 4 5
+DO=1 ./mesures/campagne.sh apres_dnssec 6 5
+```
+
+Sans le bit DO, le résolveur valide mais ne renvoie pas les signatures au client : les étapes 5 et « avant » sont donc directement comparables (coût de la validation), et l'étape 6 montre le coût en taille.
 
 Chaque campagne écrit ses conditions (commit, vCPU, RAM, noyau, réglages) dans `resultats/<horodatage>_<phase>_ipv<4|6>/conditions.txt`.
 
@@ -42,4 +56,4 @@ Si le script affiche « débit max = QMAX », relancer avec un `QMAX` plus grand
 
 ## À compléter
 
-- Ajouter `gros.entreprise.lab TXT` à `requetes.txt` dès que l'enregistrement existe dans la zone (rapport, tableau 4.1). Il sert à observer la troncature et le repli TCP.
+- DoT / DoH (étape E3) : mesures à travers dnsdist (10.53.1.2, ports 853 et 443), phases `apres_dot` et `apres_doh`.
