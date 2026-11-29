@@ -79,7 +79,7 @@ topology:
         - ip addr add 10.53.1.2/24 dev eth1
         - ip -6 addr add fd00:53:1::2/64 dev eth1
         - ip route del default
-        - sh -c "dnsdist -C /etc/dnsdist/dnsdist.conf &"
+        - sh -c "dnsdist -C /etc/dnsdist/dnsdist.conf --supervised </dev/null >/var/log/dnsdist.log 2>&1 &"
     client:
       kind: linux
       image: dns-lab-client:1

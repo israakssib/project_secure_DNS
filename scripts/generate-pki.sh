@@ -3,7 +3,8 @@
 set -euo pipefail
 umask 077
 
-: "${DNS_PKI_DIR:?Veuillez définir DNS_PKI_DIR avant de lancer ce script}"
+# Dossier de la PKI : DNS_PKI_DIR s'il est defini, sinon ~/dns-pki (comme reset-lab.sh)
+DNS_PKI_DIR="${DNS_PKI_DIR:-$HOME/dns-pki}"
 
 command -v openssl >/dev/null 2>&1 || {
     echo "ERREUR : OpenSSL n'est pas installé."
@@ -48,14 +49,19 @@ if [[ ! -f "$SERVER_DIR/dnsdist.csr" ]]; then
         -subj "/C=TN/O=INSAT DNS LAB/OU=DNS Security/CN=dnsdist.entreprise.lab"
 fi
 
-# 3. Extensions du certificat
-if [[ ! -f "$SERVER_DIR/dnsdist.ext" ]]; then
-    cat > "$SERVER_DIR/dnsdist.ext" <<'EXT'
-basicConstraints=CA:FALSE
+# 3. Extensions du certificat : nom du rapport (dns.entreprise.lab, section 4.3),
+#    nom historique (dnsdist.entreprise.lab) et adresses IPv4 et IPv6 de dnsdist.
+#    Si elles changent, le certificat serveur est re-signe (la CA est conservee).
+EXT_ATTENDU='basicConstraints=CA:FALSE
 keyUsage=digitalSignature,keyEncipherment
 extendedKeyUsage=serverAuth
-subjectAltName=DNS:dnsdist.entreprise.lab,IP:10.53.1.2
-EXT
+subjectAltName=DNS:dns.entreprise.lab,DNS:dnsdist.entreprise.lab,IP:10.53.1.2,IP:fd00:53:1::2'
+if [[ ! -f "$SERVER_DIR/dnsdist.ext" ]] || [[ "$(cat "$SERVER_DIR/dnsdist.ext")" != "$EXT_ATTENDU" ]]; then
+    printf '%s\n' "$EXT_ATTENDU" > "$SERVER_DIR/dnsdist.ext"
+    if [[ -f "$SERVER_DIR/dnsdist.crt" ]]; then
+        echo "=== Noms du certificat mis a jour : re-signature du certificat DNSDist ==="
+        rm -f "$SERVER_DIR/dnsdist.crt"
+    fi
 fi
 
 # 4. Signature du certificat serveur

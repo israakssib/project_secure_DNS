@@ -48,4 +48,23 @@ if [ "$FAIL" == "0" ]; then
 fi
 
 echo ""
+echo "=== 5. Chiffrement : DoT et DoH via dnsdist (apres ./resolveur/setup.sh) ==="
+TLS_VERIF="+tls-ca=/tmp/ca.crt +tls-hostname=dnsdist.entreprise.lab"
+for MODE in tls https; do
+    if docker exec clab-dns-lab-client kdig @10.53.1.2 www.entreprise.lab A +$MODE $TLS_VERIF +short +timeout=2 +retry=1 2>/dev/null | grep -qx "10.53.0.80"; then
+        echo "OK : $MODE repond via dnsdist, certificat verifie"
+    else
+        echo "ECHEC : $MODE ne repond pas (docker exec clab-dns-lab-dnsdist cat /var/log/dnsdist.log)"
+    fi
+done
+
+echo ""
+echo "=== 6. Acces direct au resolveur depuis le client (doit etre refuse, test T8) ==="
+if docker exec clab-dns-lab-client kdig @10.53.1.53 www.entreprise.lab A +timeout=2 +retry=0 2>/dev/null | grep -q "status: REFUSED"; then
+    echo "OK : le resolveur refuse le client, seul dnsdist peut l'interroger"
+else
+    echo "ATTENTION : le client interroge encore le resolveur directement"
+fi
+
+echo ""
 echo "=== Healthcheck termine ==="
