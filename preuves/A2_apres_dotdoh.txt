@@ -1,0 +1,33 @@
+########  ECOUTE APRES DoT/DoH : doit ECHOUER cote client  ########
+
+>>> 1. br-lan en mode concentrateur :
+[A2] Passage de br-lan en mode concentrateur :
+       client : learning off, flood on
+       resolveur-lan : learning off, flood on
+       attaquant-lan : learning off, flood on
+       dnsdist : learning off, flood on
+[A2] br-lan en mode concentrateur (4 ports). L'attaquant voit tout le LAN.
+[A2] Pour revenir à l'état normal : relancer sudo ./reset-lab.sh
+
+>>> 2. L'attaquant capture tout br-lan (clair + TLS), 14 s...
+    le client interroge dnsdist en DoT + DoH...
+
+>>> 3. Requetes DU CLIENT (10.53.1.100) en clair (doit etre VIDE) :
+   (aucune requete DNS en clair cote client -- invisible)
+
+>>> 4. Les requetes du client partent bien en TLS vers dnsdist:853 :
+09:56:06.486951 IP 10.53.1.100.46509 > 10.53.1.2.853: Flags [S], seq 3389483383, win 56760, options [mss 9460,sackOK,TS val 1651826352 ecr 0,nop,wscale 7], length 0
+09:56:06.486959 IP 10.53.1.2.853 > 10.53.1.100.46509: Flags [S.], seq 239622616, ack 3389483384, win 56688, options [mss 9460,sackOK,TS val 3545592572 ecr 1651826352,nop,wscale 7], length 0
+09:56:06.486991 IP 10.53.1.100.46509 > 10.53.1.2.853: Flags [.], ack 1, win 444, options [nop,nop,TS val 1651826352 ecr 3545592572], length 0
+09:56:06.487822 IP 10.53.1.100.46509 > 10.53.1.2.853: Flags [P.], seq 1:315, ack 1, win 444, options [nop,nop,TS val 1651826353 ecr 3545592572], length 314
+
+>>> 5. (observation) le segment INTERNE dnsdist<->resolveur reste en clair :
+        -- attendu : seul client<->dnsdist est chiffre (point d'architecture a discuter)
+09:56:06.491733 IP 10.53.1.2.49660 > 10.53.1.53.53: Flags [P.], seq 1:131, ack 1, win 444, options [nop,nop,TS val 3305029326 ecr 4224430758], length 130 0+ [1au] A? www.entreprise.lab. (128)
+09:56:08.011711 IP 10.53.1.2.58832 > 10.53.1.53.53: 3072+ [1au] A? www.entreprise.lab. (128)
+09:56:08.105035 IP 10.53.1.2.49674 > 10.53.1.53.53: Flags [P.], seq 1:131, ack 1, win 444, options [nop,nop,TS val 3305030939 ecr 4224432371], length 130 0+ [1au] A? www.entreprise.lab. (128)
+
+==================================================================
+ATTENDU : point 3 VIDE (le client est invisible), point 4 du TLS/853.
+>>> ECOUTE DU CLIENT ECHOUEE : DoT/DoH protege la vie privee du client <<<
+==================================================================
