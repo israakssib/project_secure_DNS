@@ -90,3 +90,13 @@ ServerHello observes, aucune requete DNS en clair), capture : doh_handshake.pcap
 Le trafic en clair entre dnsdist et le resolveur (10.53.1.2 <-> 10.53.1.53) reste
 visible, ce qui est attendu : seul le segment client <-> dnsdist est chiffre dans
 cette architecture.
+
+## Rejeu automatise (run_attaque_dnssec.sh / run_ecoute_dotdoh.sh)
+
+A1 : 6 requetes client successives pendant l'attaque, toutes resolues en 10.53.0.80
+avec flag ad confirme (observe en clair sur le segment interne dnsdist<->resolveur ;
+le segment client<->dnsdist reste chiffre par DoT). Attaque confirmee echouee.
+Ecoute DoT/DoH : aucune requete DNS en clair cote client (10.53.1.100), uniquement
+du TLS (Client Hello avec SNI=dnsdist.entreprise.lab) vers dnsdist:853. Ecoute
+confirmee echouee.
+Captures : attaque_servfail_brdns.pcap, attaque_servfail_brlan.pcap, ecoute_dotdoh.pcap.
