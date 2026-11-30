@@ -1,0 +1,51 @@
+########  A1 APRES DNSSEC : l'attaque doit ECHOUER  ########
+
+>>> 0. Validation DNSSEC active + tracage des rejets :
+validator iterator
+ok
+
+>>> 1. Preparation (hub br-dns + 250ms sur ns1) :
+=== 1. br-dns en mode concentrateur (hub) ===
+OK : l'attaquant peut ecouter le reseau br-dns
+=== 2. Delai reseau sur ns1 (fenetre pour l'attaque) ===
+OK : ns1 repond avec 250ms de delai
+=== Pret. Lance : bash attaque/run_attaque.sh ===
+
+>>> 2. L'attaquant forge en continu (30 s)...
+
+>>> 3. Le client redemande www.entreprise.lab 6 fois (l'attaque joue a chaque fois) :
+   essai 1 :    essai 2 :    essai 3 :    essai 4 :    essai 5 :    essai 6 : 
+>>> 4. L'attaquant a BIEN envoye des fausses reponses :
+   fausses reponses envoyees : 102
+[+] Fausse reponse envoyee : www.entreprise.lab. -> 10.53.1.66  (id=7270, port=17613)
+[*] Question du resolveur reperee pour www.entreprise.lab.
+[+] Fausse reponse envoyee : www.entreprise.lab. -> 10.53.1.66  (id=22515, port=36537)
+
+>>> 5. ... mais le resolveur les a REJETEES (validation DNSSEC) :
+[1796032279] unbound[63:0] info: validation failure <www.entreprise.lab. A IN>: no signatures from 10.53.0.31
+[1796032282] unbound[63:0] info: validation failure <www.entreprise.lab. A IN>: no signatures from fd00:53::31
+[1796032285] unbound[63:0] info: validation failure <www.entreprise.lab. A IN>: no signatures from fd00:53::31
+[1796032288] unbound[63:0] info: validation failure <www.entreprise.lab. A IN>: no signatures from 10.53.0.31
+[1796032291] unbound[63:0] info: validation failure <www.entreprise.lab. A IN>: no signatures from fd00:53::31
+[1796032294] unbound[63:0] info: validation failure <www.entreprise.lab. A IN>: no signatures from fd00:53::31
+
+>>> 6. Resultat final cote client (reponse complete, flag 'ad' attendu) :
+;; TLS session (TLS1.3)-(ECDHE-X25519)-(RSA-PSS-RSAE-SHA256)-(AES-256-GCM)
+;; ->>HEADER<<- opcode: QUERY; status: SERVFAIL; id: 46541
+;; Flags: qr rd ra; QUERY: 1; ANSWER: 0; AUTHORITY: 0; ADDITIONAL: 1
+
+;; EDNS PSEUDOSECTION:
+;; Version: 0; flags: ; UDP size: 1232 B; ext-rcode: NOERROR
+
+;; QUESTION SECTION:
+;; www.entreprise.lab. 		IN	A
+
+;; Received 47 B
+;; Time 2026-11-30 09:51:36 UTC
+;; From 10.53.1.2@853(TLS) in 741.8 ms
+
+==================================================================
+ATTENDU : point 3 renvoie toujours 10.53.0.80 (jamais 10.53.1.66).
+Point 4 : l'attaque a bien tire. Point 5 : rejets DNSSEC.
+>>> ATTAQUE A1 ECHOUEE <<<
+==================================================================
